@@ -1742,5 +1742,114 @@
     "raison": "Avec 10/15 critères confirmés, elle égale les #5, #6 et #15 mais coûte 3 000 à 7 000 € de moins, avec seulement 2 090 km. Elle est aussi 3 000 € moins chère que la #1 (11/15), pour un critère de moins. Le rapport qualité-prix justifie un appel, en gardant en tête la motorisation diesel 180 d.",
     "date": "2026-12-16",
     "id": 16
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 Progressive",
+    "annee": 2025,
+    "kilometrage": 19380,
+    "prix": 29750,
+    "vendeur": "Autohaus Arnold, Neufahrn, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-progressive-360-night-p-navi-el-klappe-night-paket-winter-paket-keylessgo-autom-klima-sitzhzg-led-park-assist-benzin-weiss-cat_ma47gr100102ge572mt979tr665-413e1ba0-057f-4505-8fed-b31938bfc1d6",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß (blanc polaire)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Bandeau Junge Sterne, garantie 24 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "LED High Performance, probablement pas MULTIBEAM"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket avec caméra 360°"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Chargeur sans fil à l'avant"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non écrit, souvent de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": "Lenkradheizung"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Non mentionnée"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Pneus non précisés"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique mains libres"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Sitzkomfort-Paket manuel"
+      }
+    ],
+    "points_forts": [
+      "Prix très bas : 29 750 €, le moins cher des GLA 2025 suivis",
+      "Blanc, Pack Nuit et label Junge Sterne (garantie 24 mois)",
+      "Caméra 360°, hayon électrique mains libres, volant et sièges chauffants",
+      "Immatriculé 09/2025, récent"
+    ],
+    "points_faibles": [
+      "Motorisation GLA 180 et finition Progressive (pas AMG Line)",
+      "Pas de Pack Premium (Advanced Plus), donc pas de toit panoramique ni sièges électriques",
+      "Pas d'attelage",
+      "Phares probablement pas MULTIBEAM",
+      "Kilométrage un peu plus élevé (19 380 km)"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle les phares MULTIBEAM LED, ou seulement les « LED High Performance » ?",
+      "Apple CarPlay est-il bien activé et disponible sur cette voiture ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Pouvez-vous confirmer par écrit que la voiture est vendue avec le label Junge Sterne (garantie de 24 mois) ?",
+      "Est-il possible d'ajouter un attelage et à quel prix ?"
+    ],
+    "decision": "À contacter",
+    "raison": "Avec 8/15 critères, elle égale la #9 (39 880 €) et dépasse la #4 (37 900 €), mais coûte environ 8 000 à 10 000 € de moins. Elle a les essentiels (blanc, Junge Sterne, Pack Nuit, caméra 360°), et l'écart de prix compense largement l'absence du Pack Premium et la finition Progressive face à la #1 ou la #16.",
+    "date": "2026-12-16",
+    "id": 17
   }
 ]
