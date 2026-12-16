@@ -2095,5 +2095,121 @@
     "raison": "C'est un vrai GLA 200 essence AMG Line blanc, avec 11/15 critères confirmés pour 36 979 €, soit le même niveau que l'annonce #1 pour un prix quasi identique, et mieux équipée que #4, #7, #8 ou #9 plus chères. Le passé de voiture de location est à éclaircir par téléphone, mais elle mérite un appel.",
     "date": "2026-12-16",
     "id": 19
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
+    "annee": 2024,
+    "kilometrage": 22074,
+    "prix": 39990,
+    "vendeur": "Mercedes LG Albi Automobiles, concession, 81000 Albi, France",
+    "url": "https://www.lacentrale.fr/auto-occasion-annonce-69120544423.html",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Mercedes-Benz Certified, garantie 24 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Calandre, contour de vitres et échappements chromés"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Phares adaptatifs et éclairage intelligent LED, sans le mot MULTIBEAM"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Non nommé, plusieurs équipements du pack présents"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Caméra vue panoramique 360°"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Non mentionnée"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non nommé, normalement de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "doute",
+        "detail": "Non mentionnée, probablement absente"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non précisé"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "oui",
+        "detail": "Conducteur et passager, avec mémoire"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, blanc polaire",
+      "Certifié Mercedes avec garantie 24 mois",
+      "Toit panoramique et caméra 360°",
+      "Sièges électriques à mémoire et chauffants",
+      "Affichage tête haute, 12 haut-parleurs",
+      "Un seul propriétaire, historique disponible"
+    ],
+    "points_faibles": [
+      "Pas de Pack Nuit (éléments chromés)",
+      "Kilométrage plus élevé que la plupart des annonces suivies (22 074 km)",
+      "Modèle 2024, plus ancien que les autres GLA 200",
+      "Prix élevé (39 990 €) par rapport aux #1 et #19",
+      "Nombreux critères non confirmés"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle le Pack Nuit ?",
+      "Les phares sont-ils bien les MULTIBEAM LED ?",
+      "Le Pack Premium est-il installé ? Pouvez-vous envoyer la liste des codes options d'origine ?",
+      "Y a-t-il un chargeur de téléphone par induction ?",
+      "Apple CarPlay fonctionne-t-il ?",
+      "Le volant est-il chauffant ?",
+      "Y a-t-il un attelage ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Le coffre est-il électrique ?",
+      "Le prix est-il négociable ?"
+    ],
+    "decision": "À étudier",
+    "raison": "Le modèle et la couleur conviennent, mais seulement 6 critères sur 15 sont confirmés et le Pack Nuit manque. Elle est plus ancienne et plus kilométrée que les #1 et #19 (11/15 confirmés, 35 390 € et 36 979 €), pour un prix nettement plus haut. À garder seulement si la liste d'options lève les doutes et si le prix baisse.",
+    "date": "2026-12-16",
+    "id": 20
   }
 ]
