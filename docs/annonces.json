@@ -1851,5 +1851,110 @@
     "raison": "Avec 8/15 critères, elle égale la #9 (39 880 €) et dépasse la #4 (37 900 €), mais coûte environ 8 000 à 10 000 € de moins. Elle a les essentiels (blanc, Junge Sterne, Pack Nuit, caméra 360°), et l'écart de prix compense largement l'absence du Pack Premium et la finition Progressive face à la #1 ou la #16.",
     "date": "2026-12-16",
     "id": 17
+  },
+  {
+    "titre": "Mercedes-Benz GLA 220 4MATIC Progressive",
+    "annee": 2025,
+    "kilometrage": 6889,
+    "prix": 35349,
+    "vendeur": "Concessionnaire Autohaus Peter, Nordhausen, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-4m-progressive-advanced-led-kamera-benzin-weiss-cat_ma47gr100102ge572mt981tr6216-08fc37dc-65bd-459a-ab28-a0ea28d55630",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß (blanc polaire)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Concession partenaire, garantie 24 mois, mention « JS », mais label non explicite"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Barres de toit en aluminium poli"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Phares LED High Performance seulement"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Seulement le pack Advanced"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "non",
+        "detail": "Pneus été"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglages manuels, seul le soutien lombaire est réglable"
+      }
+    ],
+    "points_forts": [
+      "Couleur blanche",
+      "Presque neuve : 6 889 km, 09/2025",
+      "Prix correct (35 349 €)",
+      "Transmission intégrale 4MATIC",
+      "Garantie 24 mois"
+    ],
+    "points_faibles": [
+      "Seulement 5 critères sur 15",
+      "Pas de Pack Nuit, ni Pack Premium, ni phares MULTIBEAM",
+      "Pas de caméra 360°, ni toit panoramique, ni attelage",
+      "Sièges manuels, pneus été"
+    ],
+    "questions_vendeur": [
+      "Cette voiture est-elle bien vendue avec le label et la garantie Junge Sterne ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Avec seulement 5 critères sur 15, elle est au niveau des #7 et #8, déjà écartées. Pour un prix proche, la #1 (36 880 €, 11/15) et la #16 (33 890 €, 10/15) sont nettement mieux équipées, et la #17 offre 8/15 pour moins cher.",
+    "date": "2026-12-16",
+    "id": 18
   }
 ]
