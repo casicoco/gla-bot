@@ -1,0 +1,27 @@
+name: Message aux utilisateurs
+
+# Envoie un message du bot Telegram à toutes les personnes autorisées.
+#   gh workflow run message.yml --repo casicoco/gla-bot -f texte="Bonjour !"
+on:
+  workflow_dispatch:
+    inputs:
+      texte:
+        description: "Texte du message"
+        required: true
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python annoncer.py
+        env:
+          MESSAGE: ${{ inputs.texte }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALLOWED_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
