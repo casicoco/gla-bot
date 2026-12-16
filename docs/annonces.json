@@ -1412,6 +1412,8 @@
     "decision": "À écarter",
     "raison": "Le prix est bas, mais seulement 3 critères sur 15 sont confirmés, comme les annonces #11 et #12 déjà écartées. L'annonce #1, pour environ 6 000 € de plus, coche 11 critères. Les deux GLA 180 d de Metz repérés sur la même page semblent bien plus proches de la recherche.",
     "date": "2026-12-16",
-    "id": 13
+    "id": 13,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
