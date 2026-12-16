@@ -111,7 +111,7 @@
   <div class="bar">
     <label class="toggle"><input type="checkbox" id="diff"> Afficher seulement les différences</label>
   </div>
-  <p class="small">Les annonces archivées n'apparaissent pas dans le tableau.</p>
+  <p class="small">Le tableau ne montre que les annonces à regarder (ni archivées, ni écartées).</p>
   <div class="tablewrap"><table id="table"></table></div>
 </div>
 
@@ -141,7 +141,7 @@ let CLE = null;
 try { CLE = localStorage.getItem("cle_github"); } catch (_) {}
 let EDITION = DANS_TG || !!CLE;
 
-let annonces = [], filtre = "Actives";
+let annonces = [], filtre = "À regarder";
 const modifs = {};        // changements pas encore envoyés : { id: { interet, archivee, note } }
 const liensProposes = []; // liens à envoyer au bot
 let envoyes = {};         // changements envoyés il y a peu, pas encore visibles dans les données
@@ -185,7 +185,7 @@ function trier(liste) {
 }
 
 const FILTRES = {
-  "Actives": a => !val(a, "archivee"),
+  "À regarder": a => !val(a, "archivee") && a.decision !== "À écarter",
   "🆕 Nouvelles": a => !val(a, "archivee") && nouvelle(a),
   "👍 Intéressée": a => !val(a, "archivee") && val(a, "interet") === "oui",
   "À contacter": a => !val(a, "archivee") && a.decision === "À contacter",
@@ -311,7 +311,7 @@ function rendreCartes(visibles) {
 
 function rendreTableau() {
   const el = document.getElementById("table");
-  const visibles = trier(annonces.filter(a => !val(a, "archivee")));
+  const visibles = trier(annonces.filter(a => !val(a, "archivee") && a.decision !== "À écarter"));
   if (!visibles.length) { el.innerHTML = ""; return; }
   const seulDiff = document.getElementById("diff").checked;
   const noms = [];
@@ -402,11 +402,11 @@ fetch("annonces.json?" + Date.now()).then(r => r.json()).then(data => {
     const a = annonces.find(x => x.id === +id);
     if (a && Object.entries(m).every(([k, v]) => (k === "archivee" ? !!a.archivee : (a[k] ?? (k === "note" ? "" : null))) === v)) delete envoyes[id];
   }
-  const actives = annonces.filter(a => !val(a, "archivee"));
+  const actives = annonces.filter(a => !val(a, "archivee") && a.decision !== "À écarter");
   const c = actives.filter(a => a.decision === "À contacter").length;
   const i = actives.filter(a => val(a, "interet") === "oui").length;
   document.getElementById("sub").textContent = annonces.length
-    ? `${actives.length} annonce${actives.length > 1 ? "s" : ""} suivie${actives.length > 1 ? "s" : ""}, dont ${c} à contacter${i ? ` et ${i} qui t'intéresse${i > 1 ? "nt" : ""}` : ""}.`
+    ? `${actives.length} annonce${actives.length > 1 ? "s" : ""} à regarder, dont ${c} à contacter${i ? ` et ${i} qui t'intéresse${i > 1 ? "nt" : ""}` : ""}.`
     : "Les annonces envoyées au bot Telegram s'affichent ici.";
   rendre();
 }).catch(() => { document.getElementById("sub").textContent = "Impossible de charger les annonces."; rendreMode(); });

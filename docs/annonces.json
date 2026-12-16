@@ -539,7 +539,9 @@
     "decision": "À écarter",
     "raison": "C'est la mieux équipée de toutes (Junge Sterne, Multibeam, toit panoramique, hayon électrique), mais elle est argent alors que le blanc est indispensable, et elle coûte environ 3 400 € de plus que la n°1.",
     "date": "2026-11-05",
-    "id": 5
+    "id": 5,
+    "archivee": true,
+    "note": "Archivée le 16/12 : classée « À écarter » (voir la raison)."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line (véhicule de démonstration)",
@@ -646,7 +648,9 @@
     "decision": "À écarter",
     "raison": "Avec 10/15 critères à 39 300 €, elle fait moins bien que la #1 (11/15 à 37 470 €) et la #2 (12/15 à 39 980 €). Il lui manque le Pack Premium, la caméra 360° et l'attelage, et le même vendeur propose des GLA mieux équipés au même prix.",
     "date": "2026-11-10",
-    "id": 6
+    "id": 6,
+    "archivee": true,
+    "note": "Archivée le 16/12 : classée « À écarter » (voir la raison)."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line",
@@ -754,7 +758,9 @@
     "decision": "À écarter",
     "raison": "Avec 5 critères sur 15, c'est l'annonce la moins bien équipée de toutes celles suivies, et aussi la plus kilométrée. L'annonce #1 coûte environ 2 400 € de moins avec 11 critères confirmés et moins de kilomètres. Elle n'apporte rien de mieux que les autres pour un prix comparable.",
     "date": "2026-11-10",
-    "id": 7
+    "id": 7,
+    "archivee": true,
+    "note": "Archivée le 16/12 : classée « À écarter » (voir la raison)."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line",
@@ -863,7 +869,9 @@
     "decision": "À écarter",
     "raison": "Seulement 5 critères sur 15 confirmés, au même niveau que la #7 écartée, au même prix de 39 900 €. La #1 offre 11 critères pour 37 470 € avec moins de kilomètres. Cette annonce est nettement moins bien équipée pour un prix comparable.",
     "date": "2026-11-10",
-    "id": 8
+    "id": 8,
+    "archivee": true,
+    "note": "Archivée le 16/12 : classée « À écarter » (voir la raison)."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line",

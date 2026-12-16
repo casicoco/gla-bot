@@ -35,11 +35,13 @@ AUTRES_COULEURS = {
 
 
 def couleur_exclue(url: str) -> bool:
-    """True si le lien d'une annonce indique une couleur qui n'est pas le blanc."""
+    """True si le lien d'une annonce indique une couleur autre que le blanc, ou un moteur diesel ou hybride."""
     m = re.search(r"/(?:angebote|offres|annunci|ofertas|aanbod)/([^/?#]+)", url)
     if not m:
         return False
     mots = set(m.group(1).lower().split("-"))
+    if mots & {"diesel", "hybride", "hybrid", "elektro", "electrique", "progressive", "style"}:
+        return True  # ta maman veut un GLA 200 essence, finition AMG Line
     return bool(mots & AUTRES_COULEURS) and not mots & {"blanc", "weiss", "white", "polarweiss", "digitalweiss"}
 ORDRE = {"À contacter": 0, "À étudier": 1, "À écarter": 2}
 
@@ -99,7 +101,7 @@ async def main(maximum: int) -> None:
             else:
                 neufs.append(l)
         print(f"🔎 {len(liens)} annonces trouvées, {len(neufs)} nouvelles à analyser, "
-              f"{ecartees} ignorées (pas blanches) : {r[:80]}")
+              f"{ecartees} ignorées (pas blanches, pas essence ou pas AMG Line) : {r[:80]}")
         nouveaux.extend(neufs)
 
     a_traiter, restants = nouveaux[:maximum], max(0, len(nouveaux) - maximum)
