@@ -363,6 +363,21 @@ async def traiter_texte(update: Update, context: ContextTypes.DEFAULT_TYPE, mess
         return
     content, bloques = ([], []) if texte_colle else await contenu_des_liens(liens)
 
+    # Un lien bloqué déjà suivi (même annonce) : inutile de le mettre en attente.
+    if bloques:
+        await asyncio.to_thread(suivi.synchroniser)
+        par_cle = {suivi._cle_url(a.get("url", "")): a for a in suivi.charger() if a.get("url")}
+        for url in list(bloques):
+            a = par_cle.get(suivi._cle_url(url))
+            if a:
+                bloques.remove(url)
+                await update.message.reply_text(
+                    f"📋 Cette annonce est déjà dans le suivi : n°{a['id']}, {a['titre']}, "
+                    f"{a.get('prix') or '?'} €. Décision : {a['decision']}.\n{a['raison']}",
+                    reply_markup=clavier_suivi(),
+                )
+        if not bloques and not content:
+            return
     for url in bloques:
         nb = await attente.ajouter(update.effective_chat.id, url, message)
     if bloques:
