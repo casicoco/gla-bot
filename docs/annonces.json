@@ -439,7 +439,8 @@
     "decision": "À étudier",
     "raison": "Elle est blanche, presque neuve et au même prix que la n°1, avec le Pack Premium et la caméra 360°. Mais le toit panoramique et l'attelage manquent dans la liste et beaucoup de points restent à confirmer : à appeler seulement si le vendeur confirme ces équipements.",
     "date": "2026-11-05",
-    "id": 4
+    "id": 4,
+    "interet": "non"
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line (véhicule de démonstration)",
