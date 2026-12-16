@@ -1955,6 +1955,8 @@
     "decision": "À écarter",
     "raison": "Avec seulement 5 critères sur 15, elle est au niveau des #7 et #8, déjà écartées. Pour un prix proche, la #1 (36 880 €, 11/15) et la #16 (33 890 €, 10/15) sont nettement mieux équipées, et la #17 offre 8/15 pour moins cher.",
     "date": "2026-12-16",
-    "id": 18
+    "id": 18,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
