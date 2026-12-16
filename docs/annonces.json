@@ -114,7 +114,7 @@
     ],
     "message_vendeur": {
       "texte": "Bonjour,\n\nVotre annonce de Mercedes-Benz GLA 200 AMG Line m'intéresse. J'aurais quelques questions :\n- La voiture est-elle vendue avec le label Junge Sterne (Junge Sterne Garantie) ? Si oui, pour combien de temps ?\n- Est-il possible d'obtenir des pneus 4 saisons ou un jeu de pneus hiver ?\n\nMerci d'avance pour votre réponse.",
-      "statut": "a_envoyer",
+      "statut": "envoye",
       "date": "2026-12-16"
     }
   },
