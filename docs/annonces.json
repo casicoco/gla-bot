@@ -2216,7 +2216,9 @@
     "decision": "À étudier",
     "raison": "Le modèle et la couleur conviennent, mais seulement 6 critères sur 15 sont confirmés et le Pack Nuit manque. Elle est plus ancienne et plus kilométrée que les #1 et #19 (11/15 confirmés, 35 390 € et 36 979 €), pour un prix nettement plus haut. À garder seulement si la liste d'options lève les doutes et si le prix baisse.",
     "date": "2026-12-16",
-    "id": 20
+    "id": 20,
+    "interet": "non",
+    "note": "elle n'a pas de toit panoramique"
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
