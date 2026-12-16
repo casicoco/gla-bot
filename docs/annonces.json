@@ -1522,6 +1522,8 @@
     "decision": "À écarter",
     "raison": "La voiture est noire et n'a que 2 critères sur 15 confirmés, comme les annonces #12 et #13 déjà écartées. Malgré son prix bas, elle est bien moins équipée que la #1 (11/15 pour 36 880 €, moins de kilomètres).",
     "date": "2026-12-16",
-    "id": 14
+    "id": 14,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
