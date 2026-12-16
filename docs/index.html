@@ -131,8 +131,15 @@ const nouvelle = a => a.date && (Date.now() - new Date(a.date + "T00:00:00").get
 // La page est modifiable seulement quand elle est ouverte depuis le bot Telegram :
 // les changements partent alors au bot (seules les personnes autorisées peuvent l'utiliser).
 const TG = window.Telegram && window.Telegram.WebApp;
-const EDITION = !!(TG && TG.initData);
-if (EDITION) { TG.ready(); TG.expand(); }
+const DANS_TG = !!(TG && TG.initData);
+if (DANS_TG) { TG.ready(); TG.expand(); }
+// Hors de Telegram, la page est modifiable avec une clé GitHub entrée une fois sur l'ordinateur :
+// « Enregistrer » demande alors à GitHub de lancer la tâche « Modifier le suivi ».
+const DEPOT = (location.hostname.endsWith(".github.io") && location.pathname.split("/")[1])
+  ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : "casicoco/gla-bot";
+let CLE = null;
+try { CLE = localStorage.getItem("cle_github"); } catch (_) {}
+let EDITION = DANS_TG || !!CLE;
 
 let annonces = [], filtre = "Actives";
 const modifs = {};        // changements pas encore envoyés : { id: { interet, archivee, note } }
@@ -204,14 +211,39 @@ function rendreMode() {
   const el = document.getElementById("mode");
   if (!EDITION) {
     el.innerHTML = `<div class="info">Pour marquer les voitures qui t'intéressent, les archiver, ajouter une note
-      ou proposer un lien, ouvre cette page depuis le bot Telegram (bouton « 📋 Suivi des annonces »).</div>`;
+      ou proposer un lien, ouvre cette page depuis le bot Telegram (bouton « 📋 Suivi des annonces »),
+      ou active la modification sur cet ordinateur.
+      <div style="margin-top:8px"><button class="btn" id="activer">🔑 Activer la modification sur cet ordinateur</button></div>
+      <form id="form-cle" hidden style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+        <input type="password" id="cle" placeholder="Clé GitHub (github_pat_…)" aria-label="Clé GitHub" style="flex:1;min-width:0">
+        <button class="btn primaire" type="submit">Valider</button>
+      </form><div class="small" id="etat-cle"></div></div>`;
+    document.getElementById("activer").onclick = () => {
+      document.getElementById("form-cle").hidden = false; document.getElementById("activer").hidden = true;
+      document.getElementById("cle").focus();
+    };
+    document.getElementById("form-cle").onsubmit = async e => {
+      e.preventDefault();
+      const cle = document.getElementById("cle").value.trim(), etat = document.getElementById("etat-cle");
+      if (!cle) return;
+      etat.textContent = "Vérification de la clé…";
+      try {
+        const r = await fetch(`https://api.github.com/repos/${DEPOT}/actions/workflows/modifier.yml`,
+          { headers: { Authorization: `Bearer ${cle}`, Accept: "application/vnd.github+json" } });
+        if (!r.ok) throw new Error(r.status);
+        try { localStorage.setItem("cle_github", cle); } catch (_) {}
+        CLE = cle; EDITION = true; rendre();
+      } catch (_) { etat.textContent = "Cette clé ne fonctionne pas. Vérifie-la et réessaie."; }
+    };
     return;
   }
   el.innerHTML = `<div class="proposer"><b>Proposer une annonce</b>
-    <div class="small">Colle le lien d'une annonce : le bot la vérifiera et l'ajoutera au suivi.</div>
+    <div class="small">Colle le lien d'une annonce : le bot la vérifiera, l'ajoutera au suivi et enverra son analyse sur Telegram.</div>
     <form id="form-lien"><input type="url" id="lien" placeholder="https://…" required aria-label="Lien de l'annonce">
     <button class="btn" type="submit">Ajouter</button></form>
     ${liensProposes.length ? `<ul>${liensProposes.map((l, i) => `<li>${esc(l.slice(0, 70))}… <button class="btn" data-retirer="${i}" aria-label="Retirer ce lien">✕</button></li>`).join("")}</ul>` : ""}
+    ${!DANS_TG ? `<div class="small" style="margin-top:8px">Modification activée sur cet ordinateur.
+      <button class="btn" id="desactiver">Désactiver</button></div>` : ""}
   </div>`;
   document.getElementById("form-lien").onsubmit = e => {
     e.preventDefault();
@@ -220,6 +252,8 @@ function rendreMode() {
     rendre();
   };
   el.querySelectorAll("[data-retirer]").forEach(b => b.onclick = () => { liensProposes.splice(+b.dataset.retirer, 1); rendre(); });
+  const d = document.getElementById("desactiver");
+  if (d) d.onclick = () => { try { localStorage.removeItem("cle_github"); } catch (_) {} CLE = null; EDITION = false; rendre(); };
 }
 
 function rendreCartes(visibles) {
@@ -302,30 +336,52 @@ function rendreTableau() {
   el.innerHTML = html + "</tbody>";
 }
 
-function envoyer() {
+let etatEnvoi = "";
+
+async function envoyer() {
   const changements = Object.entries(modifs).map(([id, m]) => ({ id: +id, ...m }));
   const donnees = JSON.stringify({ changements, liens: liensProposes });
   if (new Blob([donnees]).size > 4000) {
     alert("Trop de changements d'un coup (les notes sont peut-être trop longues). Enregistre en deux fois.");
     return;
   }
+  const deja = { ...envoyes };
+  changements.forEach(c => { deja[c.id] = { ...(deja[c.id] || {}), ...c }; delete deja[c.id].id; });
+  const memoriser = () => { try { localStorage.setItem("envoyes", JSON.stringify({ t: Date.now(), changements: deja })); } catch (_) {} };
+  if (DANS_TG) { memoriser(); TG.sendData(donnees); return; } // Telegram ferme la page et transmet au bot
+  etatEnvoi = "Enregistrement…"; rendreEnvoi();
   try {
-    const deja = { ...envoyes };
-    changements.forEach(c => { deja[c.id] = { ...(deja[c.id] || {}), ...c }; delete deja[c.id].id; });
-    localStorage.setItem("envoyes", JSON.stringify({ t: Date.now(), changements: deja }));
-  } catch (_) {}
-  TG.sendData(donnees); // Telegram ferme la page et transmet les changements au bot
+    const r = await fetch(`https://api.github.com/repos/${DEPOT}/actions/workflows/modifier.yml/dispatches`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${CLE}`, Accept: "application/vnd.github+json" },
+      body: JSON.stringify({ ref: "main", inputs: { changements: donnees } }),
+    });
+    if (r.status === 401 || r.status === 403 || r.status === 404) {
+      etatEnvoi = "La clé ne fonctionne plus : désactive la modification puis entre une nouvelle clé.";
+      rendreEnvoi(); return;
+    }
+    if (!r.ok) throw new Error(r.status);
+    memoriser(); envoyes = deja;
+    const liens = liensProposes.length;
+    Object.keys(modifs).forEach(k => delete modifs[k]); liensProposes.length = 0;
+    etatEnvoi = "✅ Enregistré. La page se met à jour dans 2 à 3 minutes"
+      + (liens ? ", et l'analyse des liens arrive sur Telegram." : ".");
+    rendre();
+    setTimeout(() => { etatEnvoi = ""; rendreEnvoi(); }, 8000);
+  } catch (_) {
+    etatEnvoi = "L'enregistrement n'a pas abouti (connexion ?). Réessaie dans un moment."; rendreEnvoi();
+  }
 }
 
 function rendreEnvoi() {
   if (!EDITION) return;
   const n = nbModifs(), barre = document.getElementById("barre");
-  if (TG.MainButton) {
-    if (n) { TG.MainButton.setText(`Enregistrer (${n})`); TG.MainButton.show(); } else TG.MainButton.hide();
-  }
-  // Barre de secours si le bouton de Telegram n'est pas disponible.
-  barre.classList.toggle("visible", !!n && !TG.MainButton);
-  barre.innerHTML = n ? `<span>${n} changement(s) à enregistrer</span><button class="btn primaire" id="envoyer">Enregistrer</button>` : "";
+  const mb = DANS_TG && TG.MainButton;
+  if (mb) { if (n) { mb.setText(`Enregistrer (${n})`); mb.show(); } else mb.hide(); }
+  // Barre en bas de page (navigateur, ou secours si le bouton de Telegram manque).
+  barre.classList.toggle("visible", (!!n && !mb) || !!etatEnvoi);
+  barre.innerHTML = (n && !mb ? `<span>${n} changement(s) à enregistrer</span><button class="btn primaire" id="envoyer">Enregistrer</button>` : "")
+    + (etatEnvoi ? `<span>${esc(etatEnvoi)}</span>` : "");
   const b = document.getElementById("envoyer");
   if (b) b.onclick = envoyer;
 }
@@ -337,7 +393,7 @@ function rendre() {
 
 document.getElementById("tri").onchange = rendre;
 document.getElementById("diff").onchange = rendre;
-if (EDITION && TG.MainButton) TG.MainButton.onClick(envoyer);
+if (DANS_TG && TG.MainButton) TG.MainButton.onClick(envoyer);
 
 fetch("annonces.json?" + Date.now()).then(r => r.json()).then(data => {
   annonces = data;

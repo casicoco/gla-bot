@@ -17,6 +17,14 @@ qui les enregistre dans `docs/annonces.json` (champs `interet`, `archivee`, `not
 Ouverte dans un navigateur normal, la page est en lecture seule. Les mêmes boutons
 👍 / 👎 / 🗄 apparaissent aussi sous chaque nouvelle annonce dans Telegram.
 
+## Modifier le suivi depuis un navigateur
+
+Dans un navigateur normal, la page devient modifiable avec une clé GitHub entrée une fois
+par ordinateur (bouton « 🔑 Activer la modification sur cet ordinateur »). La clé est un jeton
+« fine-grained » limité au dépôt `gla-bot` avec la seule permission Actions (lecture et écriture).
+« Enregistrer » lance le workflow `modifier.yml`, qui applique les changements et analyse les
+liens proposés (résultat envoyé sur Telegram). La clé reste dans le navigateur de l'ordinateur.
+
 ## Recherche du jour (automatique)
 
 Chaque matin vers 7 h 40, le workflow `.github/workflows/recherche.yml` ouvre les pages de

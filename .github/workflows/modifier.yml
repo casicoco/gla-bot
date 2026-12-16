@@ -1,0 +1,36 @@
+name: Modifier le suivi
+
+# Lancé par la page de suivi (bouton « Enregistrer » dans un navigateur, avec la clé GitHub
+# entrée une fois sur l'ordinateur). Applique 👍 / 👎, archive, notes, et analyse les liens proposés.
+on:
+  workflow_dispatch:
+    inputs:
+      changements:
+        description: "Changements envoyés par la page (JSON)"
+        required: true
+
+permissions:
+  contents: write # enregistre les changements dans docs/annonces.json
+
+concurrency:
+  group: modifier-suivi
+  cancel-in-progress: false
+
+jobs:
+  modifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python modifier.py
+        env:
+          CHANGEMENTS: ${{ inputs.changements }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALLOWED_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
+          NAVIGATEUR: chrome
