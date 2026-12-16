@@ -1415,5 +1415,113 @@
     "id": 13,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 250 e hybride rechargeable Progressive Line",
+    "annee": 2024,
+    "kilometrage": 36600,
+    "prix": 29480,
+    "vendeur": "BH Premium (revendeur indépendant), près d'Orléans, France",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-250-250-e-hybride-218-ch-progressive-line-bva8-2024-garantie-1-an-1-proprietaire-electrique-essence-cat_ma47mo20345-a7f11b7f-e316-4b1a-bec6-454330eccdd0",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "non",
+        "detail": "Noir Cosmos"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "non",
+        "detail": "Revendeur indépendant, garantie 12 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Barres de toit chromées"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Projecteurs LED simples"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Non mentionnée, souvent de série en 2024"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, normalement de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": "Volant sport cuir seulement"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Sièges avant chauffants"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Type de pneus non précisé"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon automatique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "doute",
+        "detail": "Pack confort des sièges, réglage électrique non confirmé"
+      }
+    ],
+    "points_forts": [
+      "Prix bas : 29 480 €",
+      "Hybride rechargeable 218 ch",
+      "Un seul propriétaire, garantie 1 an",
+      "Sièges chauffants et hayon automatique"
+    ],
+    "points_faibles": [
+      "Couleur noire au lieu de blanche",
+      "Pas de label Junge Sterne",
+      "Kilométrage élevé (36 600 km)",
+      "Ni toit panoramique, ni caméra 360°, ni phares MULTIBEAM, ni attelage",
+      "Finition Progressive Line, pas AMG Line"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle Apple CarPlay ?",
+      "Y a-t-il une recharge sans fil pour le téléphone ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Les sièges avant se règlent-ils électriquement ?"
+    ],
+    "decision": "À écarter",
+    "raison": "La voiture est noire et n'a que 2 critères sur 15 confirmés, comme les annonces #12 et #13 déjà écartées. Malgré son prix bas, elle est bien moins équipée que la #1 (11/15 pour 36 880 €, moins de kilomètres).",
+    "date": "2026-12-16",
+    "id": 14
   }
 ]
