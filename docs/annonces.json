@@ -1189,5 +1189,120 @@
     "id": 11,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 d AMG Line",
+    "annee": 2023,
+    "kilometrage": 67220,
+    "prix": 29980,
+    "vendeur": "Garage BMW (concession, programme Mini Next)",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-200-d-150ch-amg-line-8g-dct-diesel-blanc-cat_ma47mo20343-a826cb33-8b5a-4c8b-9af1-e1cc564730cf",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "non",
+        "detail": "Label Mini Next (BMW), garantie garage 12 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Calandre et contour de vitres chromés"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Seulement « phares au LED »"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Non mentionné, liste coupée"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "doute",
+        "detail": "Seule une caméra de recul citée, probablement absent"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "doute",
+        "detail": "Liste coupée"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Probablement absent"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Liste coupée"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "doute",
+        "detail": "Liste coupée"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "doute",
+        "detail": "Liste coupée"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "doute",
+        "detail": "Probablement absent"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon arrière électrique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "doute",
+        "detail": "Liste coupée"
+      }
+    ],
+    "points_forts": [
+      "Prix nettement plus bas que les autres annonces (29 980 €)",
+      "Blanc polaire",
+      "Hayon électrique et démarrage sans clé"
+    ],
+    "points_faibles": [
+      "Plus ancien (2023) et kilométrage élevé (67 220 km)",
+      "Diesel",
+      "Pas de label Junge Sterne, vendu par un garage BMW avec garantie 12 mois seulement",
+      "Pas de Pack Nuit (chromes)",
+      "Seulement 2/15 critères confirmés",
+      "Garage noté 1,5/5 (un seul avis)"
+    ],
+    "questions_vendeur": [
+      "Pouvez-vous m'envoyer la liste complète des options d'usine ou le numéro VIN ?",
+      "Y a-t-il une garantie Mercedes ou seulement la garantie garage de 12 mois ?",
+      "Les phares sont-ils des MULTIBEAM LED ?",
+      "La voiture a-t-elle le Pack Premium ?",
+      "Y a-t-il une caméra 360° ou seulement une caméra de recul ?",
+      "Y a-t-il un toit panoramique ?",
+      "Y a-t-il une recharge du téléphone par induction et Apple CarPlay ?",
+      "Le volant et les sièges sont-ils chauffants ?",
+      "Y a-t-il une boule d'attelage ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Les sièges avant sont-ils à réglage électrique ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Seulement 2 critères sur 15 confirmés, sans Pack Nuit ni label Junge Sterne, contre 11 à 12 pour les annonces #1 et #2. Le prix bas s'explique par l'âge (2023), les 67 000 km et le diesel, alors que l'annonce #1 offre une voiture de 2025 à moins de 10 000 km bien mieux équipée.",
+    "date": "2026-12-16",
+    "id": 12
   }
 ]
