@@ -2317,6 +2317,8 @@
     "decision": "À écarter",
     "raison": "Avec 9/15 critères, 34 673 km et une mise en circulation 2024, elle est nettement moins bien que les #1 (35 390 €, 9 987 km, 11/15) et #19 (36 979 €, 12 228 km, 11/15), pourtant moins chères. Il manque trois critères impossibles à ajouter (Pack Nuit, caméra 360°, toit panoramique).",
     "date": "2026-12-16",
-    "id": 21
+    "id": 21,
+    "archivee": true,
+    "note": "Écartée automatiquement à l'analyse."
   }
 ]
