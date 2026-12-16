@@ -1079,5 +1079,113 @@
     "raison": "C'est la même voiture que l'annonce #10 (même kilométrage, même prix), déjà écartée. Avec 12/15 critères, elle égale la #2 mais coûte 3 000 € de plus, et la #1 (GLA 200, 11/15) est 5 500 € moins chère.",
     "date": "2026-11-14",
     "id": 10
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 d Progressive Line",
+    "annee": 2025,
+    "kilometrage": 3568,
+    "prix": 38499,
+    "vendeur": "Garage Renault (Autosphere), Marignane, France",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-180-180-d-116ch-progressive-line-8g-dct-diesel-blanc-cat_ma47mo20492-89472923-8035-4101-aff0-7263cc31016b",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "non",
+        "detail": "Garage Renault, garantie Confort Autosphere 12 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "doute",
+        "detail": "« Pack Sport Black » cité, pas forcément le Pack Nuit"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Phares adaptatifs LED, MULTIBEAM non cité"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Non cité"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul et radars seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Non cité"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "non",
+        "detail": "Non citée"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Seulement « Interface Media » et services connectés"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": "Non cité"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Non citée"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Type de pneus non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglage manuel apparemment"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire",
+      "Très faible kilométrage (3 568 km)",
+      "Prix raisonnable (38 499 €)",
+      "Sièges chauffants et hayon électrique"
+    ],
+    "points_faibles": [
+      "Seulement 3/15 critères confirmés",
+      "Pas de label Junge Sterne (garage Renault)",
+      "Finition Progressive Line et non AMG Line",
+      "Pas de toit panoramique, caméra 360°, volant chauffant ni attelage",
+      "Diesel 180 d, moteur modeste"
+    ],
+    "questions_vendeur": [
+      "Le « Pack Sport Black » est-il bien le Pack Nuit de Mercedes ?",
+      "Les phares sont-ils des MULTIBEAM LED ?",
+      "Apple CarPlay fonctionne-t-il sur cette voiture ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Avec seulement 3 critères sur 15 confirmés et sans label Junge Sterne, c'est la annonce la moins complète suivie. Pour un prix proche, la #1 (36 880 €, 11/15) offre bien plus d'équipements. Le faible kilométrage ne compense pas les nombreux critères manquants.",
+    "date": "2026-12-16",
+    "id": 11
   }
 ]
