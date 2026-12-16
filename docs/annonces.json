@@ -104,7 +104,7 @@
     "raison": "C'est l'annonce la moins chère suivie (36 880 €), avec 11 critères sur 15 comme la #1 (37 470 €, À contacter), pour un kilométrage proche. Seul le label Junge Sterne reste à confirmer auprès du vendeur.",
     "date": "2026-11-24",
     "id": 1,
-    "note": null,
+    "note": "16/12 : échange avec Sven Grieswald (vendeur). Toujours disponible. Mai 2025, 10 215 km, intérieur marron et noir. Ancienne voiture de location : bosse sur le hayon (repeint), jante éraflée, plage arrière cassée, tout réparé par le garage. Offre 36 481 € avec réparations, entretien et contrôle technique neufs, pneus 4 saisons, garantie 2 ans valable en France, 2 clés et certificat de conformité. Pas de remise, pas de livraison (à chercher à Lüdenscheid). Total estimé 38 800 à 40 200 € avec plaqu",
     "historique_prix": [
       {
         "date": "2026-12-16",
@@ -114,7 +114,7 @@
     ],
     "message_vendeur": {
       "texte": "Bonjour,\n\nVotre annonce de Mercedes-Benz GLA 200 AMG Line m'intéresse. J'aurais quelques questions :\n- La voiture est-elle vendue avec le label Junge Sterne (Junge Sterne Garantie) ? Si oui, pour combien de temps ?\n- Est-il possible d'obtenir des pneus 4 saisons ou un jeu de pneus hiver ?\n\nMerci d'avance pour votre réponse.",
-      "statut": "envoye",
+      "statut": "annule",
       "date": "2026-12-16"
     }
   },
