@@ -144,6 +144,7 @@ let EDITION = DANS_TG || !!CLE;
 let annonces = [], filtre = "À regarder";
 const modifs = {};        // changements pas encore envoyés : { id: { interet, archivee, note } }
 const liensProposes = []; // liens à envoyer au bot
+const textesProposes = []; // textes d'annonces collés (navigateur seulement)
 let envoyes = {};         // changements envoyés il y a peu, pas encore visibles dans les données
 
 // Changements envoyés juste avant (Telegram ferme la page après l'envoi) : on les affiche
@@ -167,7 +168,7 @@ const changer = (id, champ, valeur) => {
   if (!Object.keys(modifs[id]).length) delete modifs[id];
   rendre();
 };
-const nbModifs = () => Object.values(modifs).reduce((n, m) => n + Object.keys(m).length, 0) + liensProposes.length;
+const nbModifs = () => Object.values(modifs).reduce((n, m) => n + Object.keys(m).length, 0) + liensProposes.length + textesProposes.length;
 
 function trier(liste) {
   const t = document.getElementById("tri").value;
@@ -242,6 +243,15 @@ function rendreMode() {
     <form id="form-lien"><input type="url" id="lien" placeholder="https://…" required aria-label="Lien de l'annonce">
     <button class="btn" type="submit">Ajouter</button></form>
     ${liensProposes.length ? `<ul>${liensProposes.map((l, i) => `<li>${esc(l.slice(0, 70))}… <button class="btn" data-retirer="${i}" aria-label="Retirer ce lien">✕</button></li>`).join("")}</ul>` : ""}
+    ${!DANS_TG ? `<div style="margin-top:12px"><b>Coller le texte d'une annonce</b>
+      <div class="small">Pour un site qui bloque la lecture (mobile.de) : ouvre l'annonce, déplie les « voir plus »,
+        copie tout le texte de la page et colle-le ici, avec le lien.</div>
+      <form id="form-texte" style="display:grid;gap:8px;margin-top:6px">
+        <textarea id="texte-annonce" rows="4" placeholder="Lien de l'annonce, puis tout le texte de la page…" aria-label="Texte de l'annonce"></textarea>
+        <div><button class="btn" type="submit" id="ajouter-texte">Ajouter ce texte</button></div>
+      </form>
+      ${textesProposes.length ? `<ul>${textesProposes.map((t, i) => `<li>${esc(t.slice(0, 70).replace(/\s+/g, " "))}… <button class="btn" data-retirer-texte="${i}" aria-label="Retirer ce texte">✕</button></li>`).join("")}</ul>` : ""}
+      </div>` : ""}
     ${!DANS_TG ? `<div class="small" style="margin-top:8px">Modification activée sur cet ordinateur.
       <button class="btn" id="desactiver">Désactiver</button></div>` : ""}
   </div>`;
@@ -252,6 +262,14 @@ function rendreMode() {
     rendre();
   };
   el.querySelectorAll("[data-retirer]").forEach(b => b.onclick = () => { liensProposes.splice(+b.dataset.retirer, 1); rendre(); });
+  const ft = document.getElementById("form-texte");
+  if (ft) ft.onsubmit = e => {
+    e.preventDefault();
+    const v = document.getElementById("texte-annonce").value.trim();
+    if (v.length > 200 && textesProposes.length < 3) textesProposes.push(v.slice(0, 18000));
+    rendre();
+  };
+  el.querySelectorAll("[data-retirer-texte]").forEach(b => b.onclick = () => { textesProposes.splice(+b.dataset.retirerTexte, 1); rendre(); });
   const d = document.getElementById("desactiver");
   if (d) d.onclick = () => { try { localStorage.removeItem("cle_github"); } catch (_) {} CLE = null; EDITION = false; rendre(); };
 }
@@ -340,8 +358,9 @@ let etatEnvoi = "";
 
 async function envoyer() {
   const changements = Object.entries(modifs).map(([id, m]) => ({ id: +id, ...m }));
-  const donnees = JSON.stringify({ changements, liens: liensProposes });
-  if (new Blob([donnees]).size > 4000) {
+  const donnees = JSON.stringify({ changements, liens: liensProposes, textes: textesProposes });
+  // Telegram limite les données à 4 Ko ; GitHub accepte jusqu'à environ 64 Ko.
+  if (new Blob([donnees]).size > (DANS_TG ? 4000 : 60000)) {
     alert("Trop de changements d'un coup (les notes sont peut-être trop longues). Enregistre en deux fois.");
     return;
   }
@@ -362,10 +381,10 @@ async function envoyer() {
     }
     if (!r.ok) throw new Error(r.status);
     memoriser(); envoyes = deja;
-    const liens = liensProposes.length;
-    Object.keys(modifs).forEach(k => delete modifs[k]); liensProposes.length = 0;
+    const liens = liensProposes.length + textesProposes.length;
+    Object.keys(modifs).forEach(k => delete modifs[k]); liensProposes.length = 0; textesProposes.length = 0;
     etatEnvoi = "✅ Enregistré. La page se met à jour dans 2 à 3 minutes"
-      + (liens ? ", et l'analyse des liens arrive sur Telegram." : ".");
+      + (liens ? ", et l'analyse des annonces arrive sur Telegram." : ".");
     rendre();
     setTimeout(() => { etatEnvoi = ""; rendreEnvoi(); }, 8000);
   } catch (_) {

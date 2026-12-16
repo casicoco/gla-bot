@@ -13,6 +13,7 @@ from telegram import Bot
 import attente
 import suivi
 from bot import ALLOWED_IDS, PAGE_SUIVI, TELEGRAM_TOKEN, contenu_des_liens, traiter
+from lecteur import trouver_liens
 
 
 async def main() -> None:
@@ -25,10 +26,12 @@ async def main() -> None:
         return
     changements = donnees.get("changements") if isinstance(donnees.get("changements"), list) else []
     liens = [l for l in (donnees.get("liens") or []) if isinstance(l, str) and l.startswith(("http://", "https://"))][:5]
+    # Textes d'annonces collés (souvent copiés par Claude dans Chrome depuis mobile.de).
+    textes = [t[:18000] for t in (donnees.get("textes") or []) if isinstance(t, str) and len(t.strip()) > 200][:3]
 
     n = await suivi.modifier(changements) if changements else 0
     print(f"{n} changement(s) enregistré(s).")
-    if not liens:
+    if not liens and not textes:
         return
 
     suivi.synchroniser()
@@ -54,6 +57,26 @@ async def main() -> None:
                 lignes.append(f"• n°{f['id']} {f['decision']} : {f['titre']}, {f.get('annee') or '?'}, {prix}\n  {f['raison']}")
             else:
                 lignes.append(f"• ⚠️ Analyse impossible : {url[:80]}")
+        for texte in textes:
+            url = (trouver_liens(texte) or [""])[0]
+            deja = connus.get(suivi._cle_url(url)) if url else None
+            content = [{"type": "text", "text": "Texte complet de l'annonce, copié depuis la page :\n\n" + texte}]
+            res = await traiter(bot, chat, content, source=texte[:3000], envoyer_rapport=False, annoncer=False)
+            f = res["fiche"]
+            if f:
+                prix = f"{f['prix']:,} €".replace(",", " ") if f.get("prix") else "prix ?"
+                etat = "mise à jour" if deja else "ajoutée"
+                lignes.append(f"• n°{f['id']} ({etat}) {f['decision']} : {f['titre']}, {f.get('annee') or '?'}, {prix}\n  {f['raison']}")
+                if f["decision"] == "À écarter" and not deja:
+                    await suivi.modifier([{"id": f["id"], "archivee": True, "note": "Écartée automatiquement à l'analyse."}])
+            else:
+                lignes.append("• ⚠️ Analyse impossible d'un texte collé.")
+            if url:  # le lien n'attend plus d'être lu
+                async with suivi.verrou:
+                    suivi.synchroniser()
+                    reste = [l for l in attente.charger() if suivi._cle_url(l["url"]) != suivi._cle_url(url)]
+                    if len(reste) != len(attente.charger()):
+                        attente.sauver(reste, "Lien en attente traité depuis la page")
         message = "📋 Annonces proposées depuis la page de suivi :\n\n" + "\n\n".join(lignes)
         if PAGE_SUIVI:
             message += f"\n\nTableau de suivi : {PAGE_SUIVI}"
