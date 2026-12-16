@@ -96,7 +96,7 @@ Critères (un statut par critère, dans cet ordre, noms exacts) :
 Décision :
 - "À contacter" : bonne candidate, mérite un appel au vendeur.
 - "À étudier" : intéressante mais doutes importants ou prix à discuter.
-- "À écarter" : pas un GLA, mauvaise couleur, trop de critères manquants, ou nettement moins
+- "À écarter" : pas un GLA 200 (un GLA 180, 220, 250, 35 ou 45 ne convient pas ; GLA 200 d accepté), mauvaise couleur, trop de critères manquants, ou nettement moins
   bien que d'autres annonces pour un prix comparable.
 Compare avec les annonces déjà suivies pour justifier la décision.
 

@@ -5,8 +5,8 @@
 # mobile.de n'est pas ici : le site refuse la lecture automatique. Utiliser plutôt ses alertes
 # e-mail (recherche enregistrée) et transférer les annonces intéressantes au bot.
 
-# AutoScout24 France : Mercedes GLA, depuis 2023, 42 000 € maximum, plus récentes d'abord
-https://www.autoscout24.fr/lst/mercedes-benz/gla?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1
+# AutoScout24 France : Mercedes GLA 200, depuis 2023, 42 000 € maximum, plus récentes d'abord
+https://www.autoscout24.fr/lst/mercedes-benz/gla-200?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1
 
 # AutoScout24 Allemagne : mêmes filtres
-https://www.autoscout24.de/lst/mercedes-benz/gla?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1
+https://www.autoscout24.de/lst/mercedes-benz/gla-200?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1
