@@ -211,7 +211,9 @@
     "decision": "À étudier",
     "raison": "Elle coche 12 critères sur 15, un de plus que l'annonce #1, mais elle coûte environ 2 500 € de plus avec plus de kilomètres et un moteur 180 moins puissant. Le label Junge Sterne reste à confirmer et le Pack Nuit manque. Le prix est à discuter, et le GLA 180 Special Edition du même vendeur avec Pack Nuit mérite aussi d'être regardé.",
     "date": "2026-11-05",
-    "id": 2
+    "id": 2,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 180 AMG",
@@ -319,7 +321,9 @@
     "decision": "À écarter",
     "raison": "Même modèle, même année et exactement le même kilométrage (14 683 km) que l'annonce #2 : c'est très probablement la même voiture, ici 2 000 € plus chère. L'annonce #1 offre aussi 11 critères confirmés pour environ 4 500 € de moins, et le Pack Nuit manque ici.",
     "date": "2026-11-05",
-    "id": 3
+    "id": 3,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line",
@@ -1078,7 +1082,9 @@
     "decision": "À écarter",
     "raison": "C'est la même voiture que l'annonce #10 (même kilométrage, même prix), déjà écartée. Avec 12/15 critères, elle égale la #2 mais coûte 3 000 € de plus, et la #1 (GLA 200, 11/15) est 5 500 € moins chère.",
     "date": "2026-11-14",
-    "id": 10
+    "id": 10,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 180 d Progressive Line",
@@ -1632,7 +1638,9 @@
     "decision": "À étudier",
     "raison": "Avec 10 critères sur 15, elle est moins complète que l'annonce #1 (11/15, même prix 36 880 €), et il manque des critères importants : Pack Premium, caméra 360°, volant chauffant et sièges électriques. Elle reste toutefois mieux placée que les démonstrateurs #5 et #6 (10/15 mais plus chers) grâce à son prix très bon et à sa version 220 d 4MATIC. Son passé de voiture de location et son emplacement inconnu sont à clarifier avant de la considérer sérieusement.",
     "date": "2026-12-16",
-    "id": 15
+    "id": 15,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 180 d AMG Special Edition",
@@ -1741,7 +1749,9 @@
     "decision": "À contacter",
     "raison": "Avec 10/15 critères confirmés, elle égale les #5, #6 et #15 mais coûte 3 000 à 7 000 € de moins, avec seulement 2 090 km. Elle est aussi 3 000 € moins chère que la #1 (11/15), pour un critère de moins. Le rapport qualité-prix justifie un appel, en gardant en tête la motorisation diesel 180 d.",
     "date": "2026-12-16",
-    "id": 16
+    "id": 16,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 180 Progressive",
@@ -1850,7 +1860,9 @@
     "decision": "À contacter",
     "raison": "Avec 8/15 critères, elle égale la #9 (39 880 €) et dépasse la #4 (37 900 €), mais coûte environ 8 000 à 10 000 € de moins. Elle a les essentiels (blanc, Junge Sterne, Pack Nuit, caméra 360°), et l'écart de prix compense largement l'absence du Pack Premium et la finition Progressive face à la #1 ou la #16.",
     "date": "2026-12-16",
-    "id": 17
+    "id": 17,
+    "archivee": true,
+    "note": "Archivée le 16/12 : ta maman veut un GLA 200, pas un GLA 180 ou 220."
   },
   {
     "titre": "Mercedes-Benz GLA 220 4MATIC Progressive",
