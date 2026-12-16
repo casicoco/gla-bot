@@ -2320,5 +2320,120 @@
     "id": 21,
     "archivee": true,
     "note": "Écartée automatiquement à l'analyse."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 AMG Line 7G-DCT",
+    "annee": 2025,
+    "kilometrage": 14290,
+    "prix": 37990,
+    "vendeur": "SODIRA Mercedes Sète (concessionnaire), 34200 Sète, France",
+    "url": "https://www.lacentrale.fr/auto-occasion-annonce-69120376201.html",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire (Polarweiß)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Mercedes-Benz Certified, garantie 24 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Calandre, échappements et contour des vitres chromés"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Phares adaptatifs et éclairage intelligent LED, sans mention MULTIBEAM"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Affichage tête haute, 12 HP, éclairage d'ambiance, nom du pack absent"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Caméra vue panoramique 360°"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Non mentionnée"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Seulement Interface Media et Services connectés"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": "Absent d'une liste très détaillée"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Absente d'une liste très détaillée"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non précisé"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "doute",
+        "detail": "« Fermeture électrique » désigne sans doute le verrouillage"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "oui",
+        "detail": "Conducteur et passager, avec mémoire"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire",
+      "Mercedes-Benz Certified, garantie 24 mois",
+      "Garantie constructeur jusqu'à 05/2027",
+      "Caméra 360°, toit panoramique, affichage tête haute",
+      "Sièges chauffants et électriques à mémoire",
+      "Prix jugé très en dessous du marché"
+    ],
+    "points_faibles": [
+      "GLA 180 (136 ch) et non GLA 200 (163 ch)",
+      "Seulement 6 critères sur 15 confirmés",
+      "Pas de Pack Nuit (éléments chromés)",
+      "Ni volant chauffant ni attelage",
+      "Expertise ou sinistre détecté (Autoviza)",
+      "Usage pro détecté, 2 propriétaires en un an"
+    ],
+    "questions_vendeur": [
+      "Les phares sont-ils bien des MULTIBEAM LED ?",
+      "La voiture a-t-elle le Pack Premium ?",
+      "Y a-t-il un chargeur de téléphone à induction ?",
+      "Apple CarPlay fonctionne-t-il sur cette voiture ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Le coffre s'ouvre-t-il et se ferme-t-il électriquement ?",
+      "Qu'indique l'expertise ou le sinistre signalé par Autoviza, et quelles réparations ont été faites ?",
+      "S'agissait-il d'une voiture de démonstration ou de location (usage pro, 2 propriétaires) ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est un GLA 180 avec seulement 6 critères confirmés sur 15, loin des 13 exigés pour ce moteur. Le sinistre signalé et l'usage pro ajoutent des doutes. Les GLA 200 AMG Line #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) sont nettement mieux pour un prix inférieur.",
+    "date": "2026-12-16",
+    "id": 22
   }
 ]
