@@ -81,6 +81,10 @@
   .attente ul { margin: 6px 0 0; word-break: break-all; font-size: .85rem; }
   .empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; padding: 32px 16px; text-align: center; color: var(--muted); }
   label.toggle { font-size: .9rem; display: flex; gap: 6px; align-items: center; }
+  .etat-msg { border-radius: 10px; padding: 8px 10px; margin: 8px 0; font-size: .9rem; font-weight: 500; }
+  .etat-msg.prep { background: var(--doubt-bg); color: var(--doubt); }
+  .etat-msg.pret { background: var(--accent-bg); color: var(--accent); }
+  .etat-msg.envoye { background: var(--ok-bg); color: var(--ok); }
   .barre-envoi { position: fixed; left: 0; right: 0; bottom: 0; background: var(--surface); border-top: 1px solid var(--line);
     padding: 12px 16px; display: none; gap: 12px; align-items: center; justify-content: center; flex-wrap: wrap; }
   .barre-envoi.visible { display: flex; }
@@ -307,10 +311,10 @@ function rendreCartes(visibles) {
           ${interet === "non" ? `<span class="badge i-non">👎 Pas intéressée</span>` : ""}
           ${archivee ? `<span class="badge i-arch">🗄 Archivée</span>` : ""}
           ${enCours ? `<span class="badge i-envoi">⏳ En cours d'enregistrement</span>` : ""}
-          ${val(a, "message_vendeur")?.statut === "a_envoyer" ? `<span class="badge i-envoi">✉️ Message à envoyer</span>` : ""}
           ${val(a, "message_vendeur")?.statut === "envoye" ? `<span class="badge i-oui">✉️ Vendeur contacté</span>` : ""}
         </div>
       </header>
+      ${bandeauMessage(a)}
       <div class="facts"><b>${eur(a.prix)}</b>${dernierPrix(a) ? `<s class="small">${eur(dernierPrix(a).avant)}</s>` : ""}<span>${a.annee ?? "?"}</span><span>${kms(a.kilometrage)}</span></div>
       <div class="score" aria-hidden="true"><span style="width:${100 * oui / total}%"></span></div>
       <div class="small">${oui} critères sur ${total} confirmés</div>
@@ -354,6 +358,17 @@ function rendreCartes(visibles) {
   });
 }
 
+function bandeauMessage(a) {
+  const m = val(a, "message_vendeur"), date = d => (d || "").split("-").reverse().join("/");
+  const pasEnregistre = modifs[a.id] && "message_vendeur" in modifs[a.id];
+  if (a.id in brouillons) return `<div class="etat-msg prep">✏️ Message en préparation : relis-le en bas de la fiche, puis clique sur « Valider ».</div>`;
+  if (m && m.statut === "a_envoyer") return pasEnregistre
+    ? `<div class="etat-msg prep">✉️ Message validé : clique sur « Enregistrer » en bas de la page pour le confirmer.</div>`
+    : `<div class="etat-msg pret">✉️ Message prêt : il partira à la prochaine tournée Claude dans Chrome.</div>`;
+  if (m && m.statut === "envoye") return `<div class="etat-msg envoye">✅ Message envoyé au vendeur le ${esc(date(m.date))}.</div>`;
+  return "";
+}
+
 // Message au vendeur : préparé et validé ici, envoyé par la tournée Claude dans Chrome.
 function blocMessage(a) {
   if (!a.url) return "";
@@ -364,7 +379,7 @@ function blocMessage(a) {
       <details><summary>Voir le message</summary>${esc(m.texte).replace(/\n/g, "<br>")}</details></div>`;
   if (a.id in brouillons) return `<label class="small" style="width:100%">Message au vendeur (relis-le et modifie-le si besoin)
       <textarea data-act="brouillon" rows="7" maxlength="1500">${esc(brouillons[a.id])}</textarea></label>
-      <button class="btn primaire" data-act="valider">✉️ Valider : envoyer à la prochaine tournée</button>
+      <button class="btn primaire" data-act="valider">✉️ Valider ce message</button>
       <button class="btn" data-act="abandon">Annuler</button>`;
   return `<button class="btn" data-act="preparer">✉️ Préparer un message au vendeur</button>`;
 }
@@ -461,7 +476,7 @@ fetch("annonces.json?" + Date.now()).then(r => r.json()).then(data => {
   // Oublier les changements « en cours » déjà visibles dans les données publiées.
   for (const [id, m] of Object.entries(envoyes)) {
     const a = annonces.find(x => x.id === +id);
-    if (a && Object.entries(m).every(([k, v]) => (k === "archivee" ? !!a.archivee : (a[k] ?? (k === "note" ? "" : null))) === v)) delete envoyes[id];
+    if (a && Object.entries(m).every(([k, v]) => JSON.stringify(k === "archivee" ? !!a.archivee : (a[k] ?? (k === "note" ? "" : null))) === JSON.stringify(v))) delete envoyes[id];
   }
   const actives = annonces.filter(aRegarder);
   const c = actives.filter(a => a.decision === "À contacter").length;
