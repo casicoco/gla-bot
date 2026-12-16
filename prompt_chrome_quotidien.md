@@ -8,6 +8,9 @@ automatiquement chaque matin : inutile de les ajouter ici.
 
 Pour ajouter une recherche : ajoute une ligne dans « Recherches à ouvrir ».
 
+Avant de l'enregistrer dans l'extension, remplace les trois lignes « Coordonnées » par les
+vraies (dans l'extension seulement : ce fichier est public, ne les écris pas ici).
+
 ---
 
 TOURNÉE DU JOUR : MERCEDES GLA POUR MA MÈRE
@@ -22,7 +25,8 @@ Règles, à respecter tout le long :
 - Si une page affiche « Zugriff verweigert », « Access denied », « accès refusé », un captcha ou
   une vérification anti-robot : quitte ce site tout de suite, sans chercher à contourner, passe
   au site suivant et note-le dans le résumé.
-- Ne contacte aucun vendeur, ne remplis aucun formulaire de contact, ne crée aucun compte.
+- Ne contacte un vendeur QUE pour envoyer un message validé sur la page de suivi (étape 0),
+  avec exactement ce texte. Ne crée aucun compte, ne laisse aucune autre information.
 - 5 annonces déposées au maximum par jour, tous sites confondus.
 
 Recherches à ouvrir (première page de résultats seulement) :
@@ -37,7 +41,24 @@ Pour La Centrale et leboncoin : si les filtres ne sont pas appliqués quand la p
 règle-les à la main (Mercedes GLA, essence, 2024 ou plus récente, 40 000 € maximum, les plus
 récentes d'abord).
 
+Coordonnées pour les formulaires de contact (à remplir dans l'extension) :
+- Nom : <prénom et nom>
+- E-mail : <adresse e-mail>
+- Téléphone : <numéro, ou « ne pas indiquer »>
+
 Étapes :
+0. Messages aux vendeurs. Ouvre https://casicoco.github.io/gla-bot/annonces.json et cherche les
+   annonces dont « message_vendeur » a le statut « a_envoyer ». Pour chacune :
+   - ouvre le lien de l'annonce et le formulaire de contact du vendeur (« Contacter »,
+     « E-Mail an Anbieter », « Nachricht senden »…) ;
+   - écris le message exactement comme il a été validé. Si le site et le vendeur sont allemands,
+     traduis-le fidèlement en allemand, sans rien ajouter, et mets le texte français en dessous ;
+   - remplis seulement le nom, l'e-mail et, s'il est indiqué, le téléphone ci-dessus. Décoche les
+     cases publicitaires ou de financement si elles sont cochées ;
+   - envoie, puis ouvre https://casicoco.github.io/gla-bot/ , clique sur « Marquer comme envoyé »
+     sur la fiche de cette annonce, puis sur « Enregistrer » en bas, et attends « ✅ Enregistré ».
+   Si le formulaire demande un compte, un captcha ou autre chose que ces informations, n'envoie
+   rien et note-le dans le résumé. Une annonce sans message validé : ne contacte pas le vendeur.
 1. Ouvre https://casicoco.github.io/gla-bot/annonces.json et note les annonces déjà suivies
    (leur lien et leur prix ; pour mobile.de, le numéro après « id= »). Ouvre aussi
    https://casicoco.github.io/gla-bot/en_attente.json : ces liens sont à traiter en priorité.
@@ -60,6 +81,7 @@ récentes d'abord).
      « Ajouter ce texte », puis sur « Enregistrer » en bas ; attends « ✅ Enregistré » avant de
      passer à la suivante.
 6. Termine par un résumé court :
+   - messages envoyés aux vendeurs (annonce et vendeur), et ceux qui n'ont pas pu partir ;
    - sites ouverts, et ceux qui ont bloqué ;
    - annonces déposées (titre, prix, lien), en signalant les changements de prix ;
    - les points à vérifier avant d'appeler un vendeur, s'il y en a.

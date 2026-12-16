@@ -186,7 +186,7 @@ async def enregistrer(client: anthropic.AsyncAnthropic, source: str, rapport: st
 
 
 # Champs remplis à la main depuis la page de suivi (jamais écrasés par une nouvelle analyse).
-CHAMPS_PERSO = ("interet", "archivee", "note")
+CHAMPS_PERSO = ("interet", "archivee", "note", "message_vendeur")
 INTERETS = ("oui", "non", None)
 
 
@@ -208,6 +208,17 @@ def appliquer(annonces: list[dict], changements: list[dict]) -> int:
             n += 1
         if "note" in c and isinstance(c["note"], str):
             a["note"] = c["note"].strip()[:500]
+            n += 1
+        # Message au vendeur : validé sur la page (« a_envoyer »), envoyé par la tournée Chrome
+        # (« envoye »), ou annulé. Jamais envoyé sans cette validation.
+        m = c.get("message_vendeur")
+        if isinstance(m, dict) and m.get("statut") in ("a_envoyer", "envoye", "annule") \
+                and isinstance(m.get("texte"), str) and m["texte"].strip():
+            a["message_vendeur"] = {
+                "texte": m["texte"].strip()[:1500],
+                "statut": m["statut"],
+                "date": str(m.get("date") or "")[:10],
+            }
             n += 1
     return n
 

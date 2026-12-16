@@ -157,6 +157,10 @@ try {
   if (e && Date.now() - e.t < 4 * 60 * 1000) envoyes = e.changements || {};
 } catch (_) {}
 
+const brouillons = {};   // messages au vendeur en cours d'écriture : { id: texte }
+const aujourdhui = () => new Date().toISOString().slice(0, 10);
+const brouillonInitial = a => "Bonjour,\n\nVotre annonce de " + a.titre + " m'intéresse. J'aurais quelques questions :\n"
+  + (a.questions_vendeur || []).map(q => "- " + q).join("\n") + "\n\nMerci d'avance pour votre réponse.";
 const val = (a, champ) => {
   if (modifs[a.id] && champ in modifs[a.id]) return modifs[a.id][champ];
   if (envoyes[a.id] && champ in envoyes[a.id]) return envoyes[a.id][champ];
@@ -301,6 +305,8 @@ function rendreCartes(visibles) {
           ${interet === "non" ? `<span class="badge i-non">👎 Pas intéressée</span>` : ""}
           ${archivee ? `<span class="badge i-arch">🗄 Archivée</span>` : ""}
           ${enCours ? `<span class="badge i-envoi">⏳ En cours d'enregistrement</span>` : ""}
+          ${val(a, "message_vendeur")?.statut === "a_envoyer" ? `<span class="badge i-envoi">✉️ Message à envoyer</span>` : ""}
+          ${val(a, "message_vendeur")?.statut === "envoye" ? `<span class="badge i-oui">✉️ Vendeur contacté</span>` : ""}
         </div>
       </header>
       <div class="facts"><b>${eur(a.prix)}</b>${dernierPrix(a) ? `<s class="small">${eur(dernierPrix(a).avant)}</s>` : ""}<span>${a.annee ?? "?"}</span><span>${kms(a.kilometrage)}</span></div>
@@ -322,7 +328,8 @@ function rendreCartes(visibles) {
         <button class="btn b-arch" aria-pressed="${archivee}" data-act="arch">${archivee ? "🗄 Sortir des archives" : "🗄 Archiver"}</button>
         <label class="small" style="width:100%">Note (ex. « doublon de la n°2 », « vendeur appelé »)
           <textarea data-act="note" maxlength="500" rows="2">${esc(note)}</textarea></label>
-      </div>` : ""}
+        ${blocMessage(a)}
+      </div>` : (val(a, "message_vendeur")?.statut === "envoye" ? `<div class="small">✉️ Message envoyé au vendeur le ${esc((val(a, "message_vendeur").date || "").split("-").reverse().join("/"))}</div>` : "")}
     </article>`;
   }).join("");
   el.querySelectorAll(".actions").forEach(bloc => {
@@ -331,7 +338,33 @@ function rendreCartes(visibles) {
     bloc.querySelector('[data-act="non"]').onclick = () => changer(id, "interet", val(a, "interet") === "non" ? null : "non");
     bloc.querySelector('[data-act="arch"]').onclick = () => changer(id, "archivee", !val(a, "archivee"));
     bloc.querySelector('[data-act="note"]').onchange = e => changer(id, "note", e.target.value.trim());
+    const q = s => bloc.querySelector(`[data-act="${s}"]`);
+    if (q("preparer")) q("preparer").onclick = () => { brouillons[id] = brouillonInitial(a); rendre(); };
+    if (q("brouillon")) q("brouillon").oninput = e => { brouillons[id] = e.target.value; };
+    if (q("abandon")) q("abandon").onclick = () => { delete brouillons[id]; rendre(); };
+    if (q("valider")) q("valider").onclick = () => {
+      const t = (brouillons[id] || "").trim(); if (!t) return;
+      delete brouillons[id]; changer(id, "message_vendeur", { texte: t, statut: "a_envoyer", date: aujourdhui() });
+    };
+    const m = val(a, "message_vendeur");
+    if (q("annuler-envoi")) q("annuler-envoi").onclick = () => changer(id, "message_vendeur", { ...m, statut: "annule" });
+    if (q("marquer-envoye")) q("marquer-envoye").onclick = () => changer(id, "message_vendeur", { ...m, statut: "envoye", date: aujourdhui() });
   });
+}
+
+// Message au vendeur : préparé et validé ici, envoyé par la tournée Claude dans Chrome.
+function blocMessage(a) {
+  if (!a.url) return "";
+  const m = val(a, "message_vendeur");
+  const date = d => (d || "").split("-").reverse().join("/");
+  if (m && m.statut === "a_envoyer") return `<div class="note" style="width:100%">✉️ <b>Message validé</b> : il sera envoyé au vendeur à la prochaine tournée Claude dans Chrome.<br><br>${esc(m.texte)}<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;white-space:normal"><button class="btn" data-act="annuler-envoi">Annuler l'envoi</button><button class="btn" data-act="marquer-envoye" id="envoye-${a.id}">Marquer comme envoyé</button></div></div>`;
+  if (m && m.statut === "envoye") return `<div class="small" style="width:100%">✉️ Message envoyé au vendeur le ${esc(date(m.date))}.
+      <details><summary>Voir le message</summary>${esc(m.texte).replace(/\n/g, "<br>")}</details></div>`;
+  if (a.id in brouillons) return `<label class="small" style="width:100%">Message au vendeur (relis-le et modifie-le si besoin)
+      <textarea data-act="brouillon" rows="7" maxlength="1500">${esc(brouillons[a.id])}</textarea></label>
+      <button class="btn primaire" data-act="valider">✉️ Valider : envoyer à la prochaine tournée</button>
+      <button class="btn" data-act="abandon">Annuler</button>`;
+  return `<button class="btn" data-act="preparer">✉️ Préparer un message au vendeur</button>`;
 }
 
 function rendreTableau() {
