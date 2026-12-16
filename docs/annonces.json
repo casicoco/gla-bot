@@ -1186,6 +1186,8 @@
     "decision": "À écarter",
     "raison": "Avec seulement 3 critères sur 15 confirmés et sans label Junge Sterne, c'est la annonce la moins complète suivie. Pour un prix proche, la #1 (36 880 €, 11/15) offre bien plus d'équipements. Le faible kilométrage ne compense pas les nombreux critères manquants.",
     "date": "2026-12-16",
-    "id": 11
+    "id": 11,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
