@@ -2434,6 +2434,8 @@
     "decision": "À écarter",
     "raison": "C'est un GLA 180 avec seulement 6 critères confirmés sur 15, loin des 13 exigés pour ce moteur. Le sinistre signalé et l'usage pro ajoutent des doutes. Les GLA 200 AMG Line #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) sont nettement mieux pour un prix inférieur.",
     "date": "2026-12-16",
-    "id": 22
+    "id": 22,
+    "archivee": true,
+    "note": "Écartée automatiquement à l'analyse."
   }
 ]
