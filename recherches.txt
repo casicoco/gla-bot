@@ -1,8 +1,12 @@
-# Recherches à surveiller : une adresse de page de résultats par ligne.
-# Le plus simple : faire la recherche dans ton navigateur (mobile.de, AutoScout24...),
-# régler les filtres, puis copier l'adresse de la page de résultats ici.
-# Les lignes qui commencent par # sont ignorées.
+# Recherches lancées chaque matin (workflow « Recherche du jour ») : une page de résultats par ligne.
+# Pour en ajouter une : faire la recherche dans le navigateur, trier par « plus récentes »,
+# copier l'adresse de la page de résultats ici. Les lignes qui commencent par # sont ignorées.
+#
+# mobile.de n'est pas ici : le site refuse la lecture automatique. Utiliser plutôt ses alertes
+# e-mail (recherche enregistrée) et transférer les annonces intéressantes au bot.
 
-# mobile.de : ta recherche (Mercedes GLA AMG, 2024-2025, essence, automatique, pro,
-# 40 000 € max, toit panoramique, caméra 360°, attelage fixe...)
-https://suchen.mobile.de/fahrzeuge/search.html?vc=Car&blt=ADAPTIVE_BENDING_LIGHTS&cn=DE&dam=false&fe=PANORAMIC_GLASS_ROOF&fe=KEYLESS_ENTRY&fr=2024%3A2025&ft=PETROL&ms=17200%3B%3B54%3BAMG&p=%3A40000&pa=CAM_360_DEGREES&pa=AUTOMATIC_PARKING&spc=CRUISE_CONTROL&st=DEALER&tct=TRAILER_COUPLING_FIX&tr=AUTOMATIC_GEAR&sb=p&od=up&s=Car&isSearchRequest=true
+# AutoScout24 France : Mercedes GLA, depuis 2023, 42 000 € maximum, plus récentes d'abord
+https://www.autoscout24.fr/lst/mercedes-benz/gla?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1
+
+# AutoScout24 Allemagne : mêmes filtres
+https://www.autoscout24.de/lst/mercedes-benz/gla?atype=C&fregfrom=2023&priceto=42000&sort=age&desc=1

@@ -80,10 +80,6 @@ async def _ouvrir(p, url: str):
         contexte = await navigateur.new_context(
             locale="fr-FR",
             viewport={"width": 1280, "height": 1600},
-            user_agent=(
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-            ),
         )
         page = await contexte.new_page()
         await page.goto(url, wait_until="domcontentloaded", timeout=45_000)
@@ -135,7 +131,8 @@ async def lire(url: str) -> Page:
 # Forme des liens vers une annonce, selon le site.
 ANNONCE_RE = re.compile(
     r"mobile\.de/.*(details\.html\?.*\bid=\d+|d%C3%A9tails\.html\?.*\bid=\d+|détails\.html\?.*\bid=\d+)"
-    r"|autoscout24\.[a-z.]+/(angebote|offres|annunci|ofertas)/"
+    r"|autoscout24\.[a-z.]+/(?:[a-z]{2}/)?(angebote|offres|annunci|ofertas|aanbod)/"
+    r"|occasion\.mercedes-benz\.fr/vehicle\?vehicle="
     r"|leboncoin\.fr/(ad/)?voitures/\d+"
     r"|lacentrale\.fr/auto-occasion-annonce-"
     r"|importemoi\.fr/vehicule/",

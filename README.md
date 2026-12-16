@@ -17,6 +17,20 @@ qui les enregistre dans `docs/annonces.json` (champs `interet`, `archivee`, `not
 Ouverte dans un navigateur normal, la page est en lecture seule. Les mêmes boutons
 👍 / 👎 / 🗄 apparaissent aussi sous chaque nouvelle annonce dans Telegram.
 
+## Recherche du jour (automatique)
+
+Chaque matin vers 7 h 40, le workflow `.github/workflows/recherche.yml` ouvre les pages de
+`recherches.txt` (AutoScout24 France et Allemagne), ignore les annonces déjà suivies et celles
+dont le lien indique une autre couleur que le blanc, analyse les autres (8 au maximum), les
+ajoute au tableau de suivi avec le badge « 🆕 Nouvelle » (les « À écarter » vont directement
+dans les archives) et envoie un récapitulatif Telegram s'il y a du nouveau.
+
+Lancer une recherche tout de suite :
+
+```bash
+gh workflow run recherche.yml --repo casicoco/gla-bot
+```
+
 ## Fonctionnement
 
 Le bot tourne en continu sur GitHub Actions (`.github/workflows/bot.yml`).

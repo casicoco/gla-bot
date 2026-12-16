@@ -125,6 +125,8 @@ const eur = n => n == null ? "?" : n.toLocaleString("fr-FR") + " €";
 const kms = n => n == null ? "?" : n.toLocaleString("fr-FR") + " km";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const nbOui = a => a.criteres.filter(c => c.statut === "oui").length;
+// Ajoutée il y a moins de 3 jours (par ta maman ou par la recherche du matin).
+const nouvelle = a => a.date && (Date.now() - new Date(a.date + "T00:00:00").getTime()) < 3 * 86400000;
 
 // La page est modifiable seulement quand elle est ouverte depuis le bot Telegram :
 // les changements partent alors au bot (seules les personnes autorisées peuvent l'utiliser).
@@ -177,6 +179,7 @@ function trier(liste) {
 
 const FILTRES = {
   "Actives": a => !val(a, "archivee"),
+  "🆕 Nouvelles": a => !val(a, "archivee") && nouvelle(a),
   "👍 Intéressée": a => !val(a, "archivee") && val(a, "interet") === "oui",
   "À contacter": a => !val(a, "archivee") && a.decision === "À contacter",
   "À étudier": a => !val(a, "archivee") && a.decision === "À étudier",
@@ -235,6 +238,7 @@ function rendreCartes(visibles) {
         <div><h3>${esc(a.titre)}</h3><span class="num">n°${a.id} · ajoutée le ${esc(a.date)}</span></div>
         <div class="badges">
           <span class="badge ${CLASSE[a.decision]}">${esc(a.decision)}</span>
+          ${nouvelle(a) ? `<span class="badge i-envoi">🆕 Nouvelle</span>` : ""}
           ${interet === "oui" ? `<span class="badge i-oui">👍 Intéressée</span>` : ""}
           ${interet === "non" ? `<span class="badge i-non">👎 Pas intéressée</span>` : ""}
           ${archivee ? `<span class="badge i-arch">🗄 Archivée</span>` : ""}

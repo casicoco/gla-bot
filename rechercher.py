@@ -12,6 +12,7 @@ Chaque annonce analysée coûte un appel à Claude : la limite évite les mauvai
 
 import argparse
 import asyncio
+import re
 from pathlib import Path
 
 from telegram import Bot
@@ -22,6 +23,24 @@ from bot import ALLOWED_IDS, PAGE_SUIVI, TELEGRAM_TOKEN, contenu_des_liens, trai
 from lecteur import liens_annonces
 
 FICHIER_RECHERCHES = Path(__file__).parent / "recherches.txt"
+
+# Couleurs autres que le blanc, telles qu'elles apparaissent dans les liens AutoScout24
+# (« …-essence-gris-cat_… »). Une annonce dont le lien en contient une est ignorée sans
+# analyse : le blanc est indispensable, inutile de payer une analyse.
+AUTRES_COULEURS = {
+    "gris", "noir", "rouge", "bleu", "argent", "vert", "marron", "beige", "jaune", "orange", "violet", "or", "bronze",
+    "grau", "schwarz", "rot", "blau", "silber", "gruen", "grun", "braun", "gelb", "violett", "gold",
+    "grey", "gray", "black", "red", "blue", "silver", "green", "brown", "yellow",
+}
+
+
+def couleur_exclue(url: str) -> bool:
+    """True si le lien d'une annonce indique une couleur qui n'est pas le blanc."""
+    m = re.search(r"/(?:angebote|offres|annunci|ofertas|aanbod)/([^/?#]+)", url)
+    if not m:
+        return False
+    mots = set(m.group(1).lower().split("-"))
+    return bool(mots & AUTRES_COULEURS) and not mots & {"blanc", "weiss", "white", "polarweiss", "digitalweiss"}
 ORDRE = {"À contacter": 0, "À étudier": 1, "À écarter": 2}
 
 
@@ -34,8 +53,12 @@ def recapitulatif(fiches: list[dict], bloques: int, restants: int) -> str:
     if not fiches:
         texte = "🔎 Recherche terminée : aucune nouvelle annonce."
     else:
-        texte = f"🔎 Recherche terminée : {len(fiches)} nouvelle(s) annonce(s) ajoutée(s) au suivi.\n"
-        for f in sorted(fiches, key=lambda f: (ORDRE.get(f["decision"], 9), f.get("prix") or 1e9)):
+        gardees = [f for f in fiches if f["decision"] != "À écarter"]
+        texte = (f"🔎 Recherche du jour : {len(fiches)} nouvelle(s) annonce(s) analysée(s), "
+                 f"{len(gardees)} intéressante(s).\n")
+        if len(gardees) < len(fiches):
+            texte += f"({len(fiches) - len(gardees)} écartée(s), rangée(s) dans les archives.)\n"
+        for f in sorted(gardees, key=lambda f: (ORDRE.get(f["decision"], 9), f.get("prix") or 1e9)):
             prix = f"{f['prix']:,} €".replace(",", " ") if f.get("prix") else "prix ?"
             texte += f"\n• {f['decision']} : {f['titre']}, {f.get('annee') or '?'}, {prix}\n  {f['url']}"
     if bloques:
@@ -66,11 +89,18 @@ async def main(maximum: int) -> None:
         if bloquee:
             print(f"❌ Page de recherche bloquée : {r[:80]}")
             continue
-        neufs = [l for l in liens if suivi._cle_url(l) not in connus]
-        print(f"🔎 {len(liens)} annonces trouvées, dont {len(neufs)} nouvelles : {r[:80]}")
-        for l in neufs:
+        neufs, ecartees = [], 0
+        for l in liens:
+            if suivi._cle_url(l) in connus:
+                continue
             connus.add(suivi._cle_url(l))
-            nouveaux.append(l)
+            if couleur_exclue(l):
+                ecartees += 1
+            else:
+                neufs.append(l)
+        print(f"🔎 {len(liens)} annonces trouvées, {len(neufs)} nouvelles à analyser, "
+              f"{ecartees} ignorées (pas blanches) : {r[:80]}")
+        nouveaux.extend(neufs)
 
     a_traiter, restants = nouveaux[:maximum], max(0, len(nouveaux) - maximum)
     fiches, bloques = [], 0
@@ -88,11 +118,16 @@ async def main(maximum: int) -> None:
             if res["fiche"]:
                 fiches.append(res["fiche"])
                 print(f"   ✅ {res['fiche']['decision']} : {res['fiche']['titre']}")
+                if res["fiche"]["decision"] == "À écarter":
+                    await suivi.modifier([{"id": res["fiche"]["id"], "archivee": True,
+                                           "note": "Écartée automatiquement par la recherche du jour."}])
             else:
                 print("   ⚠️ Analyse ou enregistrement impossible.")
 
         message = recapitulatif(fiches, bloques, restants)
         print("\n" + message)
+        if not fiches and not bloques:
+            return  # rien de neuf : pas de message
         for chat_id in ALLOWED_IDS:
             for i in range(0, len(message), 4000):
                 await bot.send_message(chat_id, message[i : i + 4000])

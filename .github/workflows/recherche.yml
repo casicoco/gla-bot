@@ -1,0 +1,35 @@
+name: Recherche du jour
+
+# Chaque matin (vers 7 h 40, heure de Paris), cherche les nouvelles annonces de GLA sur les
+# pages de recherches.txt, analyse celles qui peuvent être blanches (8 au maximum), les ajoute
+# au tableau de suivi et envoie un récapitulatif sur Telegram s'il y a du nouveau.
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch: # pour lancer à la main : gh workflow run recherche.yml --repo casicoco/gla-bot
+
+permissions:
+  contents: write # enregistre les annonces dans docs/annonces.json
+
+concurrency:
+  group: recherche-gla
+  cancel-in-progress: false
+
+jobs:
+  recherche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Chercher et analyser
+        run: python rechercher.py --max 8
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALLOWED_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
+          NAVIGATEUR: chrome # Google Chrome est déjà installé sur les serveurs GitHub
