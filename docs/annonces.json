@@ -1978,5 +1978,114 @@
     "id": 18,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2025,
+    "kilometrage": 12228,
+    "prix": 36979,
+    "vendeur": "Assenheimer+Mulfinger GmbH & Co.KG, concessionnaire Mercedes officiel, Heilbronn, Allemagne",
+    "url": "https://www.mobile.de/fr/vehicles/details.html?id=461333432",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Garantie mentionnée, label non cité"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Avec assistant feux de route adaptatif"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Pack Advanced Plus présent, semble équivalent"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket mit 360-Kamera"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Panorama-Schiebedach"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Avec Android Auto"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "oui",
+        "detail": "Attelage pivotant"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "non",
+        "detail": "Pneus été"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "doute",
+        "detail": "Pack Sitzkomfort, réglage électrique non confirmé"
+      }
+    ],
+    "points_forts": [
+      "Bon modèle : GLA 200 essence 163 ch AMG Line, blanc Polarweiß",
+      "Prix bas (36 979 €), parmi les moins chers des GLA 200 AMG Line suivis",
+      "11/15 critères confirmés dont Pack Nuit, MULTIBEAM, toit panoramique, caméra 360°, attelage",
+      "Concessionnaire Mercedes officiel bien noté (4,6/5), 1 propriétaire"
+    ],
+    "points_faibles": [
+      "Ancienne voiture de location (Einsatz als Mietfahrzeug)",
+      "Pneus été uniquement",
+      "Label Junge Sterne, Pack Premium et sièges électriques non confirmés",
+      "Kilométrage un peu plus élevé que #1 (12 228 km contre 9 987 km)"
+    ],
+    "questions_vendeur": [
+      "L'annonce indique « Einsatz als Mietfahrzeug » : la voiture a-t-elle servi de voiture de location ? Pouvez-vous fournir l'historique d'entretien ?",
+      "La voiture est-elle vendue avec le label et la garantie Junge Sterne ? Quelle durée de garantie ?",
+      "Le pack Advanced Plus remplace-t-il l'ancien Pack Premium ? Que contient-il exactement ?",
+      "Les sièges avant ont-ils un réglage électrique (avec mémoire) ? Le pack Sitzkomfort le comprend-il ?",
+      "Un jeu de pneus 4 saisons ou hiver peut-il être ajouté ou inclus dans le prix ?",
+      "Où se trouve la voiture actuellement ? Quand peut-on venir la voir ?"
+    ],
+    "decision": "À contacter",
+    "raison": "C'est un vrai GLA 200 essence AMG Line blanc, avec 11/15 critères confirmés pour 36 979 €, soit le même niveau que l'annonce #1 pour un prix quasi identique, et mieux équipée que #4, #7, #8 ou #9 plus chères. Le passé de voiture de location est à éclaircir par téléphone, mais elle mérite un appel.",
+    "date": "2026-12-16",
+    "id": 19
   }
 ]
