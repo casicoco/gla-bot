@@ -2445,5 +2445,122 @@
     "id": 22,
     "archivee": true,
     "note": "Écartée automatiquement à l'analyse."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus",
+    "annee": 2025,
+    "kilometrage": 19000,
+    "prix": 34990,
+    "vendeur": "LMDA Automobiles, mandataire professionnel, Marckolsheim (67390), France",
+    "url": "https://www.leboncoin.fr/ad/voitures/3228471173",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc, teinte exacte non précisée"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Non mentionné, mandataire : peu probable"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Projecteurs LED High Performance"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Quelques éléments présents, pack non nommé"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Recharge sans fil pour smartphone"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, souvent de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Sièges sport chauffants"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique EASY-PACK"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "doute",
+        "detail": "Non mentionné"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, blanc",
+      "Prix le plus bas des GLA 200 suivis (34 990 €)",
+      "Première main, entretien réseau Mercedes, non accidenté",
+      "Hayon électrique, recharge induction, sièges chauffants"
+    ],
+    "points_faibles": [
+      "Pas de phares MULTIBEAM LED",
+      "Pas de caméra 360°, seulement caméra de recul",
+      "Kilométrage incohérent (16 000 ou 19 000 km)",
+      "Mandataire, label Junge Sterne très improbable",
+      "Seulement 4/15 critères confirmés"
+    ],
+    "questions_vendeur": [
+      "Quel est le vrai kilométrage, 16 000 ou 19 000 km ?",
+      "La voiture a-t-elle le label Junge Sterne ou une garantie officielle Mercedes ? Jusqu'à quand ?",
+      "Pouvez-vous envoyer la liste complète des codes options d'origine ?",
+      "Les phares sont-ils bien des LED High Performance et non des MULTIBEAM ?",
+      "Caméra de recul seule ou caméra 360° ?",
+      "Y a-t-il le Pack Nuit ?",
+      "Y a-t-il le Pack Premium ?",
+      "Y a-t-il un toit panoramique ?",
+      "Apple CarPlay est-il présent ?",
+      "Le volant est-il chauffant ?",
+      "Y a-t-il un attelage ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Les sièges avant sont-ils électriques ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Seulement 4/15 critères confirmés, avec phares MULTIBEAM et caméra 360° absents, ce qui la place au niveau des #7 et #8 écartées. Les #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) offrent bien plus pour un prix très proche. Le prix bas ne compense pas les options manquantes ni le kilométrage incohérent.",
+    "date": "2026-12-16",
+    "id": 23
   }
 ]
