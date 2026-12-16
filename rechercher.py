@@ -51,8 +51,10 @@ def charger_recherches() -> list[str]:
     return [l.strip() for l in lignes if l.strip() and not l.strip().startswith("#")]
 
 
-def recapitulatif(fiches: list[dict], bloques: int, restants: int) -> str:
-    if not fiches:
+def recapitulatif(fiches: list[dict], bloques: int, restants: int, en_attente: int = 0) -> str:
+    if not fiches and en_attente:
+        texte = "🔎 Recherche du jour : pas de nouvelle annonce."
+    elif not fiches:
         texte = "🔎 Recherche terminée : aucune nouvelle annonce."
     else:
         gardees = [f for f in fiches if f["decision"] != "À écarter"]
@@ -67,6 +69,9 @@ def recapitulatif(fiches: list[dict], bloques: int, restants: int) -> str:
         texte += f"\n\n⚠️ {bloques} annonce(s) n'ont pas pu être ouvertes."
     if restants:
         texte += f"\n\n{restants} autre(s) annonce(s) trouvée(s), à analyser au prochain passage."
+    if en_attente:
+        texte += (f"\n\n⏳ Rappel : {en_attente} lien(s) mobile.de en attente. Pour les vérifier, utilise "
+                  "Claude dans Chrome (prompt_chrome.md) puis colle le résultat ici.")
     if PAGE_SUIVI:
         texte += f"\n\nTableau de suivi : {PAGE_SUIVI}"
     return texte
@@ -126,9 +131,11 @@ async def main(maximum: int) -> None:
             else:
                 print("   ⚠️ Analyse ou enregistrement impossible.")
 
-        message = recapitulatif(fiches, bloques, restants)
+        suivi.synchroniser()
+        en_attente = len(attente.charger())
+        message = recapitulatif(fiches, bloques, restants, en_attente)
         print("\n" + message)
-        if not fiches and not bloques:
+        if not fiches and not bloques and not en_attente:
             return  # rien de neuf : pas de message
         for chat_id in ALLOWED_IDS:
             for i in range(0, len(message), 4000):
