@@ -1633,5 +1633,114 @@
     "raison": "Avec 10 critères sur 15, elle est moins complète que l'annonce #1 (11/15, même prix 36 880 €), et il manque des critères importants : Pack Premium, caméra 360°, volant chauffant et sièges électriques. Elle reste toutefois mieux placée que les démonstrateurs #5 et #6 (10/15 mais plus chers) grâce à son prix très bon et à sa version 220 d 4MATIC. Son passé de voiture de location et son emplacement inconnu sont à clarifier avant de la considérer sérieusement.",
     "date": "2026-12-16",
     "id": 15
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 d AMG Special Edition",
+    "annee": 2025,
+    "kilometrage": 2090,
+    "prix": 33890,
+    "vendeur": "Garage Mercedes Stern-Center, Regensburg, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-d-amg-special-edition+ahk+distronic+kam+-diesel-weiss-cat_ma47gr100102ge572mt979tr478363-49fa0706-7dc8-4689-9ebb-8858094be7db",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß (blanc polaire)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "24 mois de garantie"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Seul le pack Advanced Plus est cité"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul et aide au stationnement seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Android Auto aussi"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "oui",
+        "detail": "Crochet repliable"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Pneus non mentionnés"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglages manuels avec soutien lombaire"
+      }
+    ],
+    "points_forts": [
+      "Prix le plus bas des GLA 2025 récents suivis (33 890 €)",
+      "Très faible kilométrage (2 090 km)",
+      "Label Junge Sterne avec 24 mois de garantie",
+      "Blanc polaire avec Pack Nuit et MULTIBEAM LED",
+      "Attelage repliable, volant et sièges chauffants, coffre électrique"
+    ],
+    "points_faibles": [
+      "Pas de caméra 360°",
+      "Pas de toit panoramique",
+      "Pas de sièges électriques",
+      "Pack Premium incertain (Advanced Plus cité)",
+      "Motorisation diesel 180 d, la moins puissante",
+      "Achat en Allemagne (démarches d'import)"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle le pack Premium, ou seulement le pack Advanced Plus ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Pouvez-vous confirmer qu'il n'y a ni caméra 360°, ni toit panoramique, ni sièges électriques ?"
+    ],
+    "decision": "À contacter",
+    "raison": "Avec 10/15 critères confirmés, elle égale les #5, #6 et #15 mais coûte 3 000 à 7 000 € de moins, avec seulement 2 090 km. Elle est aussi 3 000 € moins chère que la #1 (11/15), pour un critère de moins. Le rapport qualité-prix justifie un appel, en gardant en tête la motorisation diesel 180 d.",
+    "date": "2026-12-16",
+    "id": 16
   }
 ]
