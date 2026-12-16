@@ -32,8 +32,10 @@ Recherches à ouvrir (première page de résultats seulement) :
 2. Ouvre chaque recherche. Accepte le bandeau de cookies si besoin. Relève les annonces de la
    première page : titre, prix, année, kilométrage, couleur si visible, lien.
 3. Garde les annonces qui ne sont pas déjà suivies. Laisse de côté celles qui ne sont visiblement
-   pas un GLA 200 essence en finition AMG Line, ou pas blanches. Ajoute les liens en attente de
-   l'étape 1. Au total, 5 au maximum.
+   pas un GLA 200 ou GLA 180 essence en finition AMG Line, ou pas blanches (un GLA 180 n'est
+   intéressant que s'il a presque toutes les options). Ajoute les liens en attente de l'étape 1.
+   Ajoute aussi les annonces déjà suivies dont le prix affiché a changé : les redéposer met leur
+   fiche à jour. Au total, 5 au maximum.
 4. Pour chacune : ouvre l'annonce, clique sur tous les « voir plus », « afficher plus »,
    « mehr anzeigen », « alle anzeigen », « Weiterlesen », puis récupère tout le texte de la page :
    caractéristiques, liste complète des équipements, description du vendeur.

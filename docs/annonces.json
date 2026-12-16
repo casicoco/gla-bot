@@ -3,7 +3,7 @@
     "titre": "Mercedes-Benz GLA 200 AMG Line",
     "annee": 2025,
     "kilometrage": 9987,
-    "prix": 36880,
+    "prix": 35390,
     "vendeur": "Concessionnaire Mercedes Jürgens, Lüdenscheid, Allemagne",
     "url": "https://www.mobile.de/fr/voiture/d%C3%A9tails.html?id=43073965082592",
     "criteres": [
@@ -103,7 +103,8 @@
     "decision": "À contacter",
     "raison": "C'est l'annonce la moins chère suivie (36 880 €), avec 11 critères sur 15 comme la #1 (37 470 €, À contacter), pour un kilométrage proche. Seul le label Junge Sterne reste à confirmer auprès du vendeur.",
     "date": "2026-11-24",
-    "id": 1
+    "id": 1,
+    "note": "Prix baissé de 36 880 € à 35 390 € (vu le 16/12)."
   },
   {
     "titre": "Mercedes-Benz GLA 180 AMG Line",

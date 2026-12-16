@@ -140,6 +140,21 @@ ANNONCE_RE = re.compile(
 )
 
 
+def vignette_exclue(texte: str) -> bool:
+    """Tri préalable d'une vignette de résultats (texte affiché) : GLA 200 essence AMG Line,
+    2024 ou plus récente, 40 000 € maximum. En cas de doute, on garde (l'analyse tranchera)."""
+    t = texte.lower()
+    if re.search(r"diesel|hybride|électrique|electrique|kwh|progressive|\bstyle\b|gla 200 d\b", t):
+        return True
+    annees = [int(a) for a in re.findall(r"\b\d{2}\.\d{2}\.(20\d{2})\b", t)]
+    if annees and max(annees) < 2024:
+        return True
+    prix = [int(p.replace(" ", "").replace("\u202f", "").replace(".", "")) for p in re.findall(r"(\d{2}[ .\u202f]?\d{3})\s*€", texte)]
+    if prix and min(prix) > 40000:
+        return True
+    return False
+
+
 async def liens_annonces(url_recherche: str) -> tuple[list[str], bool]:
     """Ouvre une page de résultats et renvoie (liens des annonces trouvées, page bloquée ?)."""
     async with async_playwright() as p:
@@ -149,6 +164,16 @@ async def liens_annonces(url_recherche: str) -> tuple[list[str], bool]:
             if len(texte) < 800 or BLOQUE_RE.search(texte[:3000]):
                 return [], True
             hrefs = await page.evaluate("() => [...document.querySelectorAll('a[href]')].map(a => a.href)")
+            # Mercedes-Benz Occasions (occasion.mercedes-benz.fr) : les vignettes ne sont pas des liens,
+            # mais portent le numéro du véhicule (id="resultListItem18477887").
+            vignettes = await page.evaluate(
+                "() => [...document.querySelectorAll('[id^=resultListItem]')]"
+                ".map(e => ({id: e.id.slice(14), texte: e.innerText}))"
+            )
+            origine = re.match(r"https?://[^/]+", page.url).group(0)
+            for v in vignettes:
+                if v["id"].isdigit() and not vignette_exclue(v["texte"]):
+                    hrefs.append(f"{origine}/vehicle?vehicle={v['id']}")
             vus, liens = set(), []
             for h in hrefs:
                 if ANNONCE_RE.search(h):

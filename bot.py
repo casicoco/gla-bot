@@ -91,9 +91,10 @@ Méthode :
 - ❓ = doute : pas mentionné mais la liste semble incomplète, mention ambiguë, ou seulement déduit
   (ex. inclus normalement dans un pack). Explique toujours le doute en quelques mots.
 - Ne devine jamais : en cas d'hésitation, mets ❓.
-- Vérifie aussi que c'est bien un GLA 200 essence (163 ch) en finition AMG Line : un GLA 200 d (diesel),
-  un hybride, un GLA 180, 220, 250, 35 ou 45, ou une finition Progressive ou Style ne convient pas
-  (ni un GLB, GLC...). Sinon, signale-le en premier.
+- Vérifie aussi le modèle : il faut un GLA 200 essence (163 ch) en finition AMG Line. Un GLA 180 essence
+  AMG Line est acceptable seulement s'il a presque toutes les options (au moins 13 critères sur 15
+  confirmés). Un diesel (200 d, 180 d), un hybride, un GLA 220, 250, 35 ou 45, une finition Progressive
+  ou Style ne conviennent pas (ni un GLB, GLC...). Si le modèle ne convient pas, signale-le en premier.
 
 Réponds en français simple, pour une personne non technicienne, en texte brut pour Telegram
 (pas de Markdown, pas de tableaux, pas de **). Format exact :

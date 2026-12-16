@@ -10,3 +10,15 @@ https://www.autoscout24.fr/lst/mercedes-benz/gla-200?atype=C&fuel=B&fregfrom=202
 
 # AutoScout24 Allemagne : mêmes filtres
 https://www.autoscout24.de/lst/mercedes-benz/gla-200?atype=C&fuel=B&fregfrom=2024&priceto=40000&sort=age&desc=1
+
+# GLA 180 essence : acceptés seulement s'ils ont presque toutes les options (13 critères sur 15)
+https://www.autoscout24.fr/lst/mercedes-benz/gla-180?atype=C&fuel=B&fregfrom=2024&priceto=40000&sort=age&desc=1
+https://www.autoscout24.de/lst/mercedes-benz/gla-180?atype=C&fuel=B&fregfrom=2024&priceto=40000&sort=age&desc=1
+
+# Mercedes-Benz Occasions (réseau officiel français, « Mercedes-Benz Certified ») : GLA 200.
+# Le site ne propose pas de tri dans l'adresse : on lit les 4 premières pages, et le tri
+# préalable écarte diesel, hybride, Progressive, avant 2024 et plus de 40 000 €.
+https://occasion.mercedes-benz.fr/vehicles/gla-200-occasion?page=1
+https://occasion.mercedes-benz.fr/vehicles/gla-200-occasion?page=2
+https://occasion.mercedes-benz.fr/vehicles/gla-200-occasion?page=3
+https://occasion.mercedes-benz.fr/vehicles/gla-200-occasion?page=4

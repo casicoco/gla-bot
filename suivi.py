@@ -96,7 +96,7 @@ Critères (un statut par critère, dans cet ordre, noms exacts) :
 Décision :
 - "À contacter" : bonne candidate, mérite un appel au vendeur.
 - "À étudier" : intéressante mais doutes importants ou prix à discuter.
-- "À écarter" : pas un GLA 200 essence en finition AMG Line (un GLA 200 d diesel, un hybride, un GLA 180, 220, 250, 35 ou 45, une finition Progressive ou Style ne conviennent pas), mauvaise couleur, trop de critères manquants, ou nettement moins
+- "À écarter" : pas un GLA 200 essence en finition AMG Line (un GLA 180 essence AMG Line seulement avec au moins 13 critères sur 15 confirmés ; diesel, hybride, GLA 220, 250, 35 ou 45, finition Progressive ou Style ne conviennent pas), mauvaise couleur, trop de critères manquants, ou nettement moins
   bien que d'autres annonces pour un prix comparable.
 Compare avec les annonces déjà suivies pour justifier la décision.
 
