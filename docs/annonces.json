@@ -1306,5 +1306,112 @@
     "id": 12,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 d Advanced",
+    "annee": 2026,
+    "kilometrage": 14700,
+    "prix": 30950,
+    "vendeur": "Cars Benelux, garage indépendant, Steinfort, Luxembourg",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-180-cdi-advanced-8g-dct-sg-chff-gps-lane-hayon-el-1-m-diesel-blanc-cat_ma47mo20492-0b897b5f-3f5a-48d4-b767-ad01c3d6ec1f",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Extérieur blanc, intérieur noir"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "non",
+        "detail": "Garage indépendant, garantie usine jusqu'en 02/2028"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Calandre chromée sur les photos"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Seulement « Phares LED », probablement LED simples"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Finition Advanced"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul et radars seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Souvent de série, mais non indiqué"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Seulement des barres de toit"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Type de pneus non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Seulement réglage lombaire électrique"
+      }
+    ],
+    "points_forts": [
+      "Prix très bas (30 950 €)",
+      "Couleur blanche",
+      "Immatriculée 02/2026, garantie usine jusqu'en 02/2028",
+      "Hayon électrique et sièges chauffants"
+    ],
+    "points_faibles": [
+      "Seulement 3 critères sur 15 confirmés",
+      "Finition Advanced de base, sans pack Premium ni Pack Nuit",
+      "Pas de caméra 360°, toit panoramique ni attelage",
+      "Garage indépendant, pas de label Junge Sterne",
+      "Diesel 116 ch"
+    ],
+    "questions_vendeur": [
+      "Les phares sont-ils des MULTIBEAM LED ou des LED classiques ?",
+      "La voiture a-t-elle Apple CarPlay ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Le prix est bas, mais seulement 3 critères sur 15 sont confirmés, comme les annonces #11 et #12 déjà écartées. L'annonce #1, pour environ 6 000 € de plus, coche 11 critères. Les deux GLA 180 d de Metz repérés sur la même page semblent bien plus proches de la recherche.",
+    "date": "2026-12-16",
+    "id": 13
   }
 ]
