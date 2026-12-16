@@ -143,6 +143,17 @@ async def analyser(content: list[dict]) -> str | None:
     return texte or None
 
 
+def changement_prix(fiche: dict) -> str:
+    """« 📉 Prix : 36 880 € → 35 390 € (−1 490 €) » si le prix vient de changer, sinon ""."""
+    h = fiche.get("historique_prix") or []
+    if not h or h[-1].get("date") != fiche.get("date"):
+        return ""
+    avant, apres = h[-1]["avant"], h[-1]["apres"]
+    ecart = apres - avant
+    f = lambda n: f"{n:,} €".replace(",", " ")
+    return f"\n{'📉' if ecart < 0 else '📈'} Prix : {f(avant)} → {f(apres)} ({'−' if ecart < 0 else '+'}{f(abs(ecart))})"
+
+
 def clavier_suivi():
     """Bouton en bas de Telegram qui ouvre la page de suivi dans Telegram (modifiable)."""
     if not PAGE_SUIVI:
@@ -239,6 +250,7 @@ async def enregistrer_et_annoncer(bot, chat_id: int, source: str, rapport: str, 
         return False
     if fiche and annoncer:
         lien = f"\nTableau de suivi : {PAGE_SUIVI}" if PAGE_SUIVI else ""
+        lien = changement_prix(fiche) + lien
         await bot.send_message(
             chat_id,
             f"📋 Ajoutée au suivi (annonce n°{fiche['id']})\n"

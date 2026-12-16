@@ -104,7 +104,14 @@
     "raison": "C'est l'annonce la moins chère suivie (36 880 €), avec 11 critères sur 15 comme la #1 (37 470 €, À contacter), pour un kilométrage proche. Seul le label Junge Sterne reste à confirmer auprès du vendeur.",
     "date": "2026-11-24",
     "id": 1,
-    "note": "Prix baissé de 36 880 € à 35 390 € (vu le 16/12)."
+    "note": null,
+    "historique_prix": [
+      {
+        "date": "2026-12-16",
+        "avant": 36880,
+        "apres": 35390
+      }
+    ]
   },
   {
     "titre": "Mercedes-Benz GLA 180 AMG Line",

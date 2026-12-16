@@ -165,6 +165,12 @@ async def enregistrer(client: anthropic.AsyncAnthropic, source: str, rapport: st
             for cle in CHAMPS_PERSO:
                 if cle in existante:
                     data[cle] = existante[cle]
+            # Noter les changements de prix (affichés clairement sur la page).
+            historique = list(existante.get("historique_prix") or [])
+            if existante.get("prix") and data.get("prix") and data["prix"] != existante["prix"]:
+                historique.append({"date": data["date"], "avant": existante["prix"], "apres": data["prix"]})
+            if historique:
+                data["historique_prix"] = historique
             annonces[annonces.index(existante)] = data
         else:
             data["id"] = max((a["id"] for a in annonces), default=0) + 1

@@ -125,6 +125,9 @@ const eur = n => n == null ? "?" : n.toLocaleString("fr-FR") + " €";
 const kms = n => n == null ? "?" : n.toLocaleString("fr-FR") + " km";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const nbOui = a => a.criteres.filter(c => c.statut === "oui").length;
+// Dernier changement de prix : {avant, apres, date} ou null.
+const dernierPrix = a => (a.historique_prix && a.historique_prix.length) ? a.historique_prix[a.historique_prix.length - 1] : null;
+const ecartPrix = a => { const h = dernierPrix(a); return h ? h.apres - h.avant : 0; };
 // Ajoutée il y a moins de 3 jours (par ta maman ou par la recherche du matin).
 const nouvelle = a => a.date && (Date.now() - new Date(a.date + "T00:00:00").getTime()) < 3 * 86400000;
 
@@ -188,6 +191,7 @@ function trier(liste) {
 const FILTRES = {
   "À regarder": a => !val(a, "archivee") && a.decision !== "À écarter",
   "🆕 Nouvelles": a => !val(a, "archivee") && nouvelle(a),
+  "📉 Prix en baisse": a => !val(a, "archivee") && ecartPrix(a) < 0,
   "👍 Intéressée": a => !val(a, "archivee") && val(a, "interet") === "oui",
   "À contacter": a => !val(a, "archivee") && a.decision === "À contacter",
   "À étudier": a => !val(a, "archivee") && a.decision === "À étudier",
@@ -291,15 +295,18 @@ function rendreCartes(visibles) {
         <div class="badges">
           <span class="badge ${CLASSE[a.decision]}">${esc(a.decision)}</span>
           ${nouvelle(a) ? `<span class="badge i-envoi">🆕 Nouvelle</span>` : ""}
+          ${ecartPrix(a) < 0 ? `<span class="badge i-oui">📉 Prix en baisse : −${eur(-ecartPrix(a))}</span>` : ""}
+          ${ecartPrix(a) > 0 ? `<span class="badge i-non">📈 Prix en hausse : +${eur(ecartPrix(a))}</span>` : ""}
           ${interet === "oui" ? `<span class="badge i-oui">👍 Intéressée</span>` : ""}
           ${interet === "non" ? `<span class="badge i-non">👎 Pas intéressée</span>` : ""}
           ${archivee ? `<span class="badge i-arch">🗄 Archivée</span>` : ""}
           ${enCours ? `<span class="badge i-envoi">⏳ En cours d'enregistrement</span>` : ""}
         </div>
       </header>
-      <div class="facts"><b>${eur(a.prix)}</b><span>${a.annee ?? "?"}</span><span>${kms(a.kilometrage)}</span></div>
+      <div class="facts"><b>${eur(a.prix)}</b>${dernierPrix(a) ? `<s class="small">${eur(dernierPrix(a).avant)}</s>` : ""}<span>${a.annee ?? "?"}</span><span>${kms(a.kilometrage)}</span></div>
       <div class="score" aria-hidden="true"><span style="width:${100 * oui / total}%"></span></div>
       <div class="small">${oui} critères sur ${total} confirmés</div>
+      ${(a.historique_prix || []).length ? `<div class="small">Historique du prix : ${a.historique_prix.map(h => `${eur(h.avant)} → ${eur(h.apres)} le ${esc(h.date.split("-").reverse().join("/"))}`).join(" ; ")}</div>` : ""}
       <p class="raison">${esc(a.raison)}</p>
       ${!EDITION && note ? `<div class="note">📝 ${esc(note)}</div>` : ""}
       ${liste("Points forts", a.points_forts)}${liste("Points faibles", a.points_faibles)}
@@ -343,7 +350,7 @@ function rendreTableau() {
   const pMin = min("prix"), kMin = min("kilometrage"), aMax = max("annee"), oMax = Math.max(...visibles.map(nbOui));
   let html = `<thead><tr><th>Annonce</th>${visibles.map(a =>
     `<th>n°${a.id}${val(a, "interet") === "oui" ? " 👍" : val(a, "interet") === "non" ? " 👎" : ""}<br><span class="badge ${CLASSE[a.decision]}">${esc(a.decision)}</span></th>`).join("")}</tr></thead><tbody>`;
-  html += ligne("Prix", visibles.map(a => cell(eur(a.prix), a.prix === pMin && plusieurs)), false);
+  html += ligne("Prix", visibles.map(a => cell(eur(a.prix) + (ecartPrix(a) < 0 ? " 📉" : ecartPrix(a) > 0 ? " 📈" : ""), a.prix === pMin && plusieurs)), false);
   html += ligne("Année", visibles.map(a => cell(a.annee ?? "?", a.annee === aMax && plusieurs)), false);
   html += ligne("Kilométrage", visibles.map(a => cell(kms(a.kilometrage), a.kilometrage === kMin && plusieurs)), false);
   html += ligne("Critères confirmés", visibles.map(a => cell(`${nbOui(a)} / ${a.criteres.length}`, nbOui(a) === oMax && plusieurs)), false);

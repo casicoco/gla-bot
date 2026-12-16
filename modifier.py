@@ -12,7 +12,7 @@ from telegram import Bot
 
 import attente
 import suivi
-from bot import ALLOWED_IDS, PAGE_SUIVI, TELEGRAM_TOKEN, contenu_des_liens, traiter
+from bot import ALLOWED_IDS, PAGE_SUIVI, TELEGRAM_TOKEN, changement_prix, contenu_des_liens, traiter
 from lecteur import trouver_liens
 
 
@@ -66,7 +66,8 @@ async def main() -> None:
             if f:
                 prix = f"{f['prix']:,} €".replace(",", " ") if f.get("prix") else "prix ?"
                 etat = "mise à jour" if deja else "ajoutée"
-                lignes.append(f"• n°{f['id']} ({etat}) {f['decision']} : {f['titre']}, {f.get('annee') or '?'}, {prix}\n  {f['raison']}")
+                lignes.append(f"• n°{f['id']} ({etat}) {f['decision']} : {f['titre']}, {f.get('annee') or '?'}, {prix}"
+                              f"{changement_prix(f)}\n  {f['raison']}")
                 if f["decision"] == "À écarter" and not deja:
                     await suivi.modifier([{"id": f["id"], "archivee": True, "note": "Écartée automatiquement à l'analyse."}])
             else:
