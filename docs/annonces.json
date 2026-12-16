@@ -2561,6 +2561,8 @@
     "decision": "À écarter",
     "raison": "Seulement 4/15 critères confirmés, avec phares MULTIBEAM et caméra 360° absents, ce qui la place au niveau des #7 et #8 écartées. Les #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) offrent bien plus pour un prix très proche. Le prix bas ne compense pas les options manquantes ni le kilométrage incohérent.",
     "date": "2026-12-16",
-    "id": 23
+    "id": 23,
+    "archivee": true,
+    "note": "Écartée automatiquement à l'analyse."
   }
 ]
