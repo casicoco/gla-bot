@@ -2786,6 +2786,8 @@
     "decision": "À écarter",
     "raison": "C'est une finition Progressive, exclue d'office comme les #17 et #18, même si le moteur GLA 200 essence est le bon. Avec 10/15 critères, elle reste derrière les #1 et #19 (GLA 200 AMG Line, 11/15, à 35 390 € et 36 979 €), qui sont de vraies AMG Line pour un prix proche.",
     "date": "2026-12-17",
-    "id": 25
+    "id": 25,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
