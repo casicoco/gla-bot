@@ -2679,5 +2679,113 @@
     "id": 24,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 Progressive",
+    "annee": 2025,
+    "kilometrage": 7596,
+    "prix": 33990,
+    "vendeur": "Mercedes-Benz Niederlassung Hamburg, Hambourg, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-progressive+pano+360-+multibeam+totw+7g-essence-blanc-cat_ma47mo20343-a377dcab-7730-4b89-be04-535852cae9aa",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Gebrauchtwagensiegel Junge Sterne"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Non mentionné alors que les autres packs sont listés"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Non mentionné, pas de son Burmester"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket mit 360°-Kamera"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Panorama-Schiebedach"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Kabelloses Laden"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Avec Android Auto"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": "Lenkradheizung"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager avant"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Absente (pas de mention AHK)"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Type de pneus non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK Heckklappe"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Sièges confort à réglage manuel"
+      }
+    ],
+    "points_forts": [
+      "Bon moteur : GLA 200 essence 163 ch",
+      "Couleur blanche Polarweiß",
+      "Label Junge Sterne",
+      "Faible kilométrage (7 596 km)",
+      "Prix attractif (33 990 €)",
+      "Toit panoramique, caméra 360° et phares MULTIBEAM"
+    ],
+    "points_faibles": [
+      "Finition Progressive au lieu d'AMG Line",
+      "Pas de Pack Nuit",
+      "Pas de Pack Premium",
+      "Pas d'attelage",
+      "Sièges à réglage manuel"
+    ],
+    "questions_vendeur": [
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Avez-vous la même voiture en finition AMG Line ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est une finition Progressive, exclue d'office comme les #17 et #18, même si le moteur GLA 200 essence est le bon. Avec 10/15 critères, elle reste derrière les #1 et #19 (GLA 200 AMG Line, 11/15, à 35 390 € et 36 979 €), qui sont de vraies AMG Line pour un prix proche.",
+    "date": "2026-12-17",
+    "id": 25
   }
 ]
