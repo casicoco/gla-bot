@@ -2794,18 +2794,18 @@
     "annee": 2025,
     "kilometrage": 11669,
     "prix": 34390,
-    "vendeur": "Mercedes-Benz Niederlassung Hamburg, Hambourg, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-progressive+night+ahk+led+kamera+totw+7g-essence-blanc-cat_ma47mo20343-7bda2d76-9ef5-48fe-9cbd-4477910435ed",
+    "vendeur": "Mercedes-Benz, Hambourg, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-progressive+night+ahk+led+kamera+totw+7g-benzin-weiss-cat_ma47gr100102ge572mt980tr6216-7bda2d76-9ef5-48fe-9cbd-4477910435ed",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Polarweiß"
+        "detail": "Blanc polaire (Polarweiß)"
       },
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Gebrauchtwagensiegel Junge Sterne"
+        "detail": "Indiqué dans l'annonce"
       },
       {
         "critere": "Pack Nuit",
@@ -2815,32 +2815,32 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "non",
-        "detail": "Phares LED simples (code 632)"
+        "detail": "Phares LED classiques avec assistant de feux de route"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Absent de la liste"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "non",
-        "detail": "Caméra de recul seulement"
+        "detail": "Caméra de recul et aide au stationnement seulement"
       },
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Absent de la liste"
+        "detail": "Pas mentionné"
       },
       {
         "critere": "Recharge téléphone par induction",
-        "statut": "doute",
-        "detail": "Non mentionnée, peut-être de série"
+        "statut": "non",
+        "detail": "Pas mentionnée"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "oui",
-        "detail": "Avec Android Auto"
+        "detail": "Apple CarPlay et Android Auto"
       },
       {
         "critere": "Volant chauffant",
@@ -2855,44 +2855,40 @@
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "oui",
-        "detail": "Escamotable"
+        "detail": "Attelage escamotable"
       },
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Pneus non indiqués"
+        "detail": "Type de pneus non indiqué"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK Heckklappe"
+        "detail": "Hayon électrique EASY-PACK"
       },
       {
         "critere": "Sièges électriques",
         "statut": "oui",
-        "detail": "Conducteur et passager, mémoire conducteur"
+        "detail": "Sièges avant électriques, mémoire conducteur"
       }
     ],
     "points_forts": [
-      "Bon moteur GLA 200 essence 163 ch",
-      "Blanc Polarweiß avec Pack Nuit",
+      "GLA 200 essence, blanc polaire",
       "Label Junge Sterne",
-      "Sièges électriques et chauffants, volant chauffant, attelage",
-      "Prix correct pour 2025 et 11 669 km"
+      "Pack Nuit, attelage, hayon électrique, sièges électriques et chauffants, volant chauffant",
+      "Prix contenu (34 390 €) pour 11 669 km"
     ],
     "points_faibles": [
-      "Finition Progressive et non AMG Line",
-      "Pas de phares MULTIBEAM",
-      "Pas de Pack Premium",
-      "Pas de caméra 360°",
-      "Pas de toit panoramique"
+      "Finition Progressive, pas AMG Line",
+      "Pas de phares MULTIBEAM, de Pack Premium, de caméra 360°, de toit panoramique ni de recharge par induction",
+      "Type de pneus inconnu"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle la recharge du téléphone sans fil ?",
       "Quels pneus sont montés : été, hiver ou 4 saisons ?"
     ],
     "decision": "À écarter",
-    "raison": "C'est une finition Progressive, pas AMG Line, ce qui l'exclut d'office comme la #25. À prix proche, les #1 (35 390 €) et #19 (36 979 €) sont de vrais GLA 200 AMG Line avec 11 critères sur 15 confirmés.",
+    "raison": "C'est une finition Progressive, qui ne convient pas, avec 9 critères sur 15. Elle semble identique à l'annonce #26 (même kilométrage, même prix), déjà écartée. Les GLA 200 AMG Line #1 (35 390 €) et #19 (36 979 €) offrent 11 critères pour un prix proche.",
     "date": "2026-12-17",
     "id": 26,
     "archivee": true,
