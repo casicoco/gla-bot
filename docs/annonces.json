@@ -2676,6 +2676,8 @@
     "decision": "À écarter",
     "raison": "La voiture n'est pas blanche et ne confirme que 4 critères sur 15. Pour un prix proche, les annonces #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) sont bien mieux équipées et moins kilométrées.",
     "date": "2026-12-17",
-    "id": 24
+    "id": 24,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
