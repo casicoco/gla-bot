@@ -2895,6 +2895,8 @@
     "decision": "À écarter",
     "raison": "C'est une finition Progressive, pas AMG Line, ce qui l'exclut d'office comme la #25. À prix proche, les #1 (35 390 €) et #19 (36 979 €) sont de vrais GLA 200 AMG Line avec 11 critères sur 15 confirmés.",
     "date": "2026-12-17",
-    "id": 26
+    "id": 26,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
