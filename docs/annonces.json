@@ -2570,5 +2570,112 @@
     "id": 23,
     "archivee": true,
     "note": "Écartée automatiquement à l'analyse."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2025,
+    "kilometrage": 24680,
+    "prix": 36990,
+    "vendeur": "Concession Kestenholz, Grünstadt, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-19-kam-keyl-lhz-shz-vorr-distro-led-amg-line-navi-keyless-go-komfort-paket-klima-park-assist-sitzhzg-mf-lenkrad-essence-cat_ma47mo20343-647dbb28-b003-486e-bf82-64f92e1ee702",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "non",
+        "detail": "Gris argenté (Hightechsilber)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Garage Junge Sterne, 24 mois de garantie, label non confirmé pour cette voiture"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "LED High Performance seulement"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus, moins complet"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Probablement de série, non écrit"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Non mentionnée"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Pneus non précisés"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Pack Sitzkomfort à réglage manuel"
+      }
+    ],
+    "points_forts": [
+      "Bon modèle : GLA 200 essence AMG Line",
+      "Prix correct (36 990 €)",
+      "Garage Junge Sterne avec 24 mois de garantie",
+      "Volant et sièges chauffants, coffre électrique, recharge par induction"
+    ],
+    "points_faibles": [
+      "Couleur grise, pas blanche",
+      "Seulement 4/15 critères confirmés",
+      "Pas de pack Nuit, pack Premium, caméra 360° ni toit panoramique",
+      "Kilométrage plus élevé (24 680 km)",
+      "Pas de phares MULTIBEAM ni sièges électriques"
+    ],
+    "questions_vendeur": [
+      "La voiture est-elle vendue avec le label Junge Sterne et sa garantie officielle ?",
+      "Apple CarPlay est-il présent et fonctionne-t-il sans fil ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "La voiture n'est pas blanche et ne confirme que 4 critères sur 15. Pour un prix proche, les annonces #1 (35 390 €, 11/15) et #19 (36 979 €, 11/15) sont bien mieux équipées et moins kilométrées.",
+    "date": "2026-12-17",
+    "id": 24
   }
 ]
