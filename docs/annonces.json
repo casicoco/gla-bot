@@ -3116,6 +3116,8 @@
     "decision": "À écarter",
     "raison": "Le modèle et la couleur conviennent, mais seulement 7 critères sur 15 sont confirmés, avec des absences importantes (Pack Premium, caméra 360°, Pack Nuit). Pour un prix quasi identique, la #1 (35 390 €, 11/15) et la #19 (36 979 €, 11/15) sont nettement mieux équipées.",
     "date": "2026-12-17",
-    "id": 28
+    "id": 28,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
