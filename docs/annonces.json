@@ -2010,8 +2010,8 @@
       },
       {
         "critere": "Label Junge Sterne",
-        "statut": "doute",
-        "detail": "Garantie mentionnée, label non cité"
+        "statut": "oui",
+        "detail": "Confirmé par le vendeur : garantie 24 mois"
       },
       {
         "critere": "Pack Nuit",
@@ -2025,8 +2025,8 @@
       },
       {
         "critere": "Pack Premium",
-        "statut": "doute",
-        "detail": "Pack Advanced Plus présent, semble équivalent"
+        "statut": "non",
+        "detail": "Pack Advanced Plus (niveau en dessous)"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -2075,32 +2075,31 @@
       },
       {
         "critere": "Sièges électriques",
-        "statut": "doute",
-        "detail": "Pack Sitzkomfort, réglage électrique non confirmé"
+        "statut": "non",
+        "detail": "Réglage manuel, confirmé par le vendeur"
       }
     ],
     "points_forts": [
       "Bon modèle : GLA 200 essence 163 ch AMG Line, blanc Polarweiß",
-      "Prix bas (36 979 €), parmi les moins chers des GLA 200 AMG Line suivis",
-      "11/15 critères confirmés dont Pack Nuit, MULTIBEAM, toit panoramique, caméra 360°, attelage",
+      "12/15 critères confirmés dont Pack Nuit, MULTIBEAM, toit panoramique, caméra 360°, attelage",
+      "Garantie Junge Sterne 24 mois, contrôle technique et entretien refaits avant livraison",
+      "Entretien suivi chez Mercedes (Service A fait en mars 2026)",
+      "Location sur le papier seulement : voiture de fonction d'un seul employé, selon le vendeur",
       "Concessionnaire Mercedes officiel bien noté (4,6/5), 1 propriétaire"
     ],
     "points_faibles": [
-      "Ancienne voiture de location (Einsatz als Mietfahrzeug)",
+      "Pas de Pack Premium (Advanced Plus)",
+      "Sièges à réglage manuel",
       "Pneus été uniquement",
-      "Label Junge Sterne, Pack Premium et sièges électriques non confirmés",
-      "Kilométrage un peu plus élevé que #1 (12 228 km contre 9 987 km)"
+      "Absence d'accident et de dégâts pas encore confirmée"
     ],
     "questions_vendeur": [
-      "L'annonce indique « Einsatz als Mietfahrzeug » : la voiture a-t-elle servi de voiture de location ? Pouvez-vous fournir l'historique d'entretien ?",
-      "La voiture est-elle vendue avec le label et la garantie Junge Sterne ? Quelle durée de garantie ?",
-      "Le pack Advanced Plus remplace-t-il l'ancien Pack Premium ? Que contient-il exactement ?",
-      "Les sièges avant ont-ils un réglage électrique (avec mémoire) ? Le pack Sitzkomfort le comprend-il ?",
-      "Un jeu de pneus 4 saisons ou hiver peut-il être ajouté ou inclus dans le prix ?",
-      "Où se trouve la voiture actuellement ? Quand peut-on venir la voir ?"
+      "La voiture est-elle sans accident, sans dégâts et jamais repeinte ? (demandé le 18/12)",
+      "Quel est le meilleur prix avec pneus 4 saisons et plaques d'export ? (demandé le 18/12)",
+      "A-t-elle l'alerte d'angle mort ?"
     ],
     "decision": "À contacter",
-    "raison": "C'est un vrai GLA 200 essence AMG Line blanc, avec 11/15 critères confirmés pour 36 979 €, soit le même niveau que l'annonce #1 pour un prix quasi identique, et mieux équipée que #4, #7, #8 ou #9 plus chères. Le passé de voiture de location est à éclaircir par téléphone, mais elle mérite un appel.",
+    "raison": "GLA 200 essence AMG Line blanche avec 12/15 critères confirmés pour 36 979 €. Immatriculée en location, mais conduite par un seul employé du garage selon le vendeur. Il reste à confirmer qu'elle n'a eu ni accident ni dégâts.",
     "date": "2026-12-16",
     "id": 19,
     "message_vendeur": {
@@ -2108,7 +2107,7 @@
       "statut": "envoye",
       "date": "2026-12-18"
     },
-    "note": "véhicule d'occasion"
+    "note": "18/12 : réponse du garage. Location sur le papier seulement, voiture de fonction d'un seul employé. Garantie 24 mois, contrôle technique et entretien refaits. Sièges manuels. Total estimé 39 600 à 40 900 € avec pneus 4 saisons, plaques d'export et malus, hors carte grise et trajet. Demandé le 18/12 : accident ou dégâts ? Meilleur prix ? En attente de réponse."
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
