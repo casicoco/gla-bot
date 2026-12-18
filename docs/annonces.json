@@ -3117,8 +3117,8 @@
     "annee": 2025,
     "kilometrage": 7257,
     "prix": 34990,
-    "vendeur": "Mercedes-Benz Hambourg (succursale), Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg+night+pano+led+kamera+19-+totw+keyless-essence-blanc-cat_ma47mo20343-10bf6d61-cb6b-4cae-a93a-3e2113d348d3",
+    "vendeur": "Mercedes-Benz Niederlassung Hamburg, Hambourg, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg+night+pano+led+kamera+19-+totw+keyless-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-10bf6d61-cb6b-4cae-a93a-3e2113d348d3",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -3128,7 +3128,7 @@
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Indiqué dans l'annonce, succursale Mercedes"
+        "detail": "Gebrauchtwagensiegel Junge Sterne"
       },
       {
         "critere": "Pack Nuit",
@@ -3138,7 +3138,7 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "doute",
-        "detail": "Phares LED classiques avec assistant feux de route, probablement pas Multibeam"
+        "detail": "Code 632 (LED classiques) mais assistant feux de route adaptatif cité"
       },
       {
         "critere": "Pack Premium",
@@ -3163,7 +3163,7 @@
       {
         "critere": "Apple CarPlay",
         "statut": "oui",
-        "detail": "Avec Android Auto"
+        "detail": ""
       },
       {
         "critere": "Volant chauffant",
@@ -3183,42 +3183,40 @@
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Non mentionnés"
+        "detail": "Pneus non mentionnés"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec Hands-Free Access"
+        "detail": "EASY-PACK + HANDS-FREE ACCESS"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Seuls lombaire et hauteur réglables"
+        "detail": "Réglage hauteur conducteur seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, blanc",
-      "Prix bas : 34 990 €",
-      "Faible kilométrage : 7 257 km, 11/2025",
-      "Label Junge Sterne, vendeur succursale Mercedes",
-      "Pack Nuit, Pack Premium, toit panoramique",
-      "Coffre électrique avec ouverture au pied"
+      "GLA 200 essence AMG Line, blanc Polarweiß",
+      "Label Junge Sterne (garantie Mercedes)",
+      "Faible kilométrage (7 257 km), immatriculée 11/2025",
+      "Pack Nuit, Pack Premium, toit panoramique, volant chauffant",
+      "Coffre électrique avec ouverture au pied",
+      "Prix parmi les plus bas des GLA 200 AMG Line suivies (34 990 €)"
     ],
     "points_faibles": [
       "Pas de caméra 360°",
       "Pas d'attelage",
       "Pas de sièges électriques",
-      "Phares probablement pas Multibeam",
-      "Achat en Allemagne (Hambourg)"
+      "Phares probablement LED classiques et non MULTIBEAM"
     ],
     "questions_vendeur": [
-      "Les phares sont-ils des MULTIBEAM LED ou des LED classiques ?",
-      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
-      "Peut-on faire installer un attelage, et à quel prix ?",
-      "L'autre GLA 200 AMG à 34 990 € (09/2025, 6 968 km, caméra 360°) a-t-il le toit panoramique ?"
+      "La voiture a-t-elle les phares MULTIBEAM LED (code 642) ou des LED classiques (code 632) ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons (Ganzjahresreifen) ?",
+      "Est-il possible de faire poser un attelage avant livraison, et à quel prix ?"
     ],
     "decision": "À contacter",
-    "raison": "C'est un GLA 200 essence AMG Line blanc avec 10 critères sur 15, au prix le plus bas des bonnes candidates (moins cher que le #1 à 35 390 € et le #19 à 36 979 €) et avec peu de kilomètres. Les manques (caméra 360°, attelage, sièges électriques) sont réels, mais le rapport qualité-prix est très bon. L'appel permettra aussi de comparer avec l'autre GLA 200 du même garage, qui a la caméra 360°.",
+    "raison": "Caractéristiques identiques à l'annonce #29 (même kilométrage, même prix, 10/15) : il s'agit très probablement de la même voiture, déjà marquée À contacter. Elle reste l'une des meilleures offres, moins chère que #1 (35 390 €) et #19 (36 979 €) avec un kilométrage plus faible, malgré l'absence de caméra 360°, d'attelage et de sièges électriques.",
     "date": "2026-12-18",
     "id": 29
   },
