@@ -3218,7 +3218,8 @@
     "decision": "À contacter",
     "raison": "Caractéristiques identiques à l'annonce #29 (même kilométrage, même prix, 10/15) : il s'agit très probablement de la même voiture, déjà marquée À contacter. Elle reste l'une des meilleures offres, moins chère que #1 (35 390 €) et #19 (36 979 €) avec un kilométrage plus faible, malgré l'absence de caméra 360°, d'attelage et de sièges électriques.",
     "date": "2026-12-18",
-    "id": 29
+    "id": 29,
+    "interet": "non"
   },
   {
     "titre": "Mercedes-Benz GLA 200 Progressive",
