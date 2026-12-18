@@ -3547,6 +3547,8 @@
     "decision": "À écarter",
     "raison": "Le modèle convient, mais avec 10/15 critères, 23 100 km et une année 2024, elle est moins bien que la #29 (10/15, 7 257 km, 2025, 34 990 €) ou la #19 (12/15, 12 228 km, 36 979 €) pour un prix comparable. Les photos non réelles et le passé de démonstration ajoutent des doutes.",
     "date": "2026-12-18",
-    "id": 32
+    "id": 32,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
