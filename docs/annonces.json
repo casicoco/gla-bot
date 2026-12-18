@@ -2088,18 +2088,14 @@
       "Concessionnaire Mercedes officiel bien noté (4,6/5), 1 propriétaire"
     ],
     "points_faibles": [
+      "Accident de 30 000 €, confirmé par le vendeur le 18/12",
       "Pas de Pack Premium (Advanced Plus)",
       "Sièges à réglage manuel",
-      "Pneus été uniquement",
-      "Absence d'accident et de dégâts pas encore confirmée"
+      "Pneus été uniquement"
     ],
-    "questions_vendeur": [
-      "La voiture est-elle sans accident, sans dégâts et jamais repeinte ? (demandé le 18/12)",
-      "Quel est le meilleur prix avec pneus 4 saisons et plaques d'export ? (demandé le 18/12)",
-      "A-t-elle l'alerte d'angle mort ?"
-    ],
-    "decision": "À contacter",
-    "raison": "GLA 200 essence AMG Line blanche avec 12/15 critères confirmés pour 36 979 €. Immatriculée en location, mais conduite par un seul employé du garage selon le vendeur. Il reste à confirmer qu'elle n'a eu ni accident ni dégâts.",
+    "questions_vendeur": [],
+    "decision": "À écarter",
+    "raison": "Accident d'un montant de 30 000 €, annoncé par le vendeur le 18/12. À écarter malgré son bon équipement (12/15 critères).",
     "date": "2026-12-16",
     "id": 19,
     "message_vendeur": {
@@ -2107,7 +2103,7 @@
       "statut": "envoye",
       "date": "2026-12-18"
     },
-    "note": "18/12 : réponse du garage. Location sur le papier seulement, voiture de fonction d'un seul employé. Garantie 24 mois, contrôle technique et entretien refaits. Sièges manuels. Total estimé 39 600 à 40 900 € avec pneus 4 saisons, plaques d'export et malus, hors carte grise et trajet. Demandé le 18/12 : accident ou dégâts ? Meilleur prix ? En attente de réponse.",
+    "note": "18/12 : le vendeur annonce un accident de 30 000 €, qu'il dit n'avoir vu qu'après coup. À écarter. (Location sur le papier seulement, garantie 24 mois, sièges manuels.)",
     "interet": "non"
   },
   {
