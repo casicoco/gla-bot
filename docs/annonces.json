@@ -3663,33 +3663,33 @@
     "annee": 2026,
     "kilometrage": 10972,
     "prix": 39390,
-    "vendeur": "Professionnel, Bad Belzig, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-ahk-winter-p-totw-multibeam-keyless-essence-blanc-cat_ma47mo20343-81e65ea6-68a9-4040-a80b-ecfdc8160448",
+    "vendeur": "Concessionnaire, Bad Belzig, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-ahk-winter-p-totw-multibeam-keyless-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-81e65ea6-68a9-4040-a80b-ecfdc8160448",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Polarweiß (blanc polaire)"
+        "detail": "Polarweiß"
       },
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Garantie 24 mois"
+        "detail": "Seulement sur la photo principale ; le texte parle d'une garantie de 24 mois"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Finitions chromées sur les photos"
+        "detail": "Non cité, barres de toit en aluminium poli"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "oui",
-        "detail": ""
+        "detail": "Avec assistant de feux de route automatique"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Seulement pack Advanced Plus"
+        "detail": "Pack Advanced Plus seulement"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3699,7 +3699,7 @@
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Pas mentionné"
+        "detail": "Absent d'une liste très détaillée"
       },
       {
         "critere": "Recharge téléphone par induction",
@@ -3709,7 +3709,7 @@
       {
         "critere": "Apple CarPlay",
         "statut": "oui",
-        "detail": ""
+        "detail": "Android Auto aussi"
       },
       {
         "critere": "Volant chauffant",
@@ -3729,37 +3729,38 @@
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Pneus non mentionnés"
+        "detail": "Rien sur les pneus"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Ouverture au pied"
+        "detail": "Avec ouverture au pied"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Seul le soutien lombaire est réglable"
+        "detail": "Pack confort des sièges et soutien lombaire, mais pas de réglage électrique"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line en blanc polaire",
-      "Label Junge Sterne avec garantie 24 mois",
-      "Phares MULTIBEAM LED, attelage, volant chauffant",
-      "Modèle 2026 avec kilométrage modéré"
+      "GLA 200 essence 163 ch AMG Line, blanc Polarweiß",
+      "Immatriculée 05/2026, faible kilométrage",
+      "Phares MULTIBEAM LED, attelage, coffre électrique, volant et sièges chauffants",
+      "Garantie 24 mois (Junge Sterne sur la photo)"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit, Pack Premium, caméra 360°, toit panoramique ni sièges électriques",
       "Ancienne voiture de location",
+      "Pas de Pack Nuit, Pack Premium, caméra 360°, toit panoramique ni sièges électriques",
       "Prix élevé (39 390 €) pour 9/15 critères",
-      "Achat en Allemagne"
+      "Semble identique à l'annonce #34 déjà écartée (même km et même prix)"
     ],
     "questions_vendeur": [
-      "Quels pneus sont montés : 4 saisons, été ou hiver ?",
-      "Pouvez-vous fournir l'historique complet de l'entretien de cette ancienne voiture de location ?"
+      "La garantie de 24 mois est-elle bien la garantie officielle Junge Sterne ? Pouvez-vous me le confirmer par écrit ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "La voiture vient d'une société de location : pouvez-vous m'envoyer le carnet d'entretien et l'historique ?"
     ],
     "decision": "À écarter",
-    "raison": "Avec 9/15 critères et cinq options importantes absentes, elle est nettement moins bien équipée que la #1 (11/15 à 35 390 €) ou la #29 (10/15 à 34 990 €), qui sont aussi moins chères. Son prix de 39 390 € la place au niveau des annonces déjà écartées comme la #6, sans avantage décisif.",
+    "raison": "Cette annonce semble être la même voiture que la #34 (2026, 10 972 km, 39 390 €), déjà écartée. Avec 9/15 critères, il manque des options majeures, et c'est une ancienne voiture de location. Les #1 (11/15 à 35 390 €) et #29 (10/15 à 34 990 €) offrent mieux pour moins cher.",
     "date": "2026-12-19",
     "id": 34,
     "archivee": true,
