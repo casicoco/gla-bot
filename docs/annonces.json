@@ -3771,8 +3771,8 @@
     "annee": 2026,
     "kilometrage": 6882,
     "prix": 38490,
-    "vendeur": "Garage Auto-Scholz, Gera (Allemagne)",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-ahk-night-kamera-multibeam-easy-pack-essence-blanc-cat_ma47mo20343-f349b893-bf45-42f2-b25b-3f025b5d4d66",
+    "vendeur": "Auto-Scholz-AVS, Gera, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-ahk-night-kamera-multibeam-easy-pack-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-f349b893-bf45-42f2-b25b-3f025b5d4d66",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -3782,7 +3782,7 @@
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "24 mois de garantie"
+        "detail": "Garantie 24 mois"
       },
       {
         "critere": "Pack Nuit",
@@ -3797,7 +3797,7 @@
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus seulement"
+        "detail": "Seulement Advanced Plus"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3807,7 +3807,7 @@
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Absent de la liste d'options"
+        "detail": "Absent d'une liste très détaillée"
       },
       {
         "critere": "Recharge téléphone par induction",
@@ -3822,52 +3822,55 @@
       {
         "critere": "Volant chauffant",
         "statut": "non",
-        "detail": "Absent de la liste d'options"
+        "detail": "Absent d'une liste très détaillée"
       },
       {
         "critere": "Sièges chauffants",
         "statut": "oui",
-        "detail": "Conducteur et passager avant"
+        "detail": "Avant conducteur et passager"
       },
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "oui",
-        "detail": "Anhängevorrichtung"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Non mentionnés"
+        "detail": "Pneus non précisés, jantes 20 pouces"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec ouverture au pied"
+        "detail": "Ouverture au pied"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Pack confort des sièges, réglages manuels a priori"
+        "detail": "Sièges sport sans réglage électrique"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, modèle recherché",
-      "Blanc polaire, Pack Nuit et phares MULTIBEAM",
-      "Label Junge Sterne avec 24 mois de garantie",
-      "Très faible kilométrage (6 882 km), 03/2026",
-      "Attelage et coffre électrique mains libres"
+      "GLA 200 essence AMG Line, modèle conforme",
+      "Blanc polaire avec Pack Nuit et phares MULTIBEAM",
+      "Label Junge Sterne, garantie 24 mois",
+      "Très faible kilométrage (6 882 km), 1re immatriculation 2026",
+      "Attelage et coffre électrique avec ouverture au pied"
     ],
     "points_faibles": [
-      "Pas de pack Premium (Advanced Plus seulement)",
-      "Pas de caméra 360° ni de toit panoramique",
+      "Pas de Pack Premium (seulement Advanced Plus)",
+      "Pas de caméra 360°",
+      "Pas de toit panoramique",
       "Pas de volant chauffant ni de sièges électriques",
-      "Prix plus élevé que des annonces mieux équipées"
+      "Prix élevé (38 490 €) pour 9 critères sur 15",
+      "Véhicule encore en cours de livraison"
     ],
     "questions_vendeur": [
-      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "La voiture est encore en cours de livraison : quand sera-t-elle disponible, et où ?"
     ],
     "decision": "À écarter",
-    "raison": "C'est bien un GLA 200 AMG Line blanc, mais il manque 5 options importantes dont le toit panoramique, la caméra 360° et le pack Premium. À 38 490 €, il est plus cher que le #1 (35 390 €, 11/15) et le #29 (34 990 €, 10/15), tous deux mieux équipés.",
+    "raison": "Cette annonce semble identique à la #35 (même vendeur probable, 2026, 6 882 km, 38 490 €), déjà écartée. Avec 9 critères sur 15, elle est moins bien équipée que la #1 (11/15 à 35 390 €) ou la #29 (10/15 à 34 990 €), qui sont moins chères.",
     "date": "2026-12-19",
     "id": 35,
     "archivee": true,
