@@ -3761,6 +3761,8 @@
     "decision": "À écarter",
     "raison": "Avec 9/15 critères et cinq options importantes absentes, elle est nettement moins bien équipée que la #1 (11/15 à 35 390 €) ou la #29 (10/15 à 34 990 €), qui sont aussi moins chères. Son prix de 39 390 € la place au niveau des annonces déjà écartées comme la #6, sans avantage décisif.",
     "date": "2026-12-19",
-    "id": 34
+    "id": 34,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
