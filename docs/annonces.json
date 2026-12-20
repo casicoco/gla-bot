@@ -3880,13 +3880,13 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Concession Süverkrüp, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-75a4b7a1-eeaa-4929-997d-c17004a232b2",
+    "vendeur": "",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-75a4b7a1-eeaa-4929-997d-c17004a232b2",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire (Polarweiß)"
+        "detail": "Blanc polaire"
       },
       {
         "critere": "Label Junge Sterne",
@@ -3896,12 +3896,12 @@
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Barres de toit alu poli, protection coffre chromée"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "doute",
-        "detail": "LED High Performance, probablement pas MULTIBEAM"
+        "detail": "LED High Performance avec pleins phares automatiques"
       },
       {
         "critere": "Pack Premium",
@@ -3921,12 +3921,12 @@
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "À l'avant"
+        "detail": ""
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, très probablement de série"
+        "detail": "Non mentionné, normalement de série"
       },
       {
         "critere": "Volant chauffant",
@@ -3941,7 +3941,7 @@
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "non",
-        "detail": "Absente de la liste détaillée"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons",
@@ -3951,35 +3951,35 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+        "detail": "Hayon EASY-PACK"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Seul le soutien lombaire est électrique"
+        "detail": "Sitzkomfort-Paket à réglages manuels"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line presque neuf (4 458 km, 10/2025)",
-      "Blanc polaire avec label Junge Sterne",
-      "Prix bas (34 820 €) pour ce kilométrage",
-      "Toit panoramique, volant et sièges chauffants, coffre électrique mains libres"
+      "GLA 200 essence AMG Line, blanc polaire",
+      "Label Junge Sterne",
+      "Très faible kilométrage (4 458 km)",
+      "Prix attractif (34 820 €)",
+      "Toit panoramique, volant et sièges chauffants, hayon électrique"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit, ni Pack Premium, ni caméra 360°",
-      "Pas d'attelage ni de sièges électriques",
-      "Pneus été uniquement",
-      "Véhicule indiqué « réparé »",
-      "Vente en Allemagne (import à prévoir)"
+      "Véhicule déclaré « réparé »",
+      "Pas de Pack Nuit ni Pack Premium",
+      "Pas de caméra 360°, ni attelage, ni sièges électriques",
+      "Pneus été",
+      "Phares probablement pas MULTIBEAM"
     ],
     "questions_vendeur": [
-      "Les phares sont-ils bien des LED High Performance et non des MULTIBEAM LED ?",
-      "Apple CarPlay est-il installé et activé ?",
-      "L'annonce indique « réparé » : qu'est-ce qui a été réparé ? Accident ou dégâts ?",
-      "La voiture est en cours de livraison : quand sera-t-elle visible ?"
+      "Le véhicule est indiqué « Repariert » : a-t-il eu un accident ou des dégâts, et quelles réparations ont été faites ?",
+      "Les phares sont-ils des MULTIBEAM LED ou des LED High Performance ?",
+      "Apple CarPlay est-il bien présent et activé ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 7 critères sur 15 confirmés, avec des absences majeures (Pack Nuit, Premium, caméra 360°, attelage, sièges électriques) et une mention « réparé » inquiétante. Les #29 (34 990 €, 10/15) et #1 (35 390 €, 11/15) offrent nettement plus pour un prix quasi identique, tout comme le #28 à 7/15 a été écarté.",
+    "raison": "Seulement 7 critères sur 15 confirmés, et la mention « véhicule réparé » ajoute un doute. Pour un prix proche, la #29 (34 990 €, 10/15) et la #1 (35 390 €, 11/15) sont nettement mieux équipées. Cette annonce correspond d'ailleurs à la #36 déjà écartée.",
     "date": "2026-12-20",
     "id": 36,
     "archivee": true,
