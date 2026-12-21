@@ -3987,5 +3987,111 @@
     "id": 36,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2026,
+    "kilometrage": 9900,
+    "prix": 43490,
+    "vendeur": "Mercedes-Benz AG, Frechen (Cologne)",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg+night+pano+360-+ahk+multibeam+totw+7g-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-692bf6b6-8851-492f-a657-6dfba999aff7",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Concession Mercedes-Benz AG, label non écrit dans l'annonce"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket (P55)"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Multibeam LED (642)"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Burmester, angle mort, ambiance, KEYLESS, mais pas de climatisation 2 zones"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket avec caméra 360° (P47)"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Toit ouvrant panoramique (413)"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Chargement sans fil (897)"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non écrit, normalement présent avec MBUX"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": "Absent de la liste détaillée"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager (873)"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "oui",
+        "detail": "Attelage escamotable (550)"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non précisé"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Sitzkomfort-Paket à réglages manuels"
+      }
+    ],
+    "points_forts": [
+      "Véhicule de démonstration vendu par Mercedes directement, 07/2026, 9 900 km",
+      "Annoncé 1re main, sans accident, carnet suivi",
+      "Night, MULTIBEAM, caméra 360°, toit panoramique et attelage réunis",
+      "Burmester, coffre mains libres, jantes AMG 20\""
+    ],
+    "points_faibles": [
+      "Pas de sièges électriques ni de volant chauffant",
+      "Prix élevé (43 490 €) et malus important (156 g/km, voiture de moins d'un an)",
+      "Label Junge Sterne et CarPlay à confirmer"
+    ],
+    "questions_vendeur": [
+      "Le véhicule a-t-il le label Junge Sterne ?",
+      "Le volant chauffant et Apple CarPlay sont-ils présents ?",
+      "Aucun accident ni dommage depuis la mise en circulation ?"
+    ],
+    "decision": "À considérer",
+    "raison": "La plus proche des 15 critères trouvée le 21/12 : aucune GLA 200 blanche en vente n'a à la fois caméra 360°, toit panoramique et sièges électriques. 10 critères sur 15 confirmés, 4 à vérifier.",
+    "date": "2026-12-21",
+    "id": 37,
+    "note": "21/12 : recherche « toutes options ». Les sièges électriques n'existent sur aucune blanche avec 360° et toit pano ; pour les 15 critères, il faudrait une neuve."
   }
 ]
