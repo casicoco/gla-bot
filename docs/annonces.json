@@ -2110,8 +2110,8 @@
     "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
     "annee": 2024,
     "kilometrage": 22074,
-    "prix": 39990,
-    "vendeur": "Mercedes LG Albi Automobiles, concession, 81000 Albi, France",
+    "prix": 39490,
+    "vendeur": "Mercedes LG Albi Automobiles, concession, Albi (81), France",
     "url": "https://www.lacentrale.fr/auto-occasion-annonce-69120544423.html",
     "criteres": [
       {
@@ -2127,42 +2127,42 @@
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Calandre, contour de vitres et échappements chromés"
+        "detail": "Contours de vitres et calandre chromés"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "doute",
-        "detail": "Phares adaptatifs et éclairage intelligent LED, sans le mot MULTIBEAM"
+        "statut": "oui",
+        "detail": "Système d'éclairage intelligent à LED, phares adaptatifs"
       },
       {
         "critere": "Pack Premium",
         "statut": "doute",
-        "detail": "Non nommé, plusieurs équipements du pack présents"
+        "detail": "Non nommé, mais affichage tête haute, 12 HP, sièges mémoire, éclairage d'ambiance"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "oui",
-        "detail": "Caméra vue panoramique 360°"
+        "detail": "Caméra 360° et aide au stationnement"
       },
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": ""
+        "detail": "Toit ouvrant électrique panoramique"
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "doute",
-        "detail": "Non mentionnée"
+        "detail": "Pas mentionnée"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non nommé, normalement de série"
+        "detail": "Non nommé, probablement de série"
       },
       {
         "critere": "Volant chauffant",
         "statut": "doute",
-        "detail": "Non mentionné"
+        "detail": "Pas mentionné, manque probablement"
       },
       {
         "critere": "Sièges chauffants",
@@ -2171,18 +2171,18 @@
       },
       {
         "critere": "Boule de remorquage (attelage)",
-        "statut": "doute",
-        "detail": "Non mentionnée, probablement absente"
+        "statut": "non",
+        "detail": "Absente de la liste détaillée"
       },
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Non précisé"
+        "detail": "Pas mentionnés"
       },
       {
         "critere": "Coffre électrique",
         "statut": "doute",
-        "detail": "Non mentionné"
+        "detail": "Pas mentionné, souvent de série"
       },
       {
         "critere": "Sièges électriques",
@@ -2192,37 +2192,40 @@
     ],
     "points_forts": [
       "GLA 200 essence AMG Line, blanc polaire",
-      "Certifié Mercedes avec garantie 24 mois",
-      "Toit panoramique et caméra 360°",
+      "Mercedes-Benz Certified avec garantie 24 mois",
+      "Caméra 360°, toit panoramique, phares intelligents",
       "Sièges électriques à mémoire et chauffants",
-      "Affichage tête haute, 12 haut-parleurs",
-      "Un seul propriétaire, historique disponible"
+      "1 propriétaire, aucun sinistre, non importé"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit (éléments chromés)",
-      "Kilométrage plus élevé que la plupart des annonces suivies (22 074 km)",
-      "Modèle 2024, plus ancien que les autres GLA 200",
-      "Prix élevé (39 990 €) par rapport aux #1 et #19",
-      "Nombreux critères non confirmés"
+      "Prix élevé (39 490 €) pour une 2024 à 22 074 km",
+      "Pas de Pack Nuit (chromes)",
+      "Pas d'attelage",
+      "Seulement 7/15 critères confirmés"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle le Pack Nuit ?",
-      "Les phares sont-ils bien les MULTIBEAM LED ?",
-      "Le Pack Premium est-il installé ? Pouvez-vous envoyer la liste des codes options d'origine ?",
-      "Y a-t-il un chargeur de téléphone par induction ?",
-      "Apple CarPlay fonctionne-t-il ?",
+      "La voiture a-t-elle le Pack Nuit (contours de vitres et détails noirs brillants) ?",
+      "La voiture a-t-elle le Pack Premium ? Pouvez-vous envoyer la liste d'options d'origine Mercedes ?",
+      "Y a-t-il une recharge du téléphone par induction (sans fil) ?",
+      "Apple CarPlay est-il bien disponible ?",
       "Le volant est-il chauffant ?",
-      "Y a-t-il un attelage ?",
       "Quels pneus sont montés : été, hiver ou 4 saisons ?",
-      "Le coffre est-il électrique ?",
-      "Le prix est-il négociable ?"
+      "Le coffre s'ouvre-t-il et se ferme-t-il électriquement ?",
+      "Est-il possible de faire poser un attelage, et à quel prix ?"
     ],
-    "decision": "À étudier",
-    "raison": "Le modèle et la couleur conviennent, mais seulement 6 critères sur 15 sont confirmés et le Pack Nuit manque. Elle est plus ancienne et plus kilométrée que les #1 et #19 (11/15 confirmés, 35 390 € et 36 979 €), pour un prix nettement plus haut. À garder seulement si la liste d'options lève les doutes et si le prix baisse.",
-    "date": "2026-12-16",
+    "decision": "À écarter",
+    "raison": "Il s'agit vraisemblablement de la même voiture que l'annonce #20 (2024, 22 074 km), désormais affichée 500 € moins cher mais toujours chère pour son âge et son kilométrage. Avec 7/15 critères, sans Pack Nuit ni attelage, elle fait nettement moins bien que la #1 (11/15, 35 390 €) ou la #29 (10/15, 34 990 €), plus récentes et moins chères.",
+    "date": "2026-12-21",
     "id": 20,
     "interet": "non",
-    "note": "elle n'a pas de toit panoramique"
+    "note": "elle n'a pas de toit panoramique",
+    "historique_prix": [
+      {
+        "date": "2026-12-21",
+        "avant": 39990,
+        "apres": 39490
+      }
+    ]
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
