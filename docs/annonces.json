@@ -4422,6 +4422,8 @@
     "decision": "À écarter",
     "raison": "Seulement 7 critères sur 15 confirmés, avec l'absence du Pack Nuit, du Pack Premium, de l'attelage et des sièges électriques. Pour un prix comparable, la #1 (35 390 €, 11/15) et la #29 (34 990 €, 10/15) sont nettement mieux équipées, comme d'autres annonces similaires déjà écartées (#28, #36).",
     "date": "2026-12-22",
-    "id": 40
+    "id": 40,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
