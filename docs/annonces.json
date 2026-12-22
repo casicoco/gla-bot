@@ -4096,5 +4096,114 @@
     "date": "2026-12-21",
     "id": 37,
     "note": "21/12 : recherche « toutes options ». Les sièges électriques n'existent sur aucune blanche avec 360° et toit pano ; pour les 15 critères, il faudrait une neuve."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line (à confirmer)",
+    "annee": 2025,
+    "kilometrage": 7397,
+    "prix": 38764,
+    "vendeur": "Autohaus Anders, Syke (Allemagne)",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg+pano+ahk+kam+pdc+shz+led+navi+lhz-essence-blanc-cat_ma47mo20343-fe51681a-5b28-43b5-8bbc-36a0363ffd6f",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiss (blanc polaire)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Logo sur la photo, garantie 24 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste des packs"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Seulement « phares LED » et assistant feux de route"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "oui",
+        "detail": "Premium-Paket"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "doute",
+        "detail": "Park-Paket mais seulement caméra de recul mentionnée"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Toit panoramique électrique"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Chargeur à induction"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, probablement de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": "Lenkrad beheizt"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Sitzheizung"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "oui",
+        "detail": "Attelage rabattable"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Pneus non précisés"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglage manuel avec lombaire seulement"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire et label Junge Sterne avec garantie 24 mois",
+      "Faible kilométrage (7 397 km), 07/2025",
+      "Pack Premium, toit panoramique, attelage, hayon électrique",
+      "Volant et sièges chauffants, recharge par induction"
+    ],
+    "points_faibles": [
+      "Mention « AMG Line » non écrite explicitement",
+      "Pas de Pack Nuit ni de sièges électriques",
+      "Caméra 360° et phares MULTIBEAM non confirmés",
+      "Prix plus élevé que #1 (35 390 €) et #29 (34 990 €)"
+    ],
+    "questions_vendeur": [
+      "La finition est-elle bien la « AMG Line » ?",
+      "Les phares sont-ils des MULTIBEAM LED ou des LED simples ?",
+      "Le Park-Paket comprend-il la caméra 360° ou seulement la caméra de recul ?",
+      "La voiture a-t-elle Apple CarPlay (Smartphone-Integration) ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Pouvez-vous confirmer l'absence de Pack Nuit et de sièges électriques ?"
+    ],
+    "decision": "À étudier",
+    "raison": "Bonne base (GLA 200 essence blanc, Junge Sterne, 9/15 critères dont toit panoramique et attelage), mais la finition AMG Line reste à confirmer et 4 critères sont en doute. Elle est environ 3 400 € plus chère que #1 (11/15) et 3 800 € de plus que #29 (10/15), comparable à #9 (8/15, À étudier). Le prix serait à discuter.",
+    "date": "2026-12-22",
+    "id": 38
   }
 ]
