@@ -4314,5 +4314,114 @@
     "raison": "C'est le bon modèle avec 9/15 critères et un prix plus bas que les autres 2026 (#34 à 39 390 €, #35 à 38 490 €, même nombre de critères). Elle reste moins équipée que #1 (11/15 à 35 390 €) et #29 (10/15 à 34 990 €), et son passé de location demande des vérifications. Le prix est à discuter.",
     "date": "2026-12-22",
     "id": 39
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus",
+    "annee": 2025,
+    "kilometrage": 7900,
+    "prix": 35434,
+    "vendeur": "Garage Anders, Vechta, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-adv-plus+distr-+led+pano+shz+navi+-essence-blanc-cat_ma47mo20343-8c5d5a8d-9f67-40b9-8621-cb2912b81588",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc Polarweiss"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Garantie 24 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste détaillée"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Seulement « phares LED », probablement version simple"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Advanced Plus seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "doute",
+        "detail": "Park-Paket indiqué, caméra de recul seulement citée"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Électrique"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non cité, probablement de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Absente de la liste"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non cités"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Sitz-Komfort-Paket, réglages manuels"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, blanc",
+      "Label Junge Sterne, garantie 24 mois",
+      "Faible kilométrage (7 900 km), 04/2025",
+      "Prix correct (35 434 €)",
+      "Toit panoramique, volant et sièges chauffants, coffre électrique"
+    ],
+    "points_faibles": [
+      "Pas de Pack Nuit",
+      "Pas de Pack Premium (Advanced Plus seulement)",
+      "Pas d'attelage",
+      "Pas de sièges électriques",
+      "Phares probablement LED simples, caméra 360° incertaine"
+    ],
+    "questions_vendeur": [
+      "Les phares sont-ils des MULTIBEAM LED ou des LED simples ?",
+      "La voiture a-t-elle une caméra 360° ou seulement une caméra de recul ?",
+      "Apple CarPlay fonctionne-t-il sur cette voiture ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "Seulement 7 critères sur 15 confirmés, avec l'absence du Pack Nuit, du Pack Premium, de l'attelage et des sièges électriques. Pour un prix comparable, la #1 (35 390 €, 11/15) et la #29 (34 990 €, 10/15) sont nettement mieux équipées, comme d'autres annonces similaires déjà écartées (#28, #36).",
+    "date": "2026-12-22",
+    "id": 40
   }
 ]
