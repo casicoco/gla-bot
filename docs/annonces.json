@@ -4205,5 +4205,114 @@
     "raison": "Bonne base (GLA 200 essence blanc, Junge Sterne, 9/15 critères dont toit panoramique et attelage), mais la finition AMG Line reste à confirmer et 4 critères sont en doute. Elle est environ 3 400 € plus chère que #1 (11/15) et 3 800 € de plus que #29 (10/15), comparable à #9 (8/15, À étudier). Le prix serait à discuter.",
     "date": "2026-12-22",
     "id": 38
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus (démonstration, ex-location)",
+    "annee": 2026,
+    "kilometrage": 14500,
+    "prix": 37490,
+    "vendeur": "Jürgens GmbH, Iserlohn, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-sport-mlb-pano-ahk-night-sound-cam-essence-blanc-cat_ma47mo20343-cf9a9f24-bb72-4c2b-98db-b7e173f01008",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc Polarweiß"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Seulement une garantie de 24 mois mentionnée"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Avec réglage automatique des pleins phares"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus, niveau en dessous"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement, avec stationnement automatique"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Toit ouvrant panoramique"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non indiqué, souvent de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "oui",
+        "detail": "Avec stabilisation de remorque"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "non",
+        "detail": "Pneus été"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique EASY-PACK"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglage manuel apparemment"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, blanc, comme recherché",
+      "Pack Nuit, toit panoramique, MULTIBEAM LED et attelage présents",
+      "Très récente (04/2026)",
+      "Prix correct pour une 2026 (37 490 €)",
+      "Garantie 24 mois"
+    ],
+    "points_faibles": [
+      "Ancienne voiture de location et de démonstration",
+      "Pas de Pack Premium ni de caméra 360°",
+      "Sièges manuels, pneus été",
+      "Junge Sterne non confirmé",
+      "14 500 km, plus que d'autres annonces",
+      "Achat en Allemagne (démarches d'import)"
+    ],
+    "questions_vendeur": [
+      "La voiture est-elle vendue avec le label Junge Sterne ou avec une autre garantie de 24 mois ?",
+      "Apple CarPlay est-il bien présent et activé ?",
+      "Pouvez-vous envoyer le carnet d'entretien et confirmer l'absence d'accident ?"
+    ],
+    "decision": "À étudier",
+    "raison": "C'est le bon modèle avec 9/15 critères et un prix plus bas que les autres 2026 (#34 à 39 390 €, #35 à 38 490 €, même nombre de critères). Elle reste moins équipée que #1 (11/15 à 35 390 €) et #29 (10/15 à 34 990 €), et son passé de location demande des vérifications. Le prix est à discuter.",
+    "date": "2026-12-22",
+    "id": 39
   }
 ]
