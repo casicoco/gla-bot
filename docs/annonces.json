@@ -4424,5 +4424,112 @@
     "id": 40,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 Progressive Line Advanced (véhicule de démonstration)",
+    "annee": 2025,
+    "kilometrage": 2150,
+    "prix": 39990,
+    "vendeur": "Concession, Jaén, Espagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-essence-cat_ma47mo20343-1f37ea8f-f99c-49de-8ee9-960e63355dea",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "non",
+        "detail": "Gris argent (Plata high-tech)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "doute",
+        "detail": "Label espagnol Mercedes-Benz Certified, garantie 36 mois"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Éléments chromés, barres de toit argentées"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Phares LED High Performance"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seule"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Absent de la liste des options"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Rien de clair dans l'annonce"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Avec Android Auto"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Avant, conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": "Non mentionné"
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon EASY-PACK électrique"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Réglage manuel, seul le soutien lombaire est électrique"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence 163 ch",
+      "Très faible kilométrage (2 150 km)",
+      "Garantie officielle Mercedes de 36 mois"
+    ],
+    "points_faibles": [
+      "Finition Progressive, pas AMG Line",
+      "Couleur gris argent, pas blanche",
+      "Seulement 3 critères sur 15 confirmés",
+      "Prix de 39 990 € comptant élevé pour l'équipement",
+      "Vendue en Espagne (import à prévoir)",
+      "Voiture de démonstration"
+    ],
+    "questions_vendeur": [
+      "Le label Mercedes-Benz Certified espagnol offre-t-il les mêmes garanties que le Junge Sterne allemand ?",
+      "La voiture a-t-elle un chargeur sans fil pour le téléphone ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est une finition Progressive de couleur grise, deux critères éliminatoires. Avec 3 critères sur 15 confirmés pour 39 990 €, elle est très loin des #1 (35 390 €, 11/15) et #29 (34 990 €, 10/15), des AMG Line moins chères et bien mieux équipées.",
+    "date": "2026-12-23",
+    "id": 41
   }
 ]
