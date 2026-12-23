@@ -4096,12 +4096,12 @@
     "note": "21/12 : recherche « toutes options ». Les sièges électriques n'existent sur aucune blanche avec 360° et toit pano ; pour les 15 critères, il faudrait une neuve."
   },
   {
-    "titre": "Mercedes-Benz GLA 200 AMG Line (à confirmer)",
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
     "annee": 2025,
     "kilometrage": 7397,
     "prix": 38764,
-    "vendeur": "Autohaus Anders, Syke (Allemagne)",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg+pano+ahk+kam+pdc+shz+led+navi+lhz-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-fe51681a-5b28-43b5-8bbc-36a0363ffd6f",
+    "vendeur": "Autohaus Anders, Syke, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg+pano+ahk+kam+pdc+shz+led+navi+lhz-essence-blanc-cat_ma47mo20343-fe51681a-5b28-43b5-8bbc-36a0363ffd6f",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -4111,17 +4111,17 @@
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Garantie 24 mois"
+        "detail": "Logo visible, garantie 24 mois"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent d'une liste d'équipements très détaillée"
+        "detail": "Absent d'une liste très détaillée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "doute",
-        "detail": "Seulement « phares LED » et aide aux feux de route ; probablement absents"
+        "detail": "Seulement « phares LED » cités, probablement absent"
       },
       {
         "critere": "Pack Premium",
@@ -4131,7 +4131,7 @@
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "doute",
-        "detail": "Park-Paket cité, mais seulement une caméra de recul mentionnée"
+        "detail": "Park-Paket présent mais seulement caméra de recul citée"
       },
       {
         "critere": "Toit panoramique",
@@ -4146,7 +4146,7 @@
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Normalement de série, non écrit"
+        "detail": "Non mentionné, souvent de série"
       },
       {
         "critere": "Volant chauffant",
@@ -4161,12 +4161,12 @@
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "oui",
-        "detail": "Escamotable"
+        "detail": "Attelage escamotable"
       },
       {
         "critere": "Pneus 4 saisons",
         "statut": "doute",
-        "detail": "Pneus non mentionnés"
+        "detail": "Pneus non précisés"
       },
       {
         "critere": "Coffre électrique",
@@ -4176,34 +4176,34 @@
       {
         "critere": "Sièges électriques",
         "statut": "doute",
-        "detail": "Seul un Sitzkomfort-Paket est cité"
+        "detail": "Pack confort des sièges, réglage probablement manuel"
       }
     ],
     "points_forts": [
-      "GLA 200 essence blanc Polarweiß, 2025, seulement 7 397 km",
+      "GLA 200 essence AMG Line, blanc Polarweiß",
       "Label Junge Sterne avec garantie 24 mois",
-      "Pack Premium, toit panoramique, attelage, coffre électrique",
+      "Faible kilométrage (7 397 km), 07/2025",
+      "Pack Premium, toit panoramique, attelage escamotable, coffre électrique",
       "Volant et sièges chauffants, recharge par induction"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit",
-      "Phares MULTIBEAM LED probablement absents",
-      "Caméra 360° non confirmée (caméra de recul seulement)",
-      "Finition AMG Line pas écrite en toutes lettres",
-      "Prix assez élevé (38 764 €)"
+      "Pack Nuit absent",
+      "Caméra 360° et phares MULTIBEAM probablement absents",
+      "Sièges électriques peu probables",
+      "Prix élevé (38 764 €) par rapport aux annonces mieux équipées ou moins chères",
+      "Véhicule en Allemagne (frais d'import)"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle bien la finition AMG Line complète ?",
       "Les phares sont-ils des MULTIBEAM LED ou de simples phares LED ?",
-      "La caméra est-elle une caméra 360° ou seulement une caméra de recul ?",
-      "Apple CarPlay est-il bien présent (Smartphone-Integration) ?",
+      "La voiture a-t-elle la caméra 360° ou seulement une caméra de recul ?",
+      "Apple CarPlay est-il bien présent et activé ?",
       "Quels pneus sont montés : été, hiver ou 4 saisons ?",
-      "Les sièges avant sont-ils à réglage électrique ?",
-      "Pouvez-vous confirmer que le Pack Nuit est absent ?"
+      "Les sièges avant se règlent-ils électriquement ?",
+      "Le prix est-il négociable ?"
     ],
     "decision": "À étudier",
-    "raison": "Cette annonce semble être la même que la #38 (même kilométrage, même prix, 9/15 critères), déjà classée « À étudier ». Elle reste moins intéressante que la #1 (35 390 €, 11/15) ou la #29 (34 990 €, 10/15), car plus chère et sans Pack Nuit ni MULTIBEAM confirmés. À garder en réserve, avec un prix à négocier.",
-    "date": "2026-12-22",
+    "raison": "Cette annonce semble identique à la #38 déjà suivie (même kilométrage, même prix, 9/15 critères, À étudier) : c'est probablement un doublon. Le modèle convient et la base est bonne, mais sans Pack Nuit, 360° ni MULTIBEAM, elle reste moins intéressante que la #1 (35 390 €, 11/15) ou la #29 (34 990 €, 10/15), moins chères. À garder seulement si le prix peut baisser nettement.",
+    "date": "2026-12-23",
     "id": 38
   },
   {
