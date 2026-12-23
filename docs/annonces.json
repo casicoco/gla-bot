@@ -3884,28 +3884,28 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-e04a74c9-1be1-43d3-b51e-3d0aa8adae9c",
+    "vendeur": "Concessionnaire Süverkrüp, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-e04a74c9-1be1-43d3-b51e-3d0aa8adae9c",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire"
+        "detail": "Blanc polaire (polarweiß)"
       },
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": ""
+        "detail": "Junge Sterne Qualitätssiegel"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": "Barres de toit en alu poli"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "doute",
-        "detail": "LED High Performance indiquées, probablement pas MULTIBEAM"
+        "statut": "non",
+        "detail": "Phares LED High Performance"
       },
       {
         "critere": "Pack Premium",
@@ -3930,7 +3930,7 @@
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Normalement de série, non mentionné"
+        "detail": "Non mentionné, probablement de série"
       },
       {
         "critere": "Volant chauffant",
@@ -3940,7 +3940,7 @@
       {
         "critere": "Sièges chauffants",
         "statut": "oui",
-        "detail": ""
+        "detail": "Conducteur et passager"
       },
       {
         "critere": "Boule de remorquage (attelage)",
@@ -3960,30 +3960,29 @@
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Seul le soutien lombaire est réglable"
+        "detail": "Pack confort de siège manuel, sans mémoire"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line blanc polaire",
+      "GLA 200 essence AMG Line, blanc polaire",
       "Très faible kilométrage (4 458 km)",
       "Label Junge Sterne",
-      "Toit panoramique, volant et sièges chauffants, coffre électrique",
-      "Prix contenu (34 820 €)"
+      "Prix bas (34 820 €)",
+      "Toit panoramique, volant et sièges chauffants, coffre électrique"
     ],
     "points_faibles": [
-      "Seulement 7 critères sur 15 confirmés",
-      "Pas de Pack Nuit, Pack Premium ni caméra 360°",
-      "Phares probablement pas MULTIBEAM",
-      "Pas d'attelage ni de sièges électriques, pneus été",
-      "Véhicule déclaré « Réparé » malgré 4 458 km"
+      "Pas de Pack Nuit, ni MULTIBEAM, ni Pack Premium",
+      "Pas de caméra 360°, seulement caméra de recul",
+      "Pas d'attelage, pneus été",
+      "Sièges non électriques",
+      "Véhicule déclaré réparé (Repariert)"
     ],
     "questions_vendeur": [
-      "Les phares sont-ils des MULTIBEAM LED ou de simples LED High Performance ?",
-      "Apple CarPlay est-il bien inclus et activé ?",
-      "Qu'est-ce qui a été réparé ? La voiture a-t-elle eu un accident ?"
+      "Apple CarPlay (Smartphone-Integration) est-il bien activé sur cette voiture ?",
+      "L'annonce indique « Fahrzeugzustand : Repariert ». Quels dégâts ont été réparés, et pouvez-vous envoyer les factures ?"
     ],
     "decision": "À écarter",
-    "raison": "Avec 7 critères sur 15 et une mention « Réparé » inexpliquée, elle est nettement en dessous des #1 (11/15 à 35 390 €) et #29 (10/15 à 34 990 €) pour un prix équivalent. Elle correspond d'ailleurs à l'annonce #36 déjà écartée. L'annonce berlinoise repérée (Pack Nuit, 360°, MULTIBEAM, 35 990 €) mérite d'être vérifiée à sa place.",
+    "raison": "Cette annonce correspond à l'annonce #36 déjà suivie (même km, même prix), écartée avec 7/15 critères. Pour un prix proche, les #1 (35 390 €, 11/15) et #29 (34 990 €, 10/15) sont bien mieux équipées, et le véhicule est déclaré réparé. Le GLA 200 AMG Night/360°/MULTIBEAM de Berlin à 35 990 € mérite d'être vérifié.",
     "date": "2026-12-23",
     "id": 36,
     "archivee": true,
