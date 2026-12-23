@@ -4639,6 +4639,8 @@
     "decision": "À écarter",
     "raison": "Avec 8/15 critères à 38 750 €, elle est nettement moins bien équipée que la #1 (11/15 à 35 390 €) ou la #29 (10/15 à 34 990 €). Il lui manque des options majeures (MULTIBEAM, Pack Premium, caméra 360°, toit panoramique), comme les #34 et #35 déjà écartées à prix similaire.",
     "date": "2026-12-23",
-    "id": 42
+    "id": 42,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
