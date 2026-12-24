@@ -3880,12 +3880,12 @@
     "note": "Écartée automatiquement par la recherche du jour."
   },
   {
-    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus",
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Concession Süverkrüp, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "Concessionnaire Süverkrüp, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -3895,12 +3895,12 @@
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent, barres de toit en aluminium poli"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "non",
-        "detail": "LED High Performance avec pleins phares automatiques"
+        "detail": "LED High Performance (phares de base)"
       },
       {
         "critere": "Pack Premium",
@@ -3920,12 +3920,12 @@
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "À l'avant"
+        "detail": "Chargeur sans fil avant"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, normalement de série"
+        "detail": "Non écrit, normalement de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -3950,33 +3950,33 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec ouverture au pied"
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Seul le soutien lombaire est réglable"
+        "detail": "Réglages manuels"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line conforme",
+      "GLA 200 essence AMG Line en blanc polaire",
       "Très faible kilométrage (4 458 km)",
       "Prix bas (34 820 €)",
-      "Blanc polaire, toit panoramique, coffre électrique"
+      "Toit panoramique, coffre électrique mains libres, volant chauffant"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit, ni MULTIBEAM, ni Pack Premium, ni caméra 360°",
-      "Options manquantes impossibles à ajouter",
-      "Véhicule indiqué « Réparé »",
-      "Seulement 5/10 critères importants confirmés"
+      "Pas de Pack Nuit",
+      "Pas de phares MULTIBEAM",
+      "Pas de Pack Premium",
+      "Pas de caméra 360°",
+      "Véhicule déclaré réparé (Repariert)"
     ],
     "questions_vendeur": [
-      "L'état est indiqué « Réparé » : la voiture a-t-elle eu un accident ? Quelles réparations ont été faites ?",
-      "Apple CarPlay (Smartphone-Integration) est-il bien activé ?",
-      "Pouvez-vous confirmer que les phares sont des LED High Performance et non des MULTIBEAM LED ?"
+      "La voiture a-t-elle bien Apple CarPlay ?",
+      "L'annonce indique « Repariert » : quels dégâts et quelles réparations ? Pouvez-vous envoyer factures ou rapport ?"
     ],
     "decision": "À écarter",
-    "raison": "Il manque 4 options importantes non ajoutables (Pack Nuit, MULTIBEAM, Pack Premium, caméra 360°) et le véhicule est indiqué réparé. Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont nettement mieux équipées. Cette annonce semble d'ailleurs identique à la #36 déjà écartée.",
+    "raison": "Avec seulement 5 critères importants sur 10, il manque quatre options impossibles à ajouter après achat (Pack Nuit, MULTIBEAM, Premium, caméra 360°). Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont nettement mieux équipées. L'historique de réparation ajoute un doute supplémentaire ; c'est d'ailleurs la même voiture que la #36 déjà écartée.",
     "date": "2026-12-24",
     "id": 36,
     "archivee": true,
