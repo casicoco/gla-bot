@@ -2206,14 +2206,15 @@
     "date": "2026-12-24",
     "id": 20,
     "interet": "non",
-    "note": "elle n'a pas de toit panoramique",
+    "note": "Écartée automatiquement par la recherche du jour.",
     "historique_prix": [
       {
         "date": "2026-12-21",
         "avant": 39990,
         "apres": 39490
       }
-    ]
+    ],
+    "archivee": true
   },
   {
     "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
