@@ -130,9 +130,12 @@ const kms = n => n == null ? "?" : n.toLocaleString("fr-FR") + " km";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 // Critères facultatifs (décidé le 24/12) : un bonus, ils ne comptent pas dans le score.
 const FACULTATIFS = ["Volant chauffant", "Pneus 4 saisons", "Sièges électriques", "Boule de remorquage (attelage)"];
-const importants = a => a.criteres.filter(c => !FACULTATIFS.includes(c.critere));
+// Critères retirés (le label Junge Sterne, le 24/12) : plus affichés ni comptés.
+const RETIRES = ["Label Junge Sterne"];
+const criteresDe = a => a.criteres.filter(c => !RETIRES.includes(c.critere));
+const importants = a => criteresDe(a).filter(c => !FACULTATIFS.includes(c.critere));
 const nbOui = a => importants(a).filter(c => c.statut === "oui").length;
-const nbBonus = a => a.criteres.filter(c => FACULTATIFS.includes(c.critere) && c.statut === "oui").length;
+const nbBonus = a => criteresDe(a).filter(c => FACULTATIFS.includes(c.critere) && c.statut === "oui").length;
 const aRegarder = a => !val(a, "archivee") && a.decision !== "À écarter" && val(a, "interet") !== "non";
 // Dernier changement de prix : {avant, apres, date} ou null.
 const dernierPrix = a => (a.historique_prix && a.historique_prix.length) ? a.historique_prix[a.historique_prix.length - 1] : null;
@@ -330,7 +333,7 @@ function rendreCartes(visibles) {
       ${a.vendeur ? `<div class="small">Vendeur : ${esc(a.vendeur)}</div>` : ""}
       ${a.url ? `<div><a href="${esc(a.url)}" target="_blank" rel="noopener">Voir l'annonce</a></div>` : ""}
       <details><summary>Détail des critères</summary><div class="crit">
-        ${a.criteres.map(c => `<span>${ICONE[c.statut]}</span><span>${esc(c.critere)}${FACULTATIFS.includes(c.critere) ? ` <span class="small">(facultatif)</span>` : ""}${c.detail ? ` <span class="small">(${esc(c.detail)})</span>` : ""}</span>`).join("")}
+        ${criteresDe(a).map(c => `<span>${ICONE[c.statut]}</span><span>${esc(c.critere)}${FACULTATIFS.includes(c.critere) ? ` <span class="small">(facultatif)</span>` : ""}${c.detail ? ` <span class="small">(${esc(c.detail)})</span>` : ""}</span>`).join("")}
       </div></details>
       ${EDITION ? `<div class="actions" data-id="${a.id}">
         <button class="btn b-oui" aria-pressed="${interet === "oui"}" data-act="oui">👍 Elle m'intéresse</button>
@@ -394,7 +397,7 @@ function rendreTableau() {
   if (!visibles.length) { el.innerHTML = ""; return; }
   const seulDiff = document.getElementById("diff").checked;
   const noms = [];
-  visibles.forEach(a => a.criteres.forEach(c => { if (!noms.includes(c.critere)) noms.push(c.critere); }));
+  visibles.forEach(a => criteresDe(a).forEach(c => { if (!noms.includes(c.critere)) noms.push(c.critere); }));
   const min = k => Math.min(...visibles.map(a => a[k] ?? Infinity));
   const max = k => Math.max(...visibles.map(a => a[k] ?? -Infinity));
   const plusieurs = visibles.length > 1;

@@ -20,6 +20,7 @@ from telegram import Bot
 import attente
 import suivi
 from bot import ALLOWED_IDS, PAGE_SUIVI, TELEGRAM_TOKEN, contenu_des_liens, traiter
+import lecteur
 from lecteur import liens_annonces
 
 FICHIER_RECHERCHES = Path(__file__).parent / "recherches.txt"
@@ -77,6 +78,23 @@ def recapitulatif(fiches: list[dict], bloques: int, restants: int, en_attente: i
     return texte
 
 
+async def lire_recherche(url: str) -> tuple[list[str], bool]:
+    """Lit une page de résultats. Une adresse contenant {page} est lue page après page jusqu'à
+    la dernière (Mercedes-Benz Occasions ne permet pas de trier par date : il faut tout lire)."""
+    if "{page}" not in url:
+        return await liens_annonces(url)
+    liens: list[str] = []
+    for n in range(1, 120):
+        l, bloquee = await liens_annonces(url.replace("{page}", str(n)))
+        if bloquee:
+            return liens, n == 1
+        liens += l
+        if not lecteur.DERNIER_NB_VIGNETTES:  # page vide : c'était la dernière
+            break
+    print(f"   ({n - 1} pages lues : {url[:70]})")
+    return liens, False
+
+
 async def main(maximum: int) -> None:
     suivi.synchroniser()
     recherches = charger_recherches()
@@ -89,7 +107,7 @@ async def main(maximum: int) -> None:
     nouveaux: list[str] = []
     for r in recherches:
         try:
-            liens, bloquee = await liens_annonces(r)
+            liens, bloquee = await lire_recherche(r)
         except Exception as e:
             print(f"❌ Recherche impossible ({type(e).__name__}) : {r[:80]}")
             continue

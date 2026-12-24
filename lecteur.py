@@ -140,6 +140,9 @@ ANNONCE_RE = re.compile(
 )
 
 
+DERNIER_NB_VIGNETTES = 0  # nombre de vignettes Mercedes vues sur la dernière page lue
+
+
 def vignette_exclue(texte: str) -> bool:
     """Tri préalable d'une vignette de résultats (texte affiché) : GLA 200 essence AMG Line,
     2024 ou plus récente, 40 000 € maximum. En cas de doute, on garde (l'analyse tranchera)."""
@@ -170,6 +173,8 @@ async def liens_annonces(url_recherche: str) -> tuple[list[str], bool]:
                 "() => [...document.querySelectorAll('[id^=resultListItem]')]"
                 ".map(e => ({id: e.id.slice(14), texte: e.innerText}))"
             )
+            global DERNIER_NB_VIGNETTES
+            DERNIER_NB_VIGNETTES = len(vignettes)
             origine = re.match(r"https?://[^/]+", page.url).group(0)
             for v in vignettes:
                 if v["id"].isdigit() and not vignette_exclue(v["texte"]):

@@ -9,7 +9,6 @@ MODELE = "Mercedes-Benz GLA"
 
 CRITERES = [
     {"nom": "Couleur blanche", "aussi_appele": "blanc, Weiß, Polarweiß, Digitalweiß, Manufaktur Opalithweiß, white"},
-    {"nom": "Label Junge Sterne", "aussi_appele": "label occasion certifiée Mercedes en Allemagne, 'Junge Sterne Garantie'"},
     {"nom": "Pack Nuit", "aussi_appele": "Night-Paket, Night Package, Pack Night"},
     {"nom": "Phares MULTIBEAM LED (phares intelligents)", "aussi_appele": "Projecteurs MULTIBEAM LED, MULTIBEAM LED-Scheinwerfer, Adaptive Highbeam Assist"},
     {"nom": "Pack Premium", "aussi_appele": "Premium-Paket, Premium Package"},
@@ -27,6 +26,7 @@ CRITERES = [
 
 
 # Critères facultatifs : un bonus s'ils sont là, leur absence ne pénalise pas l'annonce
+# Le label Junge Sterne a été retiré le 24/12 (présent sur presque toutes les annonces).
 # (décidé le 24/12 : volant chauffant, pneus 4 saisons, sièges électriques, attelage
 # qui peut être posé après l'achat).
 IMPORTANTS = [c for c in CRITERES if not c.get("facultatif")]
