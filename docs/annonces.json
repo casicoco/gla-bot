@@ -4540,18 +4540,18 @@
     "annee": 2026,
     "kilometrage": 11213,
     "prix": 38750,
-    "vendeur": "Medele Schäfer, concessionnaire, Landsberg (Allemagne)",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-night-ahk-keyless-kam-mbux-wint-20-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-18c74521-709e-45e9-8d60-418871ef541c",
+    "vendeur": "Concession, Landsberg (Allemagne)",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-night-ahk-keyless-kam-mbux-wint-20-essence-blanc-cat_ma47mo20343-18c74521-709e-45e9-8d60-418871ef541c",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Polarweiß (blanc polaire)"
+        "detail": "Polarweiß"
       },
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Sur la photo principale, 24 mois de garantie"
+        "detail": "Logo Junge Sterne et garantie 24 mois"
       },
       {
         "critere": "Pack Nuit",
@@ -4561,7 +4561,7 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "doute",
-        "detail": "LED High Performance avec Adaptive Highbeam Assist"
+        "detail": "« LED High Performance » indiqués, probablement pas MULTIBEAM"
       },
       {
         "critere": "Pack Premium",
@@ -4576,17 +4576,17 @@
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Absent de la liste"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": ""
+        "detail": "Chargeur sans fil avant"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, souvent de série"
+        "detail": "Non mentionné, probablement de série"
       },
       {
         "critere": "Volant chauffant",
@@ -4601,7 +4601,7 @@
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "oui",
-        "detail": "Avec stabilisation de remorque"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons",
@@ -4611,35 +4611,37 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Easy-Pack Heckklappe"
+        "detail": "EASY-PACK Heckklappe"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Réglage manuel, lombaire électrique seulement"
+        "detail": "Seulement soutien lombaire"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, blanc polaire",
-      "Pack Nuit et label Junge Sterne avec 24 mois de garantie",
-      "Presque neuve (01/2026, 11 213 km)",
-      "Attelage, volant et sièges chauffants, coffre électrique"
+      "GLA 200 essence AMG Line en blanc",
+      "Label Junge Sterne avec garantie 24 mois",
+      "Pack Nuit, attelage, coffre électrique",
+      "Volant et sièges chauffants"
     ],
     "points_faibles": [
-      "Pas de toit panoramique ni de caméra 360°",
+      "Pas de caméra 360°",
+      "Pas de toit panoramique",
       "Pas de pack Premium (Advanced Plus)",
-      "Sièges manuels et pneus été",
-      "Phares LED High Performance, pas MULTIBEAM"
+      "Pas de sièges électriques",
+      "Phares MULTIBEAM incertains",
+      "Pneus été",
+      "Prix élevé pour l'équipement"
     ],
     "questions_vendeur": [
-      "Les phares sont des LED High Performance et non des MULTIBEAM : est-ce bien le cas ?",
-      "Apple CarPlay et Android Auto sont-ils présents, et sans fil ?",
-      "La voiture est-elle vendue avec le certificat Junge Sterne officiel ?",
-      "Quelles jantes sont montées (20 ou 16 pouces) et y a-t-il un deuxième jeu de roues ?"
+      "Les phares sont-ils des MULTIBEAM LED ou des « LED High Performance » ?",
+      "Apple CarPlay est-il présent et activé ?",
+      "La voiture est-elle vendue avec le certificat Junge Sterne officiel ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 8 critères sur 15, avec des manques importants (toit panoramique, caméra 360°, pack Premium). Elle semble identique à l'annonce #42 (même kilométrage et prix), déjà écartée. Les #1 et #29 offrent plus de critères pour environ 3 500 € de moins.",
-    "date": "2026-12-23",
+    "raison": "Avec 8 critères sur 15 et l'absence de caméra 360°, toit panoramique, pack Premium et sièges électriques, elle correspond mal à la recherche. Elle semble identique à l'annonce #42 (même kilométrage et prix), déjà écartée. Les #1 (11/15 à 35 390 €) et #29 (10/15 à 34 990 €) sont mieux équipées et moins chères.",
+    "date": "2026-12-24",
     "id": 42,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
