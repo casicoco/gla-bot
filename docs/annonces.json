@@ -5247,5 +5247,107 @@
     "id": 48,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 AMG Line",
+    "annee": 2024,
+    "kilometrage": 32024,
+    "prix": 34900,
+    "vendeur": "Concession Kroely, Colmar, France",
+    "url": "https://occasion.mercedes-benz.fr/vehicle?vehicle=18906273",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste d'équipements"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Phares LED hautes performances (version de base)"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Seulement des barres de toit"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": "Recharge sans fil pour téléphones mobiles"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, souvent de série"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "doute",
+        "detail": "Non mentionnés, liste peut-être incomplète"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "doute",
+        "detail": "Type de pneus non précisé"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon EASY-PACK avec ouverture mains libres au pied"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Sièges sport sans réglage électrique mentionné"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire",
+      "Pack Premium",
+      "Coffre électrique avec ouverture au pied",
+      "Mercedes-Benz Certified, garantie 2 ans",
+      "Prix relativement bas"
+    ],
+    "points_faibles": [
+      "GLA 180 (136 ch) et non GLA 200",
+      "Seulement 4/10 critères importants confirmés",
+      "Pas de Pack Nuit, MULTIBEAM, caméra 360° ni toit panoramique",
+      "Kilométrage élevé (32 024 km) pour un modèle 2024"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle Apple CarPlay / Android Auto ?",
+      "Les sièges avant sont-ils chauffants ?",
+      "Quel type de pneus est monté : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est un GLA 180, acceptable seulement avec au moins 9 critères importants sur 10, or il n'en a que 4. Pour un prix proche, la #1 (GLA 200 AMG Line, 35 390 €, 9/10) et la #29 (GLA 200 AMG Line, 34 990 €, 8/10) sont nettement mieux équipées et moins kilométrées.",
+    "date": "2026-12-24",
+    "id": 49
   }
 ]
