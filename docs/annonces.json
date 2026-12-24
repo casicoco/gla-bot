@@ -5244,6 +5244,8 @@
     "decision": "À écarter",
     "raison": "La couleur grise ne correspond pas, et le Pack Nuit manque, deux éléments impossibles à ajouter après l'achat. À 39 990 € avec près de 30 000 km, elle est nettement moins intéressante que la #1 (GLA 200 AMG Line, 9 987 km, 35 390 €, 9/10) ou la #29 (7 257 km, 34 990 €, 8/10).",
     "date": "2026-12-24",
-    "id": 48
+    "id": 48,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
