@@ -5145,5 +5145,105 @@
     "id": 47,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2024,
+    "kilometrage": 29662,
+    "prix": 39990,
+    "vendeur": "Concession Kroely, Nancy, France (Mercedes Certified)",
+    "url": "https://occasion.mercedes-benz.fr/vehicle?vehicle=19062249",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "non",
+        "detail": "Gris montagne métallisé"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste complète d'équipements"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Avec assistant de feux de route adaptatif"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "oui",
+        "detail": "Pack Premium Plus"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Caméra 360° et aide active au stationnement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, probablement de série"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "À l'avant"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "non",
+        "detail": "Absente de la liste"
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "doute",
+        "detail": "Type de pneus non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Ouverture mains libres au pied"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "oui",
+        "detail": "Avec mémoire"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, le modèle recherché",
+      "Pack Premium Plus, caméra 360°, toit panoramique, MULTIBEAM LED",
+      "Coffre électrique mains libres et sièges électriques à mémoire",
+      "Label Mercedes Certified"
+    ],
+    "points_faibles": [
+      "Couleur grise au lieu de blanche",
+      "Pas de Pack Nuit",
+      "Kilométrage élevé (29 662 km) pour une 2024",
+      "Prix élevé (39 990 €) par rapport aux annonces mieux équipées"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle bien Apple CarPlay ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "La couleur grise ne correspond pas, et le Pack Nuit manque, deux éléments impossibles à ajouter après l'achat. À 39 990 € avec près de 30 000 km, elle est nettement moins intéressante que la #1 (GLA 200 AMG Line, 9 987 km, 35 390 €, 9/10) ou la #29 (7 257 km, 34 990 €, 8/10).",
+    "date": "2026-12-24",
+    "id": 48
   }
 ]
