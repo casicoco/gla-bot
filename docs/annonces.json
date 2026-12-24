@@ -5149,6 +5149,8 @@
     "decision": "À écarter",
     "raison": "La couleur ne convient pas et seuls 4 critères importants sur 10 sont confirmés. Pour un prix proche, l'annonce #1 (35 390 €, 9/10) ou la #29 (34 990 €, 8/10) sont nettement mieux équipées et moins chères.",
     "date": "2026-12-24",
-    "id": 47
+    "id": 47,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
