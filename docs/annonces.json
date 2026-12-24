@@ -3884,8 +3884,8 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Garage à Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -3895,17 +3895,17 @@
       {
         "critere": "Label Junge Sterne",
         "statut": "oui",
-        "detail": "Junge Sterne Qualitätssiegel"
+        "detail": "Garantie 24 mois"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": ""
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "doute",
-        "detail": "LED High Performance indiqués, probablement pas MULTIBEAM"
+        "statut": "non",
+        "detail": "LED High Performance standard"
       },
       {
         "critere": "Pack Premium",
@@ -3920,17 +3920,17 @@
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": "Toit ouvrant panoramique"
+        "detail": ""
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "Chargeur sans fil avant"
+        "detail": ""
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, souvent de série"
+        "detail": "Non mentionné, normalement de série"
       },
       {
         "critere": "Volant chauffant",
@@ -3945,7 +3945,7 @@
       {
         "critere": "Boule de remorquage (attelage)",
         "statut": "non",
-        "detail": "Non mentionnée"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons",
@@ -3955,35 +3955,33 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Hayon électrique avec ouverture au pied"
+        "detail": "Hayon EASY-PACK"
       },
       {
         "critere": "Sièges électriques",
         "statut": "non",
-        "detail": "Sitzkomfort-Paket n'est pas un réglage électrique"
+        "detail": "Réglage manuel"
       }
     ],
     "points_forts": [
       "GLA 200 essence AMG Line blanc",
       "Très faible kilométrage (4 458 km)",
-      "Label Junge Sterne",
       "Prix bas (34 820 €)",
-      "Toit panoramique, hayon électrique, volant chauffant"
+      "Label Junge Sterne, garantie 24 mois",
+      "Toit panoramique, volant et sièges chauffants"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit ni Pack Premium",
-      "Pas de caméra 360°",
-      "Pas d'attelage ni sièges électriques",
-      "Pneus été",
-      "État indiqué « Réparé »"
+      "Seulement 7/15 critères confirmés",
+      "Ni Pack Nuit, ni MULTIBEAM, ni Premium, ni caméra 360°",
+      "Pas de sièges électriques ni d'attelage",
+      "Véhicule classé « réparé » (accidenté)"
     ],
     "questions_vendeur": [
-      "Les phares sont-ils des MULTIBEAM LED ou seulement des LED High Performance ?",
-      "Apple CarPlay est-il présent et fonctionne-t-il sans fil ?",
-      "L'annonce indique « Réparé » : y a-t-il eu un accident ou des dégâts, et qu'est-ce qui a été réparé ?"
+      "Apple CarPlay est-il bien présent et activé ?",
+      "Quels dégâts la voiture a-t-elle subis et quelles réparations ont été faites ? Pouvez-vous envoyer les factures ?"
     ],
     "decision": "À écarter",
-    "raison": "Avec seulement 7 critères sur 15 et un état « Réparé », elle est nettement moins complète que #29 (34 990 €, 10/15) ou #1 (35 390 €, 11/15) pour un prix similaire. Elle correspond d'ailleurs à l'annonce #36 déjà écartée (mêmes km et prix).",
+    "raison": "Il s'agit de la même annonce que la #36 (GLA 200 AMG Line, 4 458 km, 34 820 €, 7/15), déjà écartée. Avec seulement 7 critères confirmés et un historique de réparation, elle reste nettement moins intéressante que la #29 (10/15 à 34 990 €) ou la #1 (11/15 à 35 390 €).",
     "date": "2026-12-24",
     "id": 36,
     "archivee": true,
