@@ -4643,5 +4643,107 @@
     "id": 42,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 Progressive",
+    "annee": 2024,
+    "kilometrage": 43050,
+    "prix": 24990,
+    "vendeur": "autonext (garage indépendant), Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-progressive+night-top-zustand-5530-benzin-weiss-cat_ma47gr100102ge572mt979tr665-e5fd7db4-f80c-4c16-8f5b-f9b9c3bb833e",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß (blanc polaire)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "non",
+        "detail": "Garage indépendant, garantie maison seulement"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "LED High Performance seulement"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Packs Business et Urban seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul simple"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "non",
+        "detail": "Absent de la liste détaillée"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Avec Android Auto"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "À l'avant"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "non",
+        "detail": "Pneus été"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Sièges confort manuels en tissu"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire avec Pack Nuit",
+      "Prix bas (24 990 €)",
+      "Apple CarPlay et sièges chauffants"
+    ],
+    "points_faibles": [
+      "GLA 180 (136 ch) et non GLA 200",
+      "Finition Progressive et non AMG Line",
+      "Seulement 4 critères sur 15",
+      "Kilométrage élevé (43 050 km)",
+      "Pas de label Junge Sterne, garage indépendant"
+    ],
+    "questions_vendeur": [],
+    "decision": "À écarter",
+    "raison": "C'est un GLA 180 en finition Progressive, combinaison exclue d'office, avec seulement 4 critères sur 15. Les GLA 200 AMG Line suivis comme le #1 (11/15) ou le #29 (10/15) sont bien mieux équipés. Le prix bas ne compense pas le mauvais modèle et le kilométrage élevé.",
+    "date": "2026-12-24",
+    "id": 43
   }
 ]
