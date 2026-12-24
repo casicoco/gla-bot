@@ -4851,5 +4851,112 @@
     "id": 44,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180",
+    "annee": 2024,
+    "kilometrage": 21709,
+    "prix": 28490,
+    "vendeur": "Mercedes-Benz AG, Mannheim, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-led+kamera+7g-benzin-weiss-cat_ma47gr100102ge572mt979tr1172-ac2dbac5-a1a0-41a3-9755-d185091f979c",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire (Polarweiß)"
+      },
+      {
+        "critere": "Label Junge Sterne",
+        "statut": "oui",
+        "detail": "Gebrauchtwagensiegel Junge Sterne"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste détaillée"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Phares LED simples avec aide aux pleins phares adaptative"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "doute",
+        "detail": "Non mentionnée"
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "doute",
+        "detail": "Non mentionné, souvent de série"
+      },
+      {
+        "critere": "Volant chauffant",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Sièges avant chauffants"
+      },
+      {
+        "critere": "Boule de remorquage (attelage)",
+        "statut": "non",
+        "detail": ""
+      },
+      {
+        "critere": "Pneus 4 saisons",
+        "statut": "doute",
+        "detail": "Pneus non précisés"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "Hayon électrique EASY-PACK"
+      },
+      {
+        "critere": "Sièges électriques",
+        "statut": "non",
+        "detail": "Seule la hauteur du siège conducteur est réglable"
+      }
+    ],
+    "points_forts": [
+      "Prix bas (28 490 €)",
+      "Blanc polaire",
+      "Label Junge Sterne",
+      "Hayon électrique et sièges chauffants"
+    ],
+    "points_faibles": [
+      "GLA 180 (136 ch) et non GLA 200",
+      "Pas de finition AMG Line (tissu, jantes 17 pouces)",
+      "Seulement 4 critères sur 15 confirmés",
+      "Ni Pack Nuit, ni toit panoramique, ni caméra 360°, ni MULTIBEAM, ni Pack Premium",
+      "21 709 km, plus que la plupart des annonces suivies"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle Apple CarPlay ?",
+      "Y a-t-il un chargeur de téléphone par induction ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est un GLA 180 sans finition AMG Line, avec seulement 4 critères sur 15, loin des 13 exigés pour un GLA 180. Malgré son prix bas, il est nettement moins équipé que les GLA 200 AMG Line retenus comme #1 (11/15 à 35 390 €) ou #29 (10/15 à 34 990 €).",
+    "date": "2026-12-24",
+    "id": 45
   }
 ]
