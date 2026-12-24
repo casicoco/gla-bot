@@ -18,7 +18,7 @@ from typing import Literal, Optional
 import anthropic
 from pydantic import BaseModel, Field
 
-from criteres import CRITERES, MODELE
+from criteres import CRITERES, IMPORTANTS, MODELE
 
 log = logging.getLogger("gla_bot")
 
@@ -77,16 +77,17 @@ def _resume(annonces: list[dict]) -> str:
         return "Aucune autre annonce pour l'instant."
     lignes = []
     for a in annonces:
-        oui = sum(c["statut"] == "oui" for c in a["criteres"])
+        noms_importants = {c["nom"] for c in IMPORTANTS}
+        oui = sum(c["statut"] == "oui" and c["critere"] in noms_importants for c in a["criteres"])
         lignes.append(
             f"- #{a['id']} {a['titre']}, {a.get('annee')}, {a.get('kilometrage')} km, {a.get('prix')} €, "
-            f"{oui}/{len(CRITERES)} critères confirmés, décision : {a['decision']}"
+            f"{oui}/{len(IMPORTANTS)} critères importants confirmés, décision : {a['decision']}"
         )
     return "\n".join(lignes)
 
 
 async def _extraire(client: anthropic.AsyncAnthropic, source: str, rapport: str, annonces: list[dict]) -> Fiche:
-    noms = "\n".join(f"- {c['nom']}" for c in CRITERES)
+    noms = "\n".join(f"- {c['nom']}" + (" (facultatif)" if c.get("facultatif") else "") for c in CRITERES)
     prompt = f"""Voici le rapport d'analyse d'une annonce de {MODELE}, et ce que la personne a envoyé.
 Transforme-le en fiche de suivi.
 
@@ -96,8 +97,10 @@ Critères (un statut par critère, dans cet ordre, noms exacts) :
 Décision :
 - "À contacter" : bonne candidate, mérite un appel au vendeur.
 - "À étudier" : intéressante mais doutes importants ou prix à discuter.
-- "À écarter" : pas un GLA 200 essence en finition AMG Line (un GLA 180 essence AMG Line seulement avec au moins 13 critères sur 15 confirmés ; diesel, hybride, GLA 220, 250, 35 ou 45, finition Progressive ou Style ne conviennent pas), mauvaise couleur, trop de critères manquants, ou nettement moins
+- "À écarter" : pas un GLA 200 essence en finition AMG Line (un GLA 180 essence AMG Line seulement avec au moins 10 des 11 critères importants confirmés ; diesel, hybride, GLA 220, 250, 35 ou 45, finition Progressive ou Style ne conviennent pas), mauvaise couleur, trop de critères manquants, ou nettement moins
   bien que d'autres annonces pour un prix comparable.
+Les critères facultatifs (volant chauffant, pneus 4 saisons, sièges électriques, attelage) sont un
+bonus : leur absence ne doit jamais faire écarter une annonce ni baisser sa décision.
 Compare avec les annonces déjà suivies pour justifier la décision.
 
 Annonces déjà suivies :

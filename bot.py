@@ -41,7 +41,7 @@ if _env.exists():
             _cle, _val = _ligne.split("=", 1)
             os.environ.setdefault(_cle.strip(), _val.strip())
 
-from criteres import CRITERES, MODELE
+from criteres import CRITERES, IMPORTANTS, MODELE
 from lecteur import lire, trouver_liens
 import attente
 import suivi
@@ -69,7 +69,8 @@ PAGE_SUIVI = f"https://{_depot.split('/')[0]}.github.io/{_depot.split('/')[1]}/"
 client = anthropic.AsyncAnthropic(max_retries=5)
 
 liste_criteres = "\n".join(
-    f"{i}. {c['nom']} (peut aussi s'écrire : {c['aussi_appele']})" for i, c in enumerate(CRITERES, 1)
+    f"{i}. {c['nom']}{' (FACULTATIF)' if c.get('facultatif') else ''} (peut aussi s'écrire : {c['aussi_appele']})"
+    for i, c in enumerate(CRITERES, 1)
 )
 
 SYSTEM_PROMPT = f"""Tu aides une personne à trouver une voiture d'occasion : un {MODELE}.
@@ -78,6 +79,9 @@ comme mobile.de ou de sites français). Tu vérifies si l'annonce remplit ses cr
 
 Critères :
 {liste_criteres}
+
+Les critères marqués FACULTATIF sont un bonus : vérifie-les et signale-les, mais leur absence ne
+doit pas faire écarter une annonce ni baisser son intérêt (l'attelage peut être posé après l'achat).
 
 Méthode :
 - Quand un lien est envoyé, le contenu complet de la page t'est fourni (lu avec un navigateur,
@@ -92,8 +96,8 @@ Méthode :
   (ex. inclus normalement dans un pack). Explique toujours le doute en quelques mots.
 - Ne devine jamais : en cas d'hésitation, mets ❓.
 - Vérifie aussi le modèle : il faut un GLA 200 essence (163 ch) en finition AMG Line. Un GLA 180 essence
-  AMG Line est acceptable seulement s'il a presque toutes les options (au moins 13 critères sur 15
-  confirmés). Un diesel (200 d, 180 d), un hybride, un GLA 220, 250, 35 ou 45, une finition Progressive
+  AMG Line est acceptable seulement s'il a presque toutes les options importantes (au moins 10 des
+  {len(IMPORTANTS)} critères importants confirmés). Un diesel (200 d, 180 d), un hybride, un GLA 220, 250, 35 ou 45, une finition Progressive
   ou Style ne conviennent pas (ni un GLB, GLC...). Si le modèle ne convient pas, signale-le en premier.
 
 Réponds en français simple, pour une personne non technicienne, en texte brut pour Telegram
@@ -104,7 +108,7 @@ Réponds en français simple, pour une personne non technicienne, en texte brut 
 ✅ / ❌ / ❓ <critère> : <précision courte si utile>
 (une ligne par critère, dans l'ordre de la liste)
 
-Bilan : <X critères sur {len(CRITERES)} confirmés>
+Bilan : <X critères importants sur {len(IMPORTANTS)} confirmés, + Y facultatifs sur {len(CRITERES) - len(IMPORTANTS)}>
 
 ⚠️ Points à vérifier avec le vendeur :
 - <chaque doute, sous forme de question à poser>

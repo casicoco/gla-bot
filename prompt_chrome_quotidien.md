@@ -17,7 +17,9 @@ TOURNÉE DU JOUR : MERCEDES GLA POUR MA MÈRE
 
 Ce qu'on cherche : Mercedes GLA 200 essence, finition AMG Line, blanche, 2024 ou plus récente,
 40 000 € maximum. Un GLA 180 essence AMG Line n'est intéressant que s'il a presque toutes les
-options (toit panoramique, caméra 360°, attelage, Pack Nuit, MULTIBEAM LED, Pack Premium…).
+options importantes (toit panoramique, caméra 360°, Pack Nuit, MULTIBEAM LED, Pack Premium…).
+Facultatifs (bonus, ne font pas écarter une annonce) : volant chauffant, pneus 4 saisons, sièges
+électriques, attelage.
 Pas de diesel, pas d'hybride, pas de finition Progressive ou Style.
 
 Règles, à respecter tout le long :
@@ -31,8 +33,8 @@ Règles, à respecter tout le long :
 
 Recherches à ouvrir (première page de résultats seulement) :
 1. mobile.de, recherche de Gaillard Auto (GLA 200 AMG, essence, blanc ou argent, 2024-2025,
-   40 000 € max, toit panoramique, caméra 360°, attelage fixe) :
-   https://www.mobile.de/fr/voiture/recherche.html?blt=ADAPTIVE_BENDING_LIGHTS&cn=DE&dam=false&ecol=WHITE&ecol=SILVER&fe=PANORAMIC_GLASS_ROOF&fe=KEYLESS_ENTRY&fr=2024%3A2025&ft=PETROL&isSearchRequest=true&ms=17200%3B231%3B%3BAMG&od=up&p=%3A40000&pa=CAM_360_DEGREES&pa=AUTOMATIC_PARKING&s=Car&sb=p&spc=CRUISE_CONTROL&st=DEALER&tct=TRAILER_COUPLING_FIX&tr=AUTOMATIC_GEAR&vc=Car
+   40 000 € max, toit panoramique, caméra 360° ; l'attelage n'est plus exigé) :
+   https://www.mobile.de/fr/voiture/recherche.html?blt=ADAPTIVE_BENDING_LIGHTS&cn=DE&dam=false&ecol=WHITE&ecol=SILVER&fe=PANORAMIC_GLASS_ROOF&fe=KEYLESS_ENTRY&fr=2024%3A2025&ft=PETROL&isSearchRequest=true&ms=17200%3B231%3B%3BAMG&od=up&p=%3A40000&pa=CAM_360_DEGREES&pa=AUTOMATIC_PARKING&s=Car&sb=p&spc=CRUISE_CONTROL&st=DEALER&tr=AUTOMATIC_GEAR&vc=Car
 2. La Centrale (France) :
    https://www.lacentrale.fr/listing?makesModelsCommercialNames=MERCEDES%3AGLA&energies=ess&yearMin=2024&priceMax=40000&sortBy=firstOnlineDateDesc
 3. leboncoin (France) :

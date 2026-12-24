@@ -17,10 +17,17 @@ CRITERES = [
     {"nom": "Toit panoramique", "aussi_appele": "Panorama-Schiebedach, toit ouvrant panoramique, Panoramadach"},
     {"nom": "Recharge téléphone par induction", "aussi_appele": "Kabelloses Laden, Wireless Charging, chargeur sans fil, Ladeschale"},
     {"nom": "Apple CarPlay", "aussi_appele": "Smartphone-Integration, Smartphone-Integrationspaket, Android Auto / Apple CarPlay"},
-    {"nom": "Volant chauffant", "aussi_appele": "Lenkradheizung, beheiztes Lenkrad"},
+    {"nom": "Volant chauffant", "aussi_appele": "Lenkradheizung, beheiztes Lenkrad", "facultatif": True},
     {"nom": "Sièges chauffants", "aussi_appele": "Sitzheizung, sièges avant chauffants"},
-    {"nom": "Boule de remorquage (attelage)", "aussi_appele": "Anhängerkupplung, AHK, crochet d'attelage, tow bar"},
-    {"nom": "Pneus 4 saisons", "aussi_appele": "Ganzjahresreifen, Allwetterreifen, all-season, pneus toutes saisons"},
+    {"nom": "Boule de remorquage (attelage)", "aussi_appele": "Anhängerkupplung, AHK, crochet d'attelage, tow bar", "facultatif": True},
+    {"nom": "Pneus 4 saisons", "aussi_appele": "Ganzjahresreifen, Allwetterreifen, all-season, pneus toutes saisons", "facultatif": True},
     {"nom": "Coffre électrique", "aussi_appele": "hayon électrique, EASY-PACK Heckklappe, elektrische Heckklappe"},
-    {"nom": "Sièges électriques", "aussi_appele": "elektrisch einstellbare Sitze, Memory-Paket, sièges à réglage électrique"},
+    {"nom": "Sièges électriques", "aussi_appele": "elektrisch einstellbare Sitze, Memory-Paket, sièges à réglage électrique", "facultatif": True},
 ]
+
+
+# Critères facultatifs : un bonus s'ils sont là, leur absence ne pénalise pas l'annonce
+# (décidé le 24/12 : volant chauffant, pneus 4 saisons, sièges électriques, attelage
+# qui peut être posé après l'achat).
+IMPORTANTS = [c for c in CRITERES if not c.get("facultatif")]
+FACULTATIFS = [c for c in CRITERES if c.get("facultatif")]
