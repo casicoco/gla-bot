@@ -53,7 +53,7 @@ def _cle_url(url: str) -> str:
     """Identifiant stable d'un lien : l'id de l'annonce (mobile.de) ou le lien sans paramètres."""
     if not url:
         return ""
-    m = re.search(r"[?&]id=(\d+)", url)
+    m = re.search(r"[?&](?:id|vehicle)=(\d+)", url)  # mobile.de : id= ; Mercedes-Benz Occasions : vehicle=
     return m.group(1) if m else url.split("?")[0].rstrip("/")
 
 

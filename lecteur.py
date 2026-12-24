@@ -141,6 +141,7 @@ ANNONCE_RE = re.compile(
 
 
 DERNIER_NB_VIGNETTES = 0  # nombre de vignettes Mercedes vues sur la dernière page lue
+DERNIERES_VIGNETTES: list[str] = []  # leurs numéros
 
 
 def vignette_exclue(texte: str) -> bool:
@@ -173,8 +174,9 @@ async def liens_annonces(url_recherche: str) -> tuple[list[str], bool]:
                 "() => [...document.querySelectorAll('[id^=resultListItem]')]"
                 ".map(e => ({id: e.id.slice(14), texte: e.innerText}))"
             )
-            global DERNIER_NB_VIGNETTES
+            global DERNIER_NB_VIGNETTES, DERNIERES_VIGNETTES
             DERNIER_NB_VIGNETTES = len(vignettes)
+            DERNIERES_VIGNETTES = [v["id"] for v in vignettes]
             origine = re.match(r"https?://[^/]+", page.url).group(0)
             for v in vignettes:
                 if v["id"].isdigit() and not vignette_exclue(v["texte"]):

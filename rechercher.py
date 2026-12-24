@@ -84,13 +84,16 @@ async def lire_recherche(url: str) -> tuple[list[str], bool]:
     if "{page}" not in url:
         return await liens_annonces(url)
     liens: list[str] = []
+    vues: set[str] = set()
     for n in range(1, 120):
         l, bloquee = await liens_annonces(url.replace("{page}", str(n)))
         if bloquee:
             return liens, n == 1
-        liens += l
-        if not lecteur.DERNIER_NB_VIGNETTES:  # page vide : c'était la dernière
+        nouvelles = set(lecteur.DERNIERES_VIGNETTES) - vues
+        if not nouvelles:  # page vide, ou le site réaffiche des voitures déjà vues : c'est la fin
             break
+        vues |= nouvelles
+        liens += l
     print(f"   ({n - 1} pages lues : {url[:70]})")
     return liens, False
 
