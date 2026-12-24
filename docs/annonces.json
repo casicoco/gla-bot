@@ -4957,6 +4957,8 @@
     "decision": "À écarter",
     "raison": "C'est un GLA 180 sans finition AMG Line, avec seulement 4 critères sur 15, loin des 13 exigés pour un GLA 180. Malgré son prix bas, il est nettement moins équipé que les GLA 200 AMG Line retenus comme #1 (11/15 à 35 390 €) ou #29 (10/15 à 34 990 €).",
     "date": "2026-12-24",
-    "id": 45
+    "id": 45,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
