@@ -2217,42 +2217,37 @@
     "archivee": true
   },
   {
-    "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
     "annee": 2024,
     "kilometrage": 34673,
     "prix": 38900,
-    "vendeur": "Mercedes-Benz Strasbourg Kroely, Bischheim (67), France",
-    "url": "https://www.lacentrale.fr/auto-occasion-annonce-69120486168.html",
+    "vendeur": "Kroely Strasbourg (Bischheim), France – concession",
+    "url": "https://occasion.mercedes-benz.fr/vehicle?vehicle=19158520",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "« Blanc », teinte exacte non précisée"
-      },
-      {
-        "critere": "Label Junge Sterne",
-        "statut": "oui",
-        "detail": "Mercedes-Benz Certified, garantie 24 mois"
+        "detail": "Blanc polaire"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Barres de toit en aluminium poli, jantes gris/brillant"
+        "detail": "Absent de la liste"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "oui",
-        "detail": "Projecteurs multibeam LED"
+        "detail": "Avec assistant de feux de route adaptatif"
       },
       {
         "critere": "Pack Premium",
         "statut": "oui",
-        "detail": "AMG Line Premium"
+        "detail": ""
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "non",
-        "detail": "Caméra de recul seulement"
+        "detail": "Seulement caméra de recul et aide au stationnement"
       },
       {
         "critere": "Toit panoramique",
@@ -2267,60 +2262,58 @@
       {
         "critere": "Apple CarPlay",
         "statut": "oui",
-        "detail": "Avec Android Auto"
+        "detail": "Apple CarPlay et Android Auto"
       },
       {
-        "critere": "Volant chauffant",
+        "critere": "Volant chauffant (facultatif)",
         "statut": "oui",
         "detail": ""
       },
       {
         "critere": "Sièges chauffants",
         "statut": "oui",
-        "detail": ""
+        "detail": "Sièges avant"
       },
       {
-        "critere": "Boule de remorquage (attelage)",
+        "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Absente de la liste"
+        "detail": "Pas d'attelage"
       },
       {
-        "critere": "Pneus 4 saisons",
+        "critere": "Pneus 4 saisons (facultatif)",
         "statut": "doute",
-        "detail": "Non mentionnés"
+        "detail": "Type de pneus non précisé"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Hayon EASY-PACK, ouverture mains libres"
+        "detail": "Hayon électrique avec ouverture mains libres"
       },
       {
-        "critere": "Sièges électriques",
-        "statut": "doute",
-        "detail": "Pack confort sièges, réglage électrique non clair"
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Absents de la liste"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, première main",
-      "Mercedes-Benz Certified, garantie 24 mois",
-      "Phares MULTIBEAM LED, Pack Premium, hayon électrique",
-      "Concession officielle, historique disponible"
+      "GLA 200 essence AMG Line, blanc polaire",
+      "Phares MULTIBEAM LED et Pack Premium",
+      "Hayon électrique mains libres",
+      "Garantie Mercedes Certified 2 ans"
     ],
     "points_faibles": [
-      "34 673 km, nettement plus que la plupart des annonces suivies",
-      "Mise en circulation 2024, plus ancienne que les 2025",
-      "Pas de Pack Nuit, pas de caméra 360°, pas de toit panoramique",
-      "Pas d'attelage"
+      "Pas de Pack Nuit",
+      "Pas de caméra 360°",
+      "Pas de toit panoramique",
+      "Kilométrage élevé (34 673 km) pour le prix de 38 900 €",
+      "1re immatriculation 03/2024"
     ],
     "questions_vendeur": [
-      "Quels pneus sont montés (4 saisons, été, hiver) et sur quelles jantes : 19 pouces AMG ou 16 pouces ?",
-      "Les sièges avant se règlent-ils électriquement, avec mémoire ?",
-      "Quelle est la teinte exacte du blanc : Polarweiß, Digitalweiß ou Opalithweiß ?",
-      "Le prix est-il négociable compte tenu du kilométrage ?"
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
     ],
     "decision": "À écarter",
-    "raison": "Avec 9/15 critères, 34 673 km et une mise en circulation 2024, elle est nettement moins bien que les #1 (35 390 €, 9 987 km, 11/15) et #19 (36 979 €, 12 228 km, 11/15), pourtant moins chères. Il manque trois critères impossibles à ajouter (Pack Nuit, caméra 360°, toit panoramique).",
-    "date": "2026-12-16",
+    "raison": "Cette voiture semble identique à l'annonce #21 (même prix, même kilométrage, 7/10), déjà écartée. Avec 34 673 km et trois options importantes manquantes à 38 900 €, elle est nettement moins intéressante que la #1 (9/10, 9 987 km, 35 390 €) ou la #29 (8/10, 7 257 km, 34 990 €).",
+    "date": "2026-12-24",
     "id": 21,
     "archivee": true,
     "note": "Écartée automatiquement à l'analyse."
