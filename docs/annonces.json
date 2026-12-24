@@ -2107,12 +2107,12 @@
     "interet": "non"
   },
   {
-    "titre": "Mercedes-Benz GLA 200 AMG Line 7G-DCT",
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
     "annee": 2024,
     "kilometrage": 22074,
     "prix": 39490,
-    "vendeur": "Mercedes LG Albi Automobiles, concession, Albi (81), France",
-    "url": "https://www.lacentrale.fr/auto-occasion-annonce-69120544423.html",
+    "vendeur": "LG Albi (Mercedes-Benz Certified), Albi, France",
+    "url": "https://occasion.mercedes-benz.fr/vehicle?vehicle=19212421",
     "criteres": [
       {
         "critere": "Couleur blanche",
@@ -2120,102 +2120,90 @@
         "detail": "Blanc polaire"
       },
       {
-        "critere": "Label Junge Sterne",
-        "statut": "oui",
-        "detail": "Mercedes-Benz Certified, garantie 24 mois"
-      },
-      {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Contours de vitres et calandre chromés"
+        "detail": "Absent de la liste des équipements"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "oui",
-        "detail": "Système d'éclairage intelligent à LED, phares adaptatifs"
+        "statut": "non",
+        "detail": "Phares LED hautes performances de base"
       },
       {
         "critere": "Pack Premium",
-        "statut": "doute",
-        "detail": "Non nommé, mais affichage tête haute, 12 HP, sièges mémoire, éclairage d'ambiance"
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
-        "statut": "oui",
-        "detail": "Caméra 360° et aide au stationnement"
+        "statut": "non",
+        "detail": "Caméra de recul et aide au stationnement seulement"
       },
       {
         "critere": "Toit panoramique",
-        "statut": "oui",
-        "detail": "Toit ouvrant électrique panoramique"
+        "statut": "non",
+        "detail": "Absent de la liste"
       },
       {
         "critere": "Recharge téléphone par induction",
-        "statut": "doute",
-        "detail": "Pas mentionnée"
+        "statut": "oui",
+        "detail": "Recharge sans fil smartphone"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non nommé, probablement de série"
+        "detail": "Non mentionné, souvent de série"
       },
       {
-        "critere": "Volant chauffant",
-        "statut": "doute",
-        "detail": "Pas mentionné, manque probablement"
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "non",
+        "detail": ""
       },
       {
         "critere": "Sièges chauffants",
         "statut": "oui",
-        "detail": "Conducteur et passager"
+        "detail": "Sièges avant chauffants"
       },
       {
-        "critere": "Boule de remorquage (attelage)",
+        "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Absente de la liste détaillée"
+        "detail": ""
       },
       {
-        "critere": "Pneus 4 saisons",
+        "critere": "Pneus 4 saisons (facultatif)",
         "statut": "doute",
-        "detail": "Pas mentionnés"
+        "detail": "Type de pneus non indiqué"
       },
       {
         "critere": "Coffre électrique",
-        "statut": "doute",
-        "detail": "Pas mentionné, souvent de série"
+        "statut": "oui",
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
       },
       {
-        "critere": "Sièges électriques",
-        "statut": "oui",
-        "detail": "Conducteur et passager, avec mémoire"
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Sièges sport avec soutien lombaire seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, blanc polaire",
-      "Mercedes-Benz Certified avec garantie 24 mois",
-      "Caméra 360°, toit panoramique, phares intelligents",
-      "Sièges électriques à mémoire et chauffants",
-      "1 propriétaire, aucun sinistre, non importé"
+      "GLA 200 essence AMG Line en blanc polaire",
+      "Coffre électrique avec ouverture au pied",
+      "Sièges chauffants et recharge par induction",
+      "Véhicule certifié Mercedes-Benz"
     ],
     "points_faibles": [
+      "Seulement 4/10 critères importants confirmés",
+      "Ni Pack Nuit, ni MULTIBEAM, ni Pack Premium, ni caméra 360°, ni toit panoramique",
       "Prix élevé (39 490 €) pour une 2024 à 22 074 km",
-      "Pas de Pack Nuit (chromes)",
-      "Pas d'attelage",
-      "Seulement 7/15 critères confirmés"
+      "Semble identique à l'annonce #20 déjà écartée"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle le Pack Nuit (contours de vitres et détails noirs brillants) ?",
-      "La voiture a-t-elle le Pack Premium ? Pouvez-vous envoyer la liste d'options d'origine Mercedes ?",
-      "Y a-t-il une recharge du téléphone par induction (sans fil) ?",
-      "Apple CarPlay est-il bien disponible ?",
-      "Le volant est-il chauffant ?",
-      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
-      "Le coffre s'ouvre-t-il et se ferme-t-il électriquement ?",
-      "Est-il possible de faire poser un attelage, et à quel prix ?"
+      "La voiture a-t-elle bien Apple CarPlay ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
     ],
     "decision": "À écarter",
-    "raison": "Il s'agit vraisemblablement de la même voiture que l'annonce #20 (2024, 22 074 km), désormais affichée 500 € moins cher mais toujours chère pour son âge et son kilométrage. Avec 7/15 critères, sans Pack Nuit ni attelage, elle fait nettement moins bien que la #1 (11/15, 35 390 €) ou la #29 (10/15, 34 990 €), plus récentes et moins chères.",
-    "date": "2026-12-21",
+    "raison": "Il manque presque toutes les options importantes (4/10 seulement) pour un prix de 39 490 €. La #1 offre 9/10 critères pour 35 390 € avec moins de kilomètres, et la #29 8/10 pour 34 990 €. Cette annonce correspond d'ailleurs à la #20, déjà écartée.",
+    "date": "2026-12-24",
     "id": 20,
     "interet": "non",
     "note": "elle n'a pas de toit panoramique",
