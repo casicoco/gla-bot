@@ -4744,6 +4744,8 @@
     "decision": "À écarter",
     "raison": "C'est un GLA 180 en finition Progressive, combinaison exclue d'office, avec seulement 4 critères sur 15. Les GLA 200 AMG Line suivis comme le #1 (11/15) ou le #29 (10/15) sont bien mieux équipés. Le prix bas ne compense pas le mauvais modèle et le kilométrage élevé.",
     "date": "2026-12-24",
-    "id": 43
+    "id": 43,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
