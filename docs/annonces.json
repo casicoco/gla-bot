@@ -3866,23 +3866,23 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Concessionnaire Süverkrüp, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "Garage à Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-7a1406d0-e128-4424-b761-cb277a5d2e19",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire"
+        "detail": "Blanc Polarweiß"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": "Absent de la liste, calandre chromée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "non",
-        "detail": "LED High Performance (phares de base)"
+        "statut": "doute",
+        "detail": "« LED High Performance » annoncés, mais allumage auto des pleins phares mentionné"
       },
       {
         "critere": "Pack Premium",
@@ -3902,12 +3902,12 @@
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "Chargeur sans fil avant"
+        "detail": "À l'avant"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non écrit, normalement de série"
+        "detail": "Non mentionné, normalement de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -3932,34 +3932,37 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+        "detail": "Hayon EASY-PACK avec ouverture au pied"
       },
       {
         "critere": "Sièges électriques (facultatif)",
-        "statut": "non",
-        "detail": "Réglages manuels"
+        "statut": "doute",
+        "detail": "Pack confort de siège, réglages probablement manuels"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line en blanc polaire",
-      "Très faible kilométrage (4 458 km)",
-      "Prix bas (34 820 €)",
-      "Toit panoramique, coffre électrique mains libres, volant chauffant"
+      "GLA 200 essence AMG Line blanc",
+      "Presque neuve : 4 458 km, 10/2025",
+      "Prix bas : 34 820 €",
+      "Toit panoramique, coffre électrique, induction, sièges et volant chauffants"
     ],
     "points_faibles": [
       "Pas de Pack Nuit",
-      "Pas de phares MULTIBEAM",
-      "Pas de Pack Premium",
+      "Pas de Pack Premium (Advanced Plus)",
       "Pas de caméra 360°",
-      "Véhicule déclaré réparé (Repariert)"
+      "Phares MULTIBEAM incertains",
+      "Véhicule déclaré « Réparé » malgré 4 458 km",
+      "Vendeur en Allemagne (import)"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle bien Apple CarPlay ?",
-      "L'annonce indique « Repariert » : quels dégâts et quelles réparations ? Pouvez-vous envoyer factures ou rapport ?"
+      "Quels dégâts la voiture a-t-elle eus et quelles réparations ont été faites ?",
+      "Les phares sont-ils des MULTIBEAM LED ou des LED High Performance ?",
+      "Apple CarPlay est-il présent et activé ?",
+      "Les sièges avant ont-ils un réglage électrique ?"
     ],
     "decision": "À écarter",
-    "raison": "Avec seulement 5 critères importants sur 10, il manque quatre options impossibles à ajouter après achat (Pack Nuit, MULTIBEAM, Premium, caméra 360°). Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont nettement mieux équipées. L'historique de réparation ajoute un doute supplémentaire ; c'est d'ailleurs la même voiture que la #36 déjà écartée.",
-    "date": "2026-12-24",
+    "raison": "Seulement 5 critères importants sur 10, sans Pack Nuit, Pack Premium ni caméra 360°, et un historique de réparation inquiétant. Elle semble identique à l'annonce #36 (même km et prix), déjà écartée. Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont nettement mieux équipées.",
+    "date": "2026-12-25",
     "id": 36,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
