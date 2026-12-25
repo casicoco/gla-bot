@@ -5450,6 +5450,8 @@
     "decision": "À écarter",
     "raison": "Il manque 4 options importantes impossibles à ajouter après l'achat (MULTIBEAM, Premium, caméra 360°, toit panoramique). Elle semble identique à l'annonce #42 (même km, même prix, 5/10), déjà écartée. Pour un prix proche ou inférieur, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont nettement mieux équipées.",
     "date": "2026-12-25",
-    "id": 50
+    "id": 50,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
