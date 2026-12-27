@@ -3866,23 +3866,23 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Professionnel, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "Garage, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-7a1406d0-e128-4424-b761-cb277a5d2e19",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc Polarweiß"
+        "detail": "Blanc polaire"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": "Finitions chromées"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "non",
-        "detail": "LED High Performance seulement"
+        "detail": "LED High Performance"
       },
       {
         "critere": "Pack Premium",
@@ -3897,22 +3897,22 @@
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": "Panorama-Schiebedach"
+        "detail": ""
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "Chargeur sans fil à l'avant"
+        "detail": ""
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non écrit, généralement de série"
+        "detail": "Probablement de série, non indiqué"
       },
       {
         "critere": "Volant chauffant (facultatif)",
         "statut": "oui",
-        "detail": "Lenkradheizung"
+        "detail": ""
       },
       {
         "critere": "Sièges chauffants",
@@ -3932,33 +3932,33 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK Heckklappe"
+        "detail": "EASY-PACK"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Réglage manuel (Sitzkomfort-Paket)"
+        "detail": "Non mentionnés"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line en blanc",
-      "Très faible kilométrage (4 458 km)",
-      "Prix attractif (34 820 €)",
-      "Toit panoramique, induction, coffre électrique, volant chauffant"
+      "GLA 200 essence AMG Line blanc",
+      "Quasi neuve : 4 458 km",
+      "Prix attractif : 34 820 €",
+      "Toit panoramique, coffre électrique, volant chauffant"
     ],
     "points_faibles": [
-      "Seulement 5/10 critères importants confirmés",
-      "Pas de Pack Nuit, MULTIBEAM, Pack Premium ni caméra 360°",
-      "Véhicule indiqué « Repariert » (réparé)",
-      "Pneus été"
+      "Pas de Pack Nuit, ni MULTIBEAM, ni Pack Premium, ni caméra 360°",
+      "Véhicule déclaré « Réparé »",
+      "Pneus été",
+      "Achat en Allemagne (démarches d'import)"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle Apple CarPlay ?",
-      "L'annonce indique « Repariert » : quels dégâts ont été réparés, s'agit-il d'un accident, et pouvez-vous envoyer les factures ?"
+      "La voiture a-t-elle bien Apple CarPlay ?",
+      "L'annonce indique « Réparé » : y a-t-il eu un accident ou des dégâts ? Qu'est-ce qui a été réparé ? Avez-vous les factures ?"
     ],
     "decision": "À écarter",
-    "raison": "Il manque 4 options importantes (Pack Nuit, MULTIBEAM, Premium, caméra 360°) et la voiture a été réparée. Elle semble identique à l'annonce #36 déjà écartée, et la #1 (9/10, 35 390 €) ou la #29 (8/10, 34 990 €) offrent bien plus pour un prix équivalent.",
-    "date": "2026-12-26",
+    "raison": "Seulement 5 critères importants sur 10, avec 4 options clés absentes, et la mention « Réparé » ajoute un doute. Elle semble identique à l'annonce #36 déjà écartée (même km et prix). Les #1 et #29, à prix proche, offrent 8 à 9 critères.",
+    "date": "2026-12-27",
     "id": 36,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
