@@ -4181,17 +4181,17 @@
     "id": 38
   },
   {
-    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus (ex-location)",
+    "titre": "Mercedes-Benz GLA 200 AMG Line Advanced Plus (ex-location / démonstration)",
     "annee": 2026,
     "kilometrage": 14500,
     "prix": 37490,
-    "vendeur": "Jürgens GmbH, Iserlohn, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-sport-mlb-pano-ahk-night-sound-cam-essence-blanc-cat_ma47mo20343-5745b8e0-ef4b-48e5-9635-98db97ce705b",
+    "vendeur": "Concessionnaire Jürgens, Iserlohn, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-sport-mlb-pano-ahk-night-sound-cam-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-5745b8e0-ef4b-48e5-9635-98db97ce705b",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire (Polarweiß)"
+        "detail": "Polarweiß"
       },
       {
         "critere": "Pack Nuit",
@@ -4201,7 +4201,7 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "oui",
-        "detail": "Avec aide automatique aux pleins phares"
+        "detail": "Avec pleins phares automatiques"
       },
       {
         "critere": "Pack Premium",
@@ -4216,22 +4216,22 @@
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": "Toit ouvrant panoramique"
+        "detail": "Panorama-Schiebedach"
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "À l'avant"
+        "detail": "Kabelloses Ladesystem"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, très probablement de série"
+        "detail": "Non mentionné, probablement de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
         "statut": "oui",
-        "detail": ""
+        "detail": "Lenkradheizung"
       },
       {
         "critere": "Sièges chauffants",
@@ -4241,7 +4241,7 @@
       {
         "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "oui",
-        "detail": "Attelage d'origine Mercedes"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons (facultatif)",
@@ -4251,37 +4251,36 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Hayon électrique EASY-PACK"
+        "detail": "EASY-PACK Heckklappe"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Réglage lombaire seulement"
+        "detail": "Pack confort sièges et soutien lombaire seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line, blanc polaire",
-      "Pack Nuit, MULTIBEAM LED, toit panoramique",
-      "Volant et sièges chauffants, hayon électrique, attelage",
-      "Très récent (04/2026)"
+      "GLA 200 essence AMG Line en blanc",
+      "Pack Nuit, MULTIBEAM, toit panoramique, coffre électrique",
+      "Attelage et volant chauffant en bonus",
+      "Prix bas par rapport au neuf (57 608 €)"
     ],
     "points_faibles": [
-      "Pas de Pack Premium (Advanced Plus)",
-      "Pas de caméra 360°, difficile à ajouter",
-      "Ancienne voiture de location",
-      "14 500 km, beaucoup pour une voiture aussi récente",
-      "Achat en Allemagne (démarches d'import)",
-      "Semble être la même annonce que la #39 déjà suivie"
+      "Pas de pack Premium",
+      "Pas de caméra 360°",
+      "Ex-location puis démonstration",
+      "14 500 km en très peu de temps",
+      "Apple CarPlay non confirmé"
     ],
     "questions_vendeur": [
-      "Apple CarPlay et Android Auto fonctionnent-ils bien sur cette voiture ?",
-      "Pouvez-vous confirmer qu'il n'y a pas de caméra 360°, seulement une caméra de recul ?",
-      "Pouvez-vous confirmer que la voiture a le pack Advanced Plus et pas le pack Premium ?",
-      "C'est une ancienne voiture de location : avez-vous l'historique d'entretien complet ?",
-      "La date de 1re immatriculation (04/2026) est-elle juste vu le kilométrage ?"
+      "Apple CarPlay (sans fil) est-il bien inclus ?",
+      "Confirmez-vous l'absence de caméra 360° (seulement caméra de recul) ?",
+      "Confirmez-vous le pack Advanced Plus et non Premium ?",
+      "Durée et loueur de la location ? Carnet d'entretien et absence d'accident ?",
+      "La mise en circulation est-elle bien avril 2026 ?"
     ],
     "decision": "À étudier",
-    "raison": "Cette annonce correspond exactement à la #39 (même prix, kilométrage, finition), déjà classée À étudier : c'est sans doute un doublon. Avec 7/10 critères (sans Pack Premium ni caméra 360°), elle reste derrière la #1 (9/10 à 35 390 €) et la #29 (8/10 à 34 990 €), moins chères et mieux équipées.",
+    "raison": "Elle semble identique à l'annonce #39 (même prix, même kilométrage, ex-location, 7/10), classée À étudier. Elle reste moins complète que la #1 (9/10 à 35 390 €) ou la #29 (8/10 à 34 990 €), moins chères, donc à garder en réserve et à négocier.",
     "date": "2026-12-28",
     "id": 39
   },
