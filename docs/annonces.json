@@ -3866,28 +3866,28 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Garage, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-spur-essence-blanc-cat_ma47mo20343-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire"
+        "detail": "Polarweiß"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Finitions chromées"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "non",
-        "detail": "LED High Performance"
+        "detail": "LED High Performance seulement"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus seulement"
+        "detail": "Pack Advanced Plus, niveau inférieur"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3897,22 +3897,22 @@
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": ""
+        "detail": "Panorama-Schiebedach"
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": ""
+        "detail": "Chargeur sans fil avant"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Probablement de série, non indiqué"
+        "detail": "Non mentionné, probablement de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
         "statut": "oui",
-        "detail": ""
+        "detail": "Lenkradheizung"
       },
       {
         "critere": "Sièges chauffants",
@@ -3922,7 +3922,7 @@
       {
         "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Non mentionné"
+        "detail": "Non mentionnée"
       },
       {
         "critere": "Pneus 4 saisons (facultatif)",
@@ -3932,7 +3932,7 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK"
+        "detail": "EASY-PACK Heckklappe"
       },
       {
         "critere": "Sièges électriques (facultatif)",
@@ -3942,23 +3942,26 @@
     ],
     "points_forts": [
       "GLA 200 essence AMG Line blanc",
-      "Quasi neuve : 4 458 km",
-      "Prix attractif : 34 820 €",
-      "Toit panoramique, coffre électrique, volant chauffant"
+      "Très faible kilométrage (4 458 km)",
+      "Prix bas (34 820 €)",
+      "Toit panoramique et coffre électrique",
+      "Volant chauffant"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit, ni MULTIBEAM, ni Pack Premium, ni caméra 360°",
-      "Véhicule déclaré « Réparé »",
-      "Pneus été",
-      "Achat en Allemagne (démarches d'import)"
+      "Pas de Pack Nuit",
+      "Pas de phares MULTIBEAM",
+      "Pas de Pack Premium (Advanced Plus)",
+      "Pas de caméra 360°",
+      "Véhicule déclaré réparé (« Repariert »)",
+      "Apple CarPlay non confirmé"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle bien Apple CarPlay ?",
-      "L'annonce indique « Réparé » : y a-t-il eu un accident ou des dégâts ? Qu'est-ce qui a été réparé ? Avez-vous les factures ?"
+      "La voiture a-t-elle Apple CarPlay ?",
+      "Quels dégâts ont été réparés et pouvez-vous fournir les factures ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 5 critères importants sur 10, avec 4 options clés absentes, et la mention « Réparé » ajoute un doute. Elle semble identique à l'annonce #36 déjà écartée (même km et prix). Les #1 et #29, à prix proche, offrent 8 à 9 critères.",
-    "date": "2026-12-27",
+    "raison": "Seulement 5 critères importants sur 10, avec quatre options clés manquantes, et un historique de réparation à éclaircir. Elle semble identique à l'annonce #36 (même km, même prix), déjà écartée. Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont bien mieux équipées.",
+    "date": "2026-12-28",
     "id": 36,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
