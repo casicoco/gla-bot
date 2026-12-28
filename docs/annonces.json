@@ -4185,18 +4185,13 @@
     "annee": 2026,
     "kilometrage": 14500,
     "prix": 37490,
-    "vendeur": "",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-sport-mlb-pano-ahk-night-sound-cam-essence-blanc-cat_ma47mo20343-cf9a9f24-bb72-4c2b-98db-b7e173f01008",
+    "vendeur": "Jürgens GmbH, Iserlohn, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-sport-mlb-pano-ahk-night-sound-cam-essence-blanc-cat_ma47mo20343-5745b8e0-ef4b-48e5-9635-98db97ce705b",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc Polarweiß"
-      },
-      {
-        "critere": "Label Junge Sterne",
-        "statut": "doute",
-        "detail": "Garantie 24 mois sans précision"
+        "detail": "Blanc polaire (Polarweiß)"
       },
       {
         "critere": "Pack Nuit",
@@ -4206,7 +4201,7 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "oui",
-        "detail": "Avec feux de route adaptatifs"
+        "detail": "Avec aide automatique aux pleins phares"
       },
       {
         "critere": "Pack Premium",
@@ -4216,12 +4211,12 @@
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "non",
-        "detail": "Caméra de recul uniquement"
+        "detail": "Caméra de recul seulement"
       },
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": ""
+        "detail": "Toit ouvrant panoramique"
       },
       {
         "critere": "Recharge téléphone par induction",
@@ -4231,10 +4226,10 @@
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, normalement de série"
+        "detail": "Non mentionné, très probablement de série"
       },
       {
-        "critere": "Volant chauffant",
+        "critere": "Volant chauffant (facultatif)",
         "statut": "oui",
         "detail": ""
       },
@@ -4244,49 +4239,50 @@
         "detail": "Conducteur et passager"
       },
       {
-        "critere": "Boule de remorquage (attelage)",
+        "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "oui",
-        "detail": "Avec aide à la stabilité de la remorque"
+        "detail": "Attelage d'origine Mercedes"
       },
       {
-        "critere": "Pneus 4 saisons",
+        "critere": "Pneus 4 saisons (facultatif)",
         "statut": "non",
         "detail": "Pneus été"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK, ouverture au pied"
+        "detail": "Hayon électrique EASY-PACK"
       },
       {
-        "critere": "Sièges électriques",
+        "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Seul le soutien lombaire est électrique"
+        "detail": "Réglage lombaire seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line en blanc",
+      "GLA 200 essence AMG Line, blanc polaire",
       "Pack Nuit, MULTIBEAM LED, toit panoramique",
-      "Attelage, volant et sièges chauffants",
-      "Système audio Advanced Soundsystem",
-      "Garantie 24 mois"
+      "Volant et sièges chauffants, hayon électrique, attelage",
+      "Très récent (04/2026)"
     ],
     "points_faibles": [
-      "Pas de Pack Premium ni caméra 360°",
-      "Pas de sièges électriques",
-      "Pneus été",
+      "Pas de Pack Premium (Advanced Plus)",
+      "Pas de caméra 360°, difficile à ajouter",
       "Ancienne voiture de location",
-      "Label Junge Sterne non confirmé"
+      "14 500 km, beaucoup pour une voiture aussi récente",
+      "Achat en Allemagne (démarches d'import)",
+      "Semble être la même annonce que la #39 déjà suivie"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle le label Junge Sterne, ou est-ce une autre garantie de 24 mois ?",
-      "Apple CarPlay est-il bien présent et activé ?",
-      "Pouvez-vous fournir le carnet d'entretien complet et confirmer qu'elle n'a jamais été accidentée ?",
-      "Est-il possible de remplacer les pneus été par des pneus 4 saisons ?"
+      "Apple CarPlay et Android Auto fonctionnent-ils bien sur cette voiture ?",
+      "Pouvez-vous confirmer qu'il n'y a pas de caméra 360°, seulement une caméra de recul ?",
+      "Pouvez-vous confirmer que la voiture a le pack Advanced Plus et pas le pack Premium ?",
+      "C'est une ancienne voiture de location : avez-vous l'historique d'entretien complet ?",
+      "La date de 1re immatriculation (04/2026) est-elle juste vu le kilométrage ?"
     ],
     "decision": "À étudier",
-    "raison": "Cette annonce semble identique à la #39 (même modèle ex-location, 2026, 14 500 km, 37 490 €, 9/15), déjà classée À étudier : il faut vérifier s'il s'agit d'un doublon. Elle reste moins complète et plus chère que la #1 (35 390 €, 11/15) ou la #29 (34 990 €, 10/15), donc le prix est à discuter.",
-    "date": "2026-12-23",
+    "raison": "Cette annonce correspond exactement à la #39 (même prix, kilométrage, finition), déjà classée À étudier : c'est sans doute un doublon. Avec 7/10 critères (sans Pack Premium ni caméra 360°), elle reste derrière la #1 (9/10 à 35 390 €) et la #29 (8/10 à 34 990 €), moins chères et mieux équipées.",
+    "date": "2026-12-28",
     "id": 39
   },
   {
