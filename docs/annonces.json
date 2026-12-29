@@ -5860,6 +5860,8 @@
     "decision": "À écarter",
     "raison": "C'est un GLA 180, qui n'est acceptable qu'avec au moins 9 critères importants sur 10, or il n'en a que 6. Pour un prix comparable, la #1 (GLA 200, 9/10, 35 390 €) et la #29 (GLA 200, 8/10, 34 990 €) sont bien meilleures, avec beaucoup moins de kilomètres.",
     "date": "2026-12-29",
-    "id": 54
+    "id": 54,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
