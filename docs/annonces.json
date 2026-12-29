@@ -5654,6 +5654,8 @@
     "decision": "À écarter",
     "raison": "La couleur n'est pas blanche et seuls 2 critères importants sur 10 sont confirmés. À 41 500 € comptant, plus les frais d'import depuis l'Espagne, elle est nettement moins intéressante que la #1 (35 390 €, 9/10) ou la #29 (34 990 €, 8/10), toutes deux blanches et moins chères.",
     "date": "2026-12-29",
-    "id": 52
+    "id": 52,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
