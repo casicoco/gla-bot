@@ -5760,5 +5760,106 @@
     "id": 53,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 180 AMG Line Advanced Plus",
+    "annee": 2025,
+    "kilometrage": 29211,
+    "prix": 36990,
+    "vendeur": "Garage, Cochem (Allemagne)",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-adv+-pano-burmester-distr-ahk-mbux-benzin-weiss-cat_ma47gr100102ge572mt979tr1172-33436e6b-05a5-40ad-b7fd-41291df6ccbd",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire (Polarweiß)"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "non",
+        "detail": "Absent de la liste d'options détaillée"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "non",
+        "detail": "Phares LED High Performance avec aide aux pleins phares"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Panorama-Schiebedach"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Et Android Auto"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "non",
+        "detail": "Pneus été"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec ouverture au pied"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Non mentionnés"
+      }
+    ],
+    "points_forts": [
+      "Blanc polaire",
+      "Toit panoramique",
+      "Coffre électrique avec ouverture au pied",
+      "Attelage et volant chauffant"
+    ],
+    "points_faibles": [
+      "GLA 180 (136 ch) et non GLA 200",
+      "Seulement 6/10 critères importants",
+      "Pas de Pack Nuit, MULTIBEAM, Pack Premium ni caméra 360°",
+      "29 211 km pour une mise en circulation 12/2025",
+      "Annonce indique taxi ou location : Oui"
+    ],
+    "questions_vendeur": [
+      "L'annonce indique « Taxi ou voiture de location : Oui » : est-ce exact ?",
+      "Comment la voiture a-t-elle pu faire 29 211 km depuis 12/2025 ?"
+    ],
+    "decision": "À écarter",
+    "raison": "C'est un GLA 180, qui n'est acceptable qu'avec au moins 9 critères importants sur 10, or il n'en a que 6. Pour un prix comparable, la #1 (GLA 200, 9/10, 35 390 €) et la #29 (GLA 200, 8/10, 34 990 €) sont bien meilleures, avec beaucoup moins de kilomètres.",
+    "date": "2026-12-29",
+    "id": 54
   }
 ]
