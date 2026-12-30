@@ -6072,5 +6072,106 @@
     "id": 56,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2025,
+    "kilometrage": 3126,
+    "prix": 36990,
+    "vendeur": "Concession, Ahlen, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-line-night-totwinkel-ambiente-360-k-essence-blanc-cat_ma47mo20343-274145fb-ae57-4430-8c97-17c261fbcc2e",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Polarweiß"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "doute",
+        "detail": "Annonce indique « LED High Performance », probablement pas MULTIBEAM"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket mit 360°-Kamera"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Absent de la liste détaillée"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Android Auto aussi"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "oui",
+        "detail": "Dans la liste du site, absent du descriptif vendeur"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "non",
+        "detail": "Peut être posée après achat"
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "doute",
+        "detail": "Type de pneus non indiqué"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Pack confort sièges et lombaire seulement"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line, blanc avec Pack Nuit",
+      "Presque neuve : 3 126 km, 08/2025",
+      "Caméra 360°, coffre électrique mains libres, induction, CarPlay",
+      "Prix correct (36 990 €)"
+    ],
+    "points_faibles": [
+      "Pas de Pack Premium (Advanced Plus)",
+      "Pas de toit panoramique",
+      "Phares MULTIBEAM probablement absents",
+      "Achat en Allemagne (démarches d'import)"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle vraiment des phares MULTIBEAM LED, ou seulement des « LED High Performance » ?",
+      "Le volant chauffant est-il bien présent ? Il n'apparaît pas dans le descriptif détaillé.",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?"
+    ],
+    "decision": "À étudier",
+    "raison": "Bon modèle, très faible kilométrage et prix correct, mais seulement 7/10 critères avec Pack Premium et toit panoramique absents. Elle reste moins complète que #1 (9/10 à 35 390 €) ou #29 (8/10 à 34 990 €), mais vaut mieux que #9 (7/10 à 39 880 €) pour un prix inférieur.",
+    "date": "2026-12-30",
+    "id": 57
   }
 ]
