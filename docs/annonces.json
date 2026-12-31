@@ -6172,5 +6172,109 @@
     "raison": "Bon modèle, très faible kilométrage et prix correct, mais seulement 7/10 critères avec Pack Premium et toit panoramique absents. Elle reste moins complète que #1 (9/10 à 35 390 €) ou #29 (8/10 à 34 990 €), mais vaut mieux que #9 (7/10 à 39 880 €) pour un prix inférieur.",
     "date": "2026-12-30",
     "id": 57
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 Edition AMG Line",
+    "annee": 2024,
+    "kilometrage": 8828,
+    "prix": 34666,
+    "vendeur": "Autohaus Maushardt (concession Mercedes), Bruchsal, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-edition-amg-night-lm19z-beam-dis-360-key-essence-blanc-cat_ma47mo20343-349d18bf-3e58-4a2d-9ea5-6808342e8d39",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "oui",
+        "detail": "Blanc polaire (Polarweiß)"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "Night-Paket"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Avec assistant de feux de route adaptatif"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "doute",
+        "detail": "Pack Advanced Plus indiqué, le mot Premium n'apparaît pas"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "oui",
+        "detail": "Park-Paket avec caméra 360°"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "non",
+        "detail": "Absent d'une liste très détaillée"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Android Auto aussi"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Conducteur et passager"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "non",
+        "detail": "Pas mentionnée"
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "doute",
+        "detail": "Non mentionnés ; le Winter-Paket est un pack chauffage"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec ouverture au pied"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Réglages manuels (Sitzkomfort-Paket)"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence AMG Line blanc avec Pack Nuit",
+      "8 critères importants sur 10 confirmés",
+      "Prix bas : 34 666 € pour 8 828 km",
+      "Vendue par Mercedes, garantie Junge Sterne",
+      "Un seul propriétaire, carnet complet, sans accident",
+      "Coffre électrique avec ouverture au pied, caméra 360°"
+    ],
+    "points_faibles": [
+      "Pas de toit panoramique a priori",
+      "Pack Premium non confirmé (Advanced Plus)",
+      "Aucune photo réelle de la voiture",
+      "Achat en Allemagne (déplacement, immatriculation)"
+    ],
+    "questions_vendeur": [
+      "La voiture a-t-elle un toit panoramique ?",
+      "A-t-elle le pack Premium ou seulement le pack Advanced Plus ?",
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Pouvez-vous envoyer des photos de la voiture, intérieur et toit compris ?"
+    ],
+    "decision": "À contacter",
+    "raison": "C'est un GLA 200 AMG Line blanc avec 8/10 critères importants, au prix parmi les plus bas des annonces suivies, comparable à la #29 (8/10, 34 990 €) et moins chère que la #1 (9/10, 35 390 €). Le toit panoramique manque probablement, mais la garantie Mercedes, le faible kilométrage et le prix justifient un appel pour confirmer le pack Premium et obtenir des photos.",
+    "date": "2026-12-31",
+    "id": 58
   }
 ]
