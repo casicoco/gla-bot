@@ -6178,13 +6178,13 @@
     "annee": 2024,
     "kilometrage": 8828,
     "prix": 34666,
-    "vendeur": "Concessionnaire à Bruchsal, Allemagne (garantie Mercedes Junge Sterne)",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-edition-amg-night-lm19z-beam-dis-360-key-benzin-weiss-cat_ma47gr100102ge572mt980tr659-349d18bf-3e58-4a2d-9ea5-6808342e8d39",
+    "vendeur": "Garage à Bruchsal, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-edition-amg-night-lm19z-beam-dis-360-key-essence-blanc-cat_ma47mo20343-349d18bf-3e58-4a2d-9ea5-6808342e8d39",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire (Polarweiß)"
+        "detail": "Polarweiß"
       },
       {
         "critere": "Pack Nuit",
@@ -6194,22 +6194,22 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "oui",
-        "detail": "Avec assistant de feux de route adaptatif Plus"
+        "detail": "Avec assistant de feux de route adaptatif"
       },
       {
         "critere": "Pack Premium",
-        "statut": "doute",
-        "detail": "Pack Advanced Plus indiqué, Premium non nommé"
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement ; « Navigation Premium » = GPS"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
         "statut": "oui",
-        "detail": "Park-Paket avec caméra 360°"
+        "detail": "Park-Paket mit 360°-Kamera"
       },
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": "Absent de la liste d'équipements détaillée"
       },
       {
         "critere": "Recharge téléphone par induction",
@@ -6219,7 +6219,7 @@
       {
         "critere": "Apple CarPlay",
         "statut": "oui",
-        "detail": "Avec Android Auto"
+        "detail": "Android Auto aussi"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -6239,39 +6239,41 @@
       {
         "critere": "Pneus 4 saisons (facultatif)",
         "statut": "doute",
-        "detail": "Type de pneus non indiqué"
+        "detail": "Type de pneus non précisé"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec ouverture au pied"
+        "detail": "EASY-PACK, ouverture mains libres"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Probablement réglage manuel"
+        "detail": "Sièges sport, réglage lombaire seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence Edition AMG Line restylé, blanc polaire",
-      "Prix bas : 34 666 € pour 8 828 km",
-      "Garantie Mercedes Junge Sterne",
-      "Pack Nuit, MULTIBEAM, caméra 360° et coffre électrique confirmés"
+      "GLA 200 essence AMG Line blanc, pack Nuit",
+      "Prix bas : 34 666 €",
+      "Faible kilométrage : 8 828 km",
+      "Caméra 360°, MULTIBEAM, coffre électrique mains libres",
+      "Volant chauffant en bonus"
     ],
     "points_faibles": [
+      "Pas de pack Premium (Advanced Plus)",
       "Pas de toit panoramique",
-      "Pack Premium non confirmé (Advanced Plus)",
-      "Pas d'attelage ni de sièges électriques",
-      "Achat en Allemagne (démarches d'import)"
+      "Pas encore de photos",
+      "Vendeur en Allemagne (import à prévoir)",
+      "Modèle 2024"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle le pack Premium ou seulement le pack Advanced Plus ?",
-      "Pouvez-vous confirmer l'absence de toit panoramique ?",
-      "Quels pneus sont montés (été, hiver ou 4 saisons) ? Un deuxième jeu est-il fourni ?"
+      "Quels pneus sont montés : été, hiver ou 4 saisons ?",
+      "Pouvez-vous confirmer l'absence de toit panoramique et de pack Premium ?",
+      "Pouvez-vous envoyer des photos dès qu'elles sont prêtes ?"
     ],
     "decision": "À contacter",
-    "raison": "Avec 8/10 critères importants pour 34 666 € et moins de 9 000 km, c'est l'une des offres les moins chères parmi les GLA 200 AMG Line bien équipés, au niveau de la #29 (8/10, 34 990 €) et sous la #1 (9/10, 35 390 €). Elle semble correspondre à l'annonce #58 déjà suivie (mêmes caractéristiques), qui était aussi à contacter. Un appel permettra de confirmer le pack Premium.",
-    "date": "2026-12-31",
+    "raison": "Cette annonce semble identique à la #58 (même kilométrage, même prix), déjà classée À contacter : 8/10 critères pour 34 666 €, l'un des prix les plus bas parmi les GLA 200 AMG Line. Elle rivalise avec la #29 (8/10, 34 990 €), un peu moins chère que la #1 (9/10, 35 390 €). Vérifier qu'il ne s'agit pas d'un doublon de la #58 avant d'appeler.",
+    "date": "2027-01-01",
     "id": 58
   }
 ]
