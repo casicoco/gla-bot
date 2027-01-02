@@ -6371,6 +6371,8 @@
     "decision": "À écarter",
     "raison": "La voiture est noire alors que le blanc est demandé, et il manque le Pack Premium et la caméra 360°. À 39 480 € avec 23 575 km, elle est nettement moins intéressante que la #1 (9/10, 35 390 €, 9 987 km) ou la #29 (8/10, 34 990 €).",
     "date": "2027-01-02",
-    "id": 59
+    "id": 59,
+    "archivee": true,
+    "note": "Écartée automatiquement par la recherche du jour."
   }
 ]
