@@ -6177,12 +6177,12 @@
     "kilometrage": 8828,
     "prix": 34666,
     "vendeur": "Garage à Bruchsal, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-edition-amg-night-lm19z-beam-dis-360-key-essence-blanc-cat_ma47mo20343-349d18bf-3e58-4a2d-9ea5-6808342e8d39",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-edition-amg-night-lm19z-beam-dis-360-key-benzin-weiss-cat_ma47gr100102ge572mt980tr659-349d18bf-3e58-4a2d-9ea5-6808342e8d39",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Polarweiß"
+        "detail": "Blanc polaire (Polarweiß)"
       },
       {
         "critere": "Pack Nuit",
@@ -6197,7 +6197,7 @@
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus seulement ; « Navigation Premium » = GPS"
+        "detail": "Pack Advanced Plus seulement ; « Premium » désigne le GPS"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -6207,7 +6207,7 @@
       {
         "critere": "Toit panoramique",
         "statut": "non",
-        "detail": "Absent de la liste d'équipements détaillée"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Recharge téléphone par induction",
@@ -6232,46 +6232,44 @@
       {
         "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Non mentionnée"
+        "detail": ""
       },
       {
         "critere": "Pneus 4 saisons (facultatif)",
         "statut": "doute",
-        "detail": "Type de pneus non précisé"
+        "detail": "Non mentionné"
       },
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK, ouverture mains libres"
+        "detail": "EASY-PACK avec Hands-Free Access"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Sièges sport, réglage lombaire seulement"
+        "detail": "Pack confort de siège et soutien lombaire seulement"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line blanc, pack Nuit",
-      "Prix bas : 34 666 €",
-      "Faible kilométrage : 8 828 km",
-      "Caméra 360°, MULTIBEAM, coffre électrique mains libres",
+      "GLA 200 essence Edition AMG Line restylé",
+      "Presque neuve : 8 828 km",
+      "Prix attractif (34 666 €), jugé « très bon prix »",
+      "8 critères importants sur 10, dont Pack Nuit, MULTIBEAM et caméra 360°",
       "Volant chauffant en bonus"
     ],
     "points_faibles": [
-      "Pas de pack Premium (Advanced Plus)",
+      "Pas de Pack Premium (Advanced Plus seulement)",
       "Pas de toit panoramique",
-      "Pas encore de photos",
-      "Vendeur en Allemagne (import à prévoir)",
-      "Modèle 2024"
+      "Aucune photo dans l'annonce pour l'instant",
+      "Vente en Allemagne (démarches d'import)"
     ],
     "questions_vendeur": [
       "Quels pneus sont montés : été, hiver ou 4 saisons ?",
-      "Pouvez-vous confirmer l'absence de toit panoramique et de pack Premium ?",
-      "Pouvez-vous envoyer des photos dès qu'elles sont prêtes ?"
+      "Pouvez-vous envoyer des photos du véhicule ?"
     ],
     "decision": "À contacter",
-    "raison": "Cette annonce semble identique à la #58 (même kilométrage, même prix), déjà classée À contacter : 8/10 critères pour 34 666 €, l'un des prix les plus bas parmi les GLA 200 AMG Line. Elle rivalise avec la #29 (8/10, 34 990 €), un peu moins chère que la #1 (9/10, 35 390 €). Vérifier qu'il ne s'agit pas d'un doublon de la #58 avant d'appeler.",
-    "date": "2027-01-01",
+    "raison": "Il s'agit de la même voiture que l'annonce #58 (même version, kilométrage et prix), déjà classée « À contacter ». Avec 8/10 critères à 34 666 €, elle fait partie des moins chères parmi les bonnes candidates, comme #29 et #1. Il faut surtout obtenir des photos avant d'aller plus loin.",
+    "date": "2027-01-02",
     "id": 58
   }
 ]
