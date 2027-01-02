@@ -6271,5 +6271,106 @@
     "raison": "Il s'agit de la même voiture que l'annonce #58 (même version, kilométrage et prix), déjà classée « À contacter ». Avec 8/10 critères à 34 666 €, elle fait partie des moins chères parmi les bonnes candidates, comme #29 et #1. Il faut surtout obtenir des photos avant d'aller plus loin.",
     "date": "2027-01-02",
     "id": 58
+  },
+  {
+    "titre": "Mercedes-Benz GLA 200 AMG Line",
+    "annee": 2024,
+    "kilometrage": 23575,
+    "prix": 39480,
+    "vendeur": "Como Porte d'Orléans, Montrouge (92), France",
+    "url": "https://occasion.mercedes-benz.fr/vehicle?vehicle=19268991",
+    "criteres": [
+      {
+        "critere": "Couleur blanche",
+        "statut": "non",
+        "detail": "Noir cosmos métallisé"
+      },
+      {
+        "critere": "Pack Nuit",
+        "statut": "oui",
+        "detail": "« Forfait nuit (P55) », plus Pack Sport Black"
+      },
+      {
+        "critere": "Phares MULTIBEAM LED (phares intelligents)",
+        "statut": "oui",
+        "detail": "Avec assistant de feux de route Plus"
+      },
+      {
+        "critere": "Pack Premium",
+        "statut": "non",
+        "detail": "Pack Advanced Plus seulement"
+      },
+      {
+        "critere": "Pack stationnement avec caméra 360°",
+        "statut": "non",
+        "detail": "Caméra de recul seulement"
+      },
+      {
+        "critere": "Toit panoramique",
+        "statut": "oui",
+        "detail": "Toit ouvrant panoramique"
+      },
+      {
+        "critere": "Recharge téléphone par induction",
+        "statut": "oui",
+        "detail": ""
+      },
+      {
+        "critere": "Apple CarPlay",
+        "statut": "oui",
+        "detail": "Et Android Auto"
+      },
+      {
+        "critere": "Volant chauffant (facultatif)",
+        "statut": "non",
+        "detail": "Absent de la liste"
+      },
+      {
+        "critere": "Sièges chauffants",
+        "statut": "oui",
+        "detail": "Sièges avant chauffants"
+      },
+      {
+        "critere": "Boule de remorquage (attelage) (facultatif)",
+        "statut": "non",
+        "detail": "Absente de la liste"
+      },
+      {
+        "critere": "Pneus 4 saisons (facultatif)",
+        "statut": "doute",
+        "detail": "Pneus non précisés (jantes AMG 19 pouces)"
+      },
+      {
+        "critere": "Coffre électrique",
+        "statut": "oui",
+        "detail": "EASY-PACK avec HANDS-FREE ACCESS"
+      },
+      {
+        "critere": "Sièges électriques (facultatif)",
+        "statut": "non",
+        "detail": "Sièges sport à réglage manuel"
+      }
+    ],
+    "points_forts": [
+      "GLA 200 essence 163 ch AMG Line, le bon modèle",
+      "Pack Nuit et Pack Sport Black",
+      "Phares MULTIBEAM LED et toit panoramique",
+      "Garantie Mercedes Certified 2 ans",
+      "Liste d'équipements complète, absences fiables"
+    ],
+    "points_faibles": [
+      "Couleur noire, pas blanche",
+      "Pas de Pack Premium (Advanced Plus seulement)",
+      "Pas de caméra 360°",
+      "Kilométrage élevé (23 575 km) pour une 2024",
+      "Prix élevé (39 480 €)"
+    ],
+    "questions_vendeur": [
+      "Quels pneus sont montés : 4 saisons, été ou hiver ?"
+    ],
+    "decision": "À écarter",
+    "raison": "La voiture est noire alors que le blanc est demandé, et il manque le Pack Premium et la caméra 360°. À 39 480 € avec 23 575 km, elle est nettement moins intéressante que la #1 (9/10, 35 390 €, 9 987 km) ou la #29 (8/10, 34 990 €).",
+    "date": "2027-01-02",
+    "id": 59
   }
 ]
