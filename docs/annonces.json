@@ -3866,28 +3866,28 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-spur-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-7a1406d0-e128-4424-b761-cb277a5d2e19",
+    "vendeur": "Concession, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-kamera-pano-spur-pdc-shd-shz-essence-blanc-cat_ma47mo20343-444d0af0-5cc5-4b2f-a376-50a156f4d81d",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Polarweiß"
+        "detail": "Blanc polaire (polarweiß uni)"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Absent de la liste détaillée"
+        "detail": "Barres de toit en aluminium poli"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "non",
-        "detail": "LED High Performance seulement"
+        "statut": "doute",
+        "detail": "LED High Performance indiquées, probablement pas MULTIBEAM"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus, niveau inférieur"
+        "detail": "Pack Advanced Plus seulement"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3902,12 +3902,12 @@
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "Chargeur sans fil avant"
+        "detail": "Kabelloses Ladesystem"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, probablement de série"
+        "detail": "Non cité, souvent de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -3932,36 +3932,36 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK Heckklappe"
+        "detail": "EASY-PACK + ouverture mains libres"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Non mentionnés"
+        "detail": "Réglage manuel (Sitzkomfort-Paket)"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line blanc",
-      "Très faible kilométrage (4 458 km)",
-      "Prix bas (34 820 €)",
-      "Toit panoramique et coffre électrique",
-      "Volant chauffant"
+      "Quasi neuve : 4 458 km, 10/2025",
+      "Prix attractif : 34 820 €",
+      "Blanc polaire, toit panoramique, coffre électrique",
+      "Volant chauffant en bonus"
     ],
     "points_faibles": [
       "Pas de Pack Nuit",
-      "Pas de phares MULTIBEAM",
       "Pas de Pack Premium (Advanced Plus)",
       "Pas de caméra 360°",
-      "Véhicule déclaré réparé (« Repariert »)",
-      "Apple CarPlay non confirmé"
+      "Phares probablement pas MULTIBEAM",
+      "Véhicule déclaré « Réparé »",
+      "Achat en Allemagne (import)"
     ],
     "questions_vendeur": [
-      "La voiture a-t-elle Apple CarPlay ?",
-      "Quels dégâts ont été réparés et pouvez-vous fournir les factures ?"
+      "Les phares sont-ils des MULTIBEAM LED ou des LED High Performance ?",
+      "Apple CarPlay est-il bien présent ?",
+      "L'annonce indique « Réparé » : quels dégâts et quelles réparations ont été faites ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 5 critères importants sur 10, avec quatre options clés manquantes, et un historique de réparation à éclaircir. Elle semble identique à l'annonce #36 (même km, même prix), déjà écartée. Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont bien mieux équipées.",
-    "date": "2026-12-28",
+    "raison": "Seulement 5 critères importants sur 10, avec Pack Nuit, Pack Premium et caméra 360° absents, et un état « Réparé » à clarifier. Il s'agit visiblement de la même voiture que la #36 (même prix, même kilométrage), déjà écartée. Les #1 (35 390 €, 9/10) et #29 (34 990 €, 8/10) offrent bien plus pour un prix quasi identique.",
+    "date": "2027-01-02",
     "id": 36,
     "archivee": true,
     "note": "Écartée automatiquement par la recherche du jour."
