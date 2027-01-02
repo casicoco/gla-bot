@@ -3866,28 +3866,28 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Concession Mercedes, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.fr/offres/mercedes-benz-gla-200-amg-kamera-pano-spur-pdc-shd-shz-essence-blanc-cat_ma47mo20343-ca06d9f0-4ae0-4470-9523-aa0c26c77265",
+    "vendeur": "Concessionnaire, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-kamera-pano-spur-pdc-shd-shz-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-444d0af0-5cc5-4b2f-a376-50a156f4d81d",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc polaire"
+        "detail": "Blanc Polarweiß"
       },
       {
         "critere": "Pack Nuit",
         "statut": "non",
-        "detail": "Barres de toit alu poli, protection coffre chromée"
+        "detail": "Absent de la liste détaillée"
       },
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
-        "statut": "doute",
-        "detail": "LED High Performance, très probablement pas MULTIBEAM"
+        "statut": "non",
+        "detail": "Phares LED High Performance"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus, pas de Burmester"
+        "detail": "Pack Advanced Plus seulement"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3902,12 +3902,12 @@
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": "À l'avant"
+        "detail": ""
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, normalement de série"
+        "detail": "Non mentionné, probablement de série"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -3922,7 +3922,7 @@
       {
         "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Non mentionné"
+        "detail": "Non mentionnée"
       },
       {
         "critere": "Pneus 4 saisons (facultatif)",
@@ -3932,36 +3932,34 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "Avec HANDS-FREE ACCESS"
+        "detail": "EASY-PACK avec ouverture mains libres"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Pack confort de siège et lombaire seulement"
+        "detail": "Réglages manuels"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line blanc",
-      "Presque neuve : 4 458 km, 10/2025",
-      "Prix attractif (34 820 €)",
-      "Garantie 24 mois en concession Mercedes",
-      "Toit panoramique, coffre électrique, induction"
+      "GLA 200 essence AMG Line en blanc",
+      "Très faible kilométrage (4 458 km)",
+      "Prix bas (34 820 €)",
+      "Toit panoramique, induction, coffre électrique mains libres",
+      "Volant chauffant"
     ],
     "points_faibles": [
       "Pas de Pack Nuit",
+      "Pas de phares MULTIBEAM",
       "Pas de Pack Premium",
       "Pas de caméra 360°",
-      "Phares probablement pas MULTIBEAM",
-      "Véhicule indiqué « Réparé »",
-      "Achat en Allemagne (import)"
+      "Véhicule déclaré « réparé »"
     ],
     "questions_vendeur": [
-      "La fiche indique « État du véhicule : Réparé » : quels dégâts ont été réparés, et avez-vous les factures ?",
-      "Les phares sont-ils des LED High Performance ou des MULTIBEAM ?",
-      "Apple CarPlay est-il présent et activé ?"
+      "Apple CarPlay est-il bien présent et activé ?",
+      "Quels dégâts la voiture a-t-elle subis et quelles réparations ont été faites (« Repariert ») ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 5 critères importants sur 10, avec Pack Nuit, Pack Premium et caméra 360° absents, et un historique « Réparé » à éclaircir. Elle correspond d'ailleurs à l'annonce #36 (même kilométrage, même prix, 5/10), déjà écartée. Pour un prix comparable, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont bien mieux équipées.",
+    "raison": "Seulement 5 critères importants sur 10, il manque le Pack Nuit, les phares MULTIBEAM, le Pack Premium et la caméra 360°. Cette annonce semble identique à la #36 déjà écartée (mêmes km et prix). Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont bien mieux équipées, et la mention « réparé » ajoute un doute.",
     "date": "2027-01-02",
     "id": 36,
     "archivee": true,
