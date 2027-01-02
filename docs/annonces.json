@@ -3866,13 +3866,13 @@
     "annee": 2025,
     "kilometrage": 4458,
     "prix": 34820,
-    "vendeur": "Concessionnaire, Bad Oldesloe, Allemagne",
-    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-kamera-pano-spur-pdc-shd-shz-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-444d0af0-5cc5-4b2f-a376-50a156f4d81d",
+    "vendeur": "Süverkrüp, Bad Oldesloe, Allemagne",
+    "url": "https://www.autoscout24.de/angebote/mercedes-benz-gla-amg-kamera-pano-spur-pdc-shd-shz-benzin-weiss-cat_ma47gr100102ge572mt980tr1172-8d0a39c0-1d1d-41ec-ab51-45517e34cc0b",
     "criteres": [
       {
         "critere": "Couleur blanche",
         "statut": "oui",
-        "detail": "Blanc Polarweiß"
+        "detail": "Blanc polaire"
       },
       {
         "critere": "Pack Nuit",
@@ -3882,12 +3882,12 @@
       {
         "critere": "Phares MULTIBEAM LED (phares intelligents)",
         "statut": "non",
-        "detail": "Phares LED High Performance"
+        "detail": "LED High Performance seulement"
       },
       {
         "critere": "Pack Premium",
         "statut": "non",
-        "detail": "Pack Advanced Plus seulement"
+        "detail": "Pack Advanced Plus, niveau en dessous"
       },
       {
         "critere": "Pack stationnement avec caméra 360°",
@@ -3897,17 +3897,17 @@
       {
         "critere": "Toit panoramique",
         "statut": "oui",
-        "detail": ""
+        "detail": "Toit ouvrant panoramique"
       },
       {
         "critere": "Recharge téléphone par induction",
         "statut": "oui",
-        "detail": ""
+        "detail": "Chargeur sans fil à l'avant"
       },
       {
         "critere": "Apple CarPlay",
         "statut": "doute",
-        "detail": "Non mentionné, probablement de série"
+        "detail": "Normalement de série, non mentionné"
       },
       {
         "critere": "Volant chauffant (facultatif)",
@@ -3922,7 +3922,7 @@
       {
         "critere": "Boule de remorquage (attelage) (facultatif)",
         "statut": "non",
-        "detail": "Non mentionnée"
+        "detail": "Non mentionné"
       },
       {
         "critere": "Pneus 4 saisons (facultatif)",
@@ -3932,34 +3932,32 @@
       {
         "critere": "Coffre électrique",
         "statut": "oui",
-        "detail": "EASY-PACK avec ouverture mains libres"
+        "detail": "Hayon EASY-PACK"
       },
       {
         "critere": "Sièges électriques (facultatif)",
         "statut": "non",
-        "detail": "Réglages manuels"
+        "detail": "Réglage manuel"
       }
     ],
     "points_forts": [
-      "GLA 200 essence AMG Line en blanc",
-      "Très faible kilométrage (4 458 km)",
-      "Prix bas (34 820 €)",
-      "Toit panoramique, induction, coffre électrique mains libres",
-      "Volant chauffant"
+      "GLA 200 essence AMG Line, blanc polaire",
+      "Très faible kilométrage (4 458 km), 10/2025",
+      "Prix attractif (34 820 €)",
+      "Toit panoramique, hayon électrique, induction, volant chauffant"
     ],
     "points_faibles": [
-      "Pas de Pack Nuit",
-      "Pas de phares MULTIBEAM",
-      "Pas de Pack Premium",
-      "Pas de caméra 360°",
-      "Véhicule déclaré « réparé »"
+      "Manque Pack Nuit, MULTIBEAM, Pack Premium et caméra 360°",
+      "Véhicule déclaré « réparé » (Repariert)",
+      "Apple CarPlay non confirmé",
+      "Pneus été"
     ],
     "questions_vendeur": [
-      "Apple CarPlay est-il bien présent et activé ?",
-      "Quels dégâts la voiture a-t-elle subis et quelles réparations ont été faites (« Repariert ») ?"
+      "La voiture a-t-elle bien Apple CarPlay / Android Auto ?",
+      "L'annonce indique « Repariert » : qu'est-ce qui a été réparé exactement (accident, carrosserie) ? Pouvez-vous envoyer les factures ?"
     ],
     "decision": "À écarter",
-    "raison": "Seulement 5 critères importants sur 10, il manque le Pack Nuit, les phares MULTIBEAM, le Pack Premium et la caméra 360°. Cette annonce semble identique à la #36 déjà écartée (mêmes km et prix). Pour un prix proche, la #1 (35 390 €, 9/10) et la #29 (34 990 €, 8/10) sont bien mieux équipées, et la mention « réparé » ajoute un doute.",
+    "raison": "Seulement 5 critères importants sur 10, avec 4 options majeures absentes, et un historique de réparation à éclaircir. Elle semble identique à l'annonce #36 (même prix, même kilométrage), déjà écartée. Les #1 et #29, à prix comparable, confirment 8 à 9 critères.",
     "date": "2027-01-02",
     "id": 36,
     "archivee": true,
